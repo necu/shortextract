@@ -64,3 +64,6 @@ on Windows, `.venv/bin/python <script>.py` on macOS/Linux.
 - If Whisper fails or the video has no voice, continue with captions/frames and say so.
 - Review errors block “ready”; warnings (silent video, stale report/translation, no local
   video in a clone, missing views) are reported to the user but do not block.
+- User notes, checklist and watched flags of the dashboard are physical files:
+  `extracts/<id>/notes.md` (per video) and `dashboard/data/state.json` (global). The
+  context pack includes the notes of each video when they exist.

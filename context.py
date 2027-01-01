@@ -340,6 +340,8 @@ def build_pack(vd: Path, review: dict, lang: str | None) -> dict:
     frames = _frames_info(vd)
     translations = _translations_index(vd)
     available = sorted(translations)
+    np = vd / "notes.md"
+    user_notes = np.read_text(encoding="utf-8", errors="replace").strip() if np.exists() else ""
     return {
         "schema": "shortextract.context/1",
         "generated": date.today().isoformat(),
@@ -360,6 +362,7 @@ def build_pack(vd: Path, review: dict, lang: str | None) -> dict:
         "study": study,
         "transcript": transcript,
         "captions": captions,
+        "user_notes": user_notes,
         "frames": frames,
         "files": {
             "folder": str(vd),
@@ -403,6 +406,11 @@ def pack_to_markdown(p: dict) -> str:
         for w in r["warnings"]:
             out.append(f"- ⚠️ {w}")
     out.append("")
+    if p.get("user_notes"):
+        out.append("## Notas y revisión del usuario")
+        out.append("")
+        out.append(p["user_notes"])
+        out.append("")
     out.append("## Estudio")
     out.append("")
     out.append(study["markdown"] or "_(sin análisis todavía)_")

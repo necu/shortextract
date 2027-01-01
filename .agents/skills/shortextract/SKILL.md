@@ -25,6 +25,7 @@ extracts/<video_id>/
   frames/              f_*.jpg sampled frames + contact_*.jpg timestamped sheets
   translations/        <lang>/analysis.md, transcript.json, captions.srt (from translate.py)
   context.md           reviewed context pack for the conversation (context.py --mode pack)
+  notes.md             user notes, checklist and watched flag (written by dashboard/serve.py)
   raw/video.info.json  yt-dlp raw info
 ```
 

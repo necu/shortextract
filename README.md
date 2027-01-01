@@ -207,8 +207,11 @@ Open <http://127.0.0.1:8000/>.
 - **Ajustes**: preferences, local data reset and pipeline info.
 
 Shortcuts: `g o` summary, `g v` videos, `g c` compare, `g s` settings, `/`
-search, `t` theme, `?` help. Preferences, notes, checks and column choices live
-in `localStorage` under `shortextract:*`.
+search, `t` theme, `?` help. Preferences, notes, review checklist, watched flags
+and column choices are saved to **physical files** by `dashboard/serve.py`:
+`dashboard/data/state.json` for the global state and `extracts/<id>/notes.md` for
+each video's notes and review. `localStorage` (`shortextract:*`) stays as a
+browser backup, and the context pack includes the notes of each video.
 
 ## Output layout
 
@@ -226,6 +229,7 @@ extracts/
     ├── frames/                  f_###.jpg + contact_##.jpg
     ├── translations/<lang>/     analysis.md, transcript.json, captions.srt
     ├── context.md               reviewed context pack       (context.py --mode pack)
+    ├── notes.md                 dashboard notes + review    (written by serve.py)
     └── raw/                     yt-dlp info json              (not committed)
 ```
 

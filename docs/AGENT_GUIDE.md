@@ -139,6 +139,7 @@ extracts/
 ├── ESTUDIO.md            optional cross-video comparison (shown in Comparar)
 └── <id>/
     ├── context.md        reviewed context pack (saved by context.py --mode pack)
+    ├── notes.md          user notes + review checklist + watched flag (dashboard/serve.py)
     ├── analysis.md       curated study — the source of truth for content
     ├── meta.json         normalized metadata + file list
     ├── report.md         technical report + embedded analysis (generated)
@@ -218,7 +219,8 @@ failure — say so in the answer); `transcript` (no Whisper transcript, captions
 
 **Markdown (`--mode pack`)** contains: header (id, platform, author, date, duration, URL,
 stats, content language, translations available, review state), `## Revisión` (errors and
-warnings or a clean line), `## Estudio` (full `analysis.md` in the chosen language),
+warnings or a clean line), `## Notas y revisión del usuario` (from `extracts/<id>/notes.md`
+when it exists), `## Estudio` (full `analysis.md` in the chosen language),
 `## Transcripción con marcas de tiempo`, `## Subtítulos` (when there is no transcript),
 `## Fotogramas` (count, sheets, absolute sheet paths, thumbnails) and `## Archivos`
 (analysis, report, meta, context, raw).
@@ -228,8 +230,9 @@ warnings or a clean line), `## Estudio` (full `analysis.md` in the chosen langua
 `duration_label`, `stats`, `content_language`, `available_languages`, `translations`
 (`{lang: {study?, transcript?, captions?}}`), `study` (`{language, translated, title,
 sections, markdown}`), `transcript` (`{language, translated, segments}` or `null`),
-`captions` (`{language, translated, tag, cues}` or `null`), `frames` (`{count, sheets,
-sheet_paths_abs, thumbnails}`), `files` (absolute paths).
+`captions` (`{language, translated, tag, cues}` or `null`), `user_notes` (text of
+`notes.md` or `""`), `frames` (`{count, sheets, sheet_paths_abs, thumbnails}`),
+`files` (absolute paths).
 
 **Size tip:** the pack repeats the study plus the timed transcript. For long videos choose
 one language (`--lang`), or read `analysis.md` directly and use the pack only for review
@@ -262,6 +265,15 @@ Video (`/videos/:id`: player, tabs, click-to-seek, lightbox, notes, checklist, l
 selector), Comparar, Ajustes. `dashboard/serve.py` serves `dist/` with SPA fallback and
 mounts `/extracts`. Commands: `bun run typecheck`, `bun run build`, `bun run dev`.
 Never run `template apply` on this folder.
+
+**Physical persistence:** the dashboard saves notes, checklist, watched, columns and
+preferences through `GET/POST /api/state` (implemented in `dashboard/serve.py`):
+`dashboard/data/state.json` holds the full state and every save exports each video's
+notes, checklist and watched flag to `extracts/<id>/notes.md` (the file is removed when
+the video has no notes/review left). On load the server state wins over the browser's
+`localStorage`; if `state.json` is empty the current browser state is written to disk.
+`bun run dev` has no API, so localStorage is the fallback while developing the frontend.
+Stop the server before editing `state.json` by hand.
 
 ## 12. Recipes
 
@@ -357,5 +369,6 @@ docs/AGENT_GUIDE.md      this manual
 .agents/skills/          Freebuff skill
 .claude/skills/          Claude Code skill
 dashboard/               React dashboard (src/, build.py, serve.py, README.md)
-extracts/                per-video folders + INDEX.md + ESTUDIO.md
+dashboard/data/state.json dashboard UI state (notes, checklist, watched, prefs, columns)
+extracts/                 per-video folders + INDEX.md + ESTUDIO.md
 ```

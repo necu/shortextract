@@ -39,6 +39,7 @@ type Store = {
   columns: string[] | null
   setColumns: (cols: string[] | null) => void
   languages: string[]
+  diskSync: 'unknown' | 'saved' | 'off'
   clearLocal: () => void
 }
 
@@ -89,6 +90,53 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const [checks, setChecks] = usePersistentState<Record<string, string[]>>('checks', {})
   const [watched, setWatched] = usePersistentState<Record<string, boolean>>('watched', {})
   const [columns, setColumns] = usePersistentState<string[] | null>('columns', null)
+  const [hydrated, setHydrated] = useState(false)
+  const [diskSync, setDiskSync] = useState<'unknown' | 'saved' | 'off'>('unknown')
+
+  // Load state saved on disk by dashboard/serve.py (dashboard/data/state.json).
+  // When the file has content it wins over localStorage; if the file does not
+  // exist yet, the current localStorage values are written to disk below.
+  useEffect(() => {
+    let stale = false
+    fetch('/api/state', { cache: 'no-store' })
+      .then(async (r) => (r.ok ? ((await r.json()) as Record<string, unknown>) : null))
+      .then((s) => {
+        if (stale) return
+        if (s && typeof s === 'object') {
+          const hasState = ['prefs', 'notes', 'checks', 'watched', 'columns'].some((k) => s[k] !== undefined && s[k] !== null)
+          if (hasState) {
+            if (s.prefs && typeof s.prefs === 'object') setPrefsState((p) => ({ ...p, ...(s.prefs as Partial<Prefs>) }))
+            if (s.notes && typeof s.notes === 'object') setNotes(s.notes as Record<string, Note[]>)
+            if (s.checks && typeof s.checks === 'object') setChecks(s.checks as Record<string, string[]>)
+            if (s.watched && typeof s.watched === 'object') setWatched(s.watched as Record<string, boolean>)
+            if (s.columns !== undefined) setColumns((s.columns as string[] | null) ?? null)
+          }
+        }
+        setHydrated(true)
+      })
+      .catch(() => {
+        if (!stale) setHydrated(true)
+      })
+    return () => {
+      stale = true
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
+
+  // Save every change to disk (debounced). localStorage stays as a fallback.
+  useEffect(() => {
+    if (!hydrated) return
+    const timer = window.setTimeout(() => {
+      fetch('/api/state', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ prefs, notes, checks, watched, columns }),
+      })
+        .then((r) => setDiskSync(r.ok ? 'saved' : 'off'))
+        .catch(() => setDiskSync('off'))
+    }, 250)
+    return () => window.clearTimeout(timer)
+  }, [hydrated, prefs, notes, checks, watched, columns])
 
   const videos = useMemo(() => data?.videos ?? [], [data])
   const index = useMemo(() => new Map(videos.map((v) => [v.id, v])), [videos])
@@ -139,6 +187,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     columns,
     setColumns,
     languages,
+    diskSync,
     clearLocal: () => {
       setNotes({})
       setChecks({})

@@ -1,11 +1,11 @@
-# shortextract · Dernières victoires à l'automne
+# shortextract · Last To Fall Wins
 
 - **Id:** `Y8IJi7iP5vk`
 - **Plataforma:** YouTube · **Autor:** MrBeast · **Fecha:** 20261016
 - **Duración:** 0:24 (24.0 s)
 - **URL:** https://www.youtube.com/watch?v=Y8IJi7iP5vk
 - **Datos:** 233441720 visitas · 1810403 me gusta · 16000 comentarios
-- **Contenido:** estudio en fr (traducción) · traducciones: en, es, fr, pt
+- **Contenido:** estudio en es (original) · traducciones: en, es, fr, pt
 - **Estado de revisión:** lista ✅
 
 ## Revisión
@@ -14,97 +14,97 @@ Sin errores ni avisos: la carpeta está completa y revisada.
 
 ## Estudio
 
-# Dernières victoires à l'automne
+# Last To Fall Wins
 
-- Vidéo : `Y8IJi7iP5vk` (YouTube)
-- Auteur : MrBeast
-- Durée : 0:24 (24 s)
-- Langue détectée : fr
-- Etat : complet
+- Video: `Y8IJi7iP5vk` (YouTube)
+- Autor: MrBeast
+- Duración: 0:24 (24 s)
+- Idioma detectado: en
+- Estado: completo
 
-## Résumé
+## Resumen
 
-Short de compétition MrBeast. Quatre participants en survêtements colorés (bleu, rouge, vert et jaune) luttent avec des cordes autour d'une fosse géante de cubes de mousse noire sur un sable blanc. Ils tombent un à un ; A la fin, l'un se retrouve à l'intérieur de la fosse et l'autre debout sur le bord. Une bande avec les visages des participants en haut indique qui est le suivant. Il n’y a pas de voix explicative : seulement des cris et un compte à rebours. Les sous-titres automatiques de YouTube clarifient le gag des baskets (« ma chaussure »).
+Short de competición de MrBeast. Cuatro participantes con chándal de colores (azul, rojo, verde y amarillo) forcejean con cuerdas alrededor de un foso gigante de cubos de espuma negra en una arena blanca. Van cayendo uno a uno; al final uno está dentro del foso y otro de pie en el borde. Una franja con caras de los participantes en la parte superior indica quién sigue. No hay voz explicativa: solo gritos y cuenta atrás. Los subtítulos automáticos de YouTube aclaran el gag de la zapatilla ("my shoe").
 
-## Transcription propre
+## Transcripción limpia
 
-_(Corrigé avec des sous-titres YouTube automatiques : Whisper a écrit "Je suis ma chaussure" pour "Oh ma chaussure", "Tue ce loup" et "AUH" comme bruits, et "J'ai commencé à glisser sur l'appareil photo de ma chaussure" pour "J'ai commencé à glisser quand ma chaussure s'est détachée.")_
+_(Corregida con los subtítulos automáticos de YouTube: Whisper escribió "I'm my shoe" por "Oh my shoe", "Kill this wolf" y "AUH" como ruidos, y "I started slipping on my shoe camera" por "I started slipping when my shoe came off".)_
 
-> 3, 2, 1, tirez !
-> Allez, allez, allez !
-> Oui ! Tirer!
-> Au revoir.
-> Tirez !
-> Oh oh oh... vas-y, vas-y.
-> Oh mon Dieu. Non non !
-> [rires]
-> Oh ma chaussure !
-> Ma chaussure, ma...
-> J'ai commencé à glisser lorsque ma chaussure s'est détachée.
+> 3, 2, 1, pull!
+> Go, go, go!
+> Yes! Pull!
+> Bye-bye.
+> Pull!
+> Oh oh oh ... go go go.
+> Oh gosh. No no!
+> [laughter]
+> Oh my shoe!
+> My shoe, my ...
+> I started slipping when my shoe came off.
 > Excuses.
 
-## Ce que vous voyez à l'écran
+## Qué se ve en pantalla
 
-- 00:00-00:03 : sable blanc avec douves circulaires bordées de rouge ; à l'intérieur, des cubes de mousse noire ; les participants en survêtement bleu et rouge tiennent des cordes rouges ; d'autres avec du vert et du jaune entrent en scène. En haut, quatre avatars ronds avec les visages des concurrents.
-- 00:04-00:06 : le joueur jaune tombe à la renverse dans la fosse pendant que bleu et rouge tirent sur les cordes ; un avatar est surligné en rouge.
-- 00:07-00:10 : bleu et jaune luttent avec la corde ; le rouge tombe au sol près du bord ; le bleu et le rouge restent sur le sable.
-- 00:12-00:16 : le rouge tombe dans la fosse ; pull bleu et jaune; le bleu glisse et tombe dans la fosse entre les cubes de mousse.
-- 00:18-00:20 : bleu, à l'intérieur de la fosse, attrape une corde ; le jaune tire du bord.
-- 00:21-00:23 : le bleu apparaît entre les cubes de mousse noirs ; le jaune se tient sur le bord, regardant vers le bas. Montage final à 24 secondes.
-- Tout au long du clip, certains avatars de la bande supérieure passent de la couleur au gris, marquant ceux éliminés.
+- 00:00-00:03: arena blanca con un foso circular ribeteado en rojo; dentro, cubos de espuma negra; participantes con chándal azul y rojo sujetan cuerdas rojas; otros con verde y amarillo entran en escena. En la parte superior, cuatro avatares redondos con las caras de los concursantes.
+- 00:04-00:06: el jugador amarillo cae de espaldas dentro del foso mientras azul y rojo tiran de las cuerdas; un avatar se resalta en rojo.
+- 00:07-00:10: azul y amarillo forcejean con la cuerda; rojo cae al suelo junto al borde; azul y rojo quedan tendidos en la arena.
+- 00:12-00:16: rojo cae al foso; azul y amarillo tiran; azul resbala y cae dentro del foso entre los cubos de espuma.
+- 00:18-00:20: azul, dentro del foso, agarra una cuerda; amarillo tira desde el borde.
+- 00:21-00:23: azul aparece sentado entre los cubos de espuma negra; amarillo está de pie en el borde mirando hacia abajo. Corte final a los 24 s.
+- Durante todo el clip, algunos avatares de la franja superior pasan de color a gris, marcando a los eliminados.
 
-## Données et ressources extraites
+## Datos y recursos extraídos
 
-- Titre : « Le dernier à tomber gagne » ; auteur MrBeast; date 2026-10-16.
-- Métriques : 233 441 720 vues, 1 810 403 likes, 16 000 commentaires.
-- Format : vertical 9:16 ; 16 images échantillonnées toutes les 1,5 s.
-- Phrase clé du gag : "J'ai commencé à glisser quand ma chaussure s'est détachée." / "Excuses." (sous-titres automatiques).
-- Il n'y a aucun lien, produit ou CTA dans la vidéo.
+- Título: "Last To Fall Wins"; autor MrBeast; fecha 2026-10-16.
+- Métricas: 233,441,720 visitas, 1,810,403 me gusta, 16,000 comentarios.
+- Formato: vertical 9:16; 16 fotogramas muestreados cada 1,5 s.
+- Frase clave del gag: "I started slipping when my shoe came off." / "Excuses." (subtítulos automáticos).
+- No hay enlaces, productos ni CTA en el video.
 
-## Structure et techniques
+## Estructura y técnicas
 
-- Pas d'intro : le court métrage commence par l'action déjà en cours.
-- Règle simple et visible : ne pas tomber dans la fosse ; celui qui endure gagne.
-- Enchaîner les éliminations toutes les 3-5 s ; Les avatars ci-dessus font office de marqueur.
-- Fin comique : la chaussure et l'excuse ("Excuses").
-- Montage rapide, plan général fixe avec coupes descendantes ; audio de cris et de musique.
-- Fermeture brutale, sans au revoir ni CTA.
+- Sin intro: el short empieza con la acción ya en marcha.
+- Regla simple y visible: no caer al foso; el que aguanta gana.
+- Eliminaciones en cadena cada 3-5 s; los avatares de arriba hacen de marcador.
+- Remate cómico: la zapatilla y la excusa ("Excuses").
+- Edición rápida, plano general fijo con cortes a la caída; audio de gritos y música.
+- Cierre brusco, sin despedida ni CTA.
 
-## Forces et faiblesses
+## Puntos fuertes y débiles
 
-- Fort : énergie constante, règles claires en quelques secondes, gag avec punchline verbale, identité visuelle MrBeast, rétention élevée (233 M de visites).
-- Faible : peu d'informations verbales (les sous-titres incluent du bruit), n'explique pas le jeu aux nouveaux venus, zéro CTA ou contexte dans la vidéo, la fin ne montre pas clairement qui gagne.
+- Fuerte: energía constante, reglas claras en segundos, gag con remate verbal, identidad visual de MrBeast, retención alta (233 M de visitas).
+- Débil: poca información verbal (los subtítulos incluyen ruido), no explica el juego a quien llega nuevo, cero CTA o contexto en el video, el final no muestra claramente quién gana.
 
-## Conclusions et actions
+## Conclusiones y acciones
 
-- Bon exemple de rétention dû à un chaos maîtrisé : crochet dans la frame 0, une règle, des éliminations fréquentes et un gag final.
-- Pour étudier : rythme de coupe (3-5 s par chute) et utilisation de marqueur visuel (visages).
-- La transcription des chuchotements se bloque avec des cris ; Les sous-titres de la plateforme sont la source fiable.
+- Buen ejemplo de retención por caos controlado: gancho en el frame 0, una regla, eliminaciones frecuentes y un gag final.
+- Para estudiar: ritmo de corte (3-5 s por caída) y uso de marcador visual (caras).
+- El transcript de Whisper falla con gritos; los subtítulos de la plataforma son la fuente fiable.
 
-## Transcripción con marcas de tiempo (fr, traducción)
+## Transcripción con marcas de tiempo (en)
 
 - `[0:00]` 3..2..1..
 - `[0:01]` Hurr!
-- `[0:02]` Ok, ok, ok, ok, vas-y !
-- `[0:04]` Ouais!
+- `[0:02]` Ok, ok, ok, ok, go!
+- `[0:04]` Yeah!
 - `[0:05]` Oh!
-- `[0:06]` Au revoir!
-- `[0:07]` Waouh !
-- `[0:08]` Oh, ouah !
-- `[0:09]` Ecoute- oh, woah !
-- `[0:10]` Waouh !
-- `[0:11]` Non!
-- `[0:12]` AAHHH !
-- `[0:13]` Ah !
-- `[0:14]` Tuez ce loup !
+- `[0:06]` Bye-bye!
+- `[0:07]` Woah!
+- `[0:08]` Oh, woah!
+- `[0:09]` Look- oh, woah!
+- `[0:10]` Woah!
+- `[0:11]` No!
+- `[0:12]` AHHH!
+- `[0:13]` Ah!
+- `[0:14]` Kill this wolf!
 - `[0:15]` Oh!
-- `[0:16]` Je suis ma chaussure !
-- `[0:17]` NON!
-- `[0:18]` Je suis ma chaussure !
-- `[0:19]` NON!
-- `[0:20]` AUH !
-- `[0:21]` J'ai commencé à enfiler mon appareil photo à chaussures !!
-- `[0:23]` Excuses !
+- `[0:16]` I'm my shoe!
+- `[0:17]` NO!
+- `[0:18]` I'm my shoe!
+- `[0:19]` NO!
+- `[0:20]` AUH!
+- `[0:21]` I started slipping on my shoe camera!!
+- `[0:23]` Excuses!
 
 ## Fotogramas
 

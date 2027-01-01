@@ -74,9 +74,10 @@ This command:
 - prints the **context pack** (Markdown by default, `--json` for JSON) and saves the same
   Markdown to `extracts/<id>/context.md`.
 
-The pack is what you paste/use in the conversation: header, review result, full study,
-timed transcript, captions, frame paths and file paths. Choose a translated version with
-`--lang fr` (or keep the original with no `--lang`).
+The pack is what you paste/use in the conversation: header, review result, user notes
+(from `extracts/<id>/notes.md` if any), full study, timed transcript, captions, frame
+paths and file paths. Choose a translated version with `--lang fr` (or keep the original
+with no `--lang`).
 
 ### 5. Answer the user
 
@@ -133,6 +134,8 @@ you can fix the issues), `1` an input could not be resolved/extracted.
 ```text
 extracts/<id>/
   context.md            reviewed context pack (saved by context.py --mode pack)
+  notes.md              user notes + review checklist + watched flag (written by
+                        dashboard/serve.py from dashboard/data/state.json)
   analysis.md           curated study, 7 sections (the source of truth)
   meta.json             normalized metadata: id, url, platform, uploader, duration_s,
                         upload_date, stats{views,likes,comments}, language, frames{count,
@@ -168,6 +171,12 @@ video page and in Ajustes.
 .venv/Scripts/python.exe dashboard/serve.py --port 8000
 cd dashboard && bun install && bun run typecheck && bun run build   # after frontend changes
 ```
+
+All UI state lives in physical files: `dashboard/data/state.json` (global preferences,
+notes, checklist, watched, columns) and `extracts/<id>/notes.md` (per-video notes and
+review), written by `dashboard/serve.py` through `/api/state`. The browser
+(`localStorage`) is only a backup. Do not edit `state.json` while the server is running;
+prefer the dashboard or a fixed JSON `POST /api/state`.
 
 Screenshots and README are at the repo root. Do not run `template apply` on this folder.
 

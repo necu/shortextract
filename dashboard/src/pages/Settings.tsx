@@ -12,7 +12,7 @@ import { useStore } from '../lib/store'
 const CMD = 'scroll-thin overflow-x-auto rounded-[4px] border border-line bg-bg/60 p-3.5 font-mono text-[12px] leading-relaxed text-fg'
 
 export function Settings() {
-  const { prefs, setPrefs, resetPrefs, platforms, notes, checks, watched, videos, stats, generated, languages, clearLocal } = useStore()
+  const { prefs, setPrefs, resetPrefs, platforms, notes, checks, watched, videos, stats, generated, languages, diskSync, clearLocal } = useStore()
   const toast = useToast()
 
   const noteCount = Object.values(notes).reduce((s, list) => s + list.length, 0)
@@ -96,8 +96,15 @@ export function Settings() {
               </div>
             </dl>
             <p className="mt-5 text-[13px] leading-relaxed text-muted">
-              Todo vive en este navegador con el prefijo <code className="font-mono text-[12.5px] text-fg">shortextract:</code>. Si limpias los
-              datos del sitio también se borran.
+              Cada cambio se guarda en archivos del proyecto: <code className="font-mono text-[12.5px] text-fg">dashboard/data/state.json</code>{' '}
+              y las notas y revisión de cada video en <code className="font-mono text-[12.5px] text-fg">extracts/&lt;id&gt;/notes.md</code>. El navegador
+              (<code className="font-mono text-[12.5px] text-fg">shortextract:*</code>) queda como copia de respaldo.
+            </p>
+            <p className="mt-2 text-[12.5px] text-muted">
+              Guardado en archivos:{' '}
+              <span className={diskSync === 'off' ? 'text-risk' : 'text-fg'}>
+                {diskSync === 'saved' ? 'activo' : diskSync === 'off' ? 'no disponible (sirve con dashboard/serve.py)' : 'comprobando…'}
+              </span>
             </p>
             <Pill
               variant="danger"
