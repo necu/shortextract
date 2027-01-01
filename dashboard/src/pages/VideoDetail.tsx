@@ -1,6 +1,6 @@
 import { useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react'
 
-import { ArrowLeft, Check, Copy, ExternalLink, RotateCcw, Trash2 } from 'lucide-react'
+import { ArrowLeft, Check, Copy, ExternalLink, Maximize2, RotateCcw, Trash2 } from 'lucide-react'
 
 import { Checkbox, Select, TextArea } from '../components/Field'
 import { Kpi } from '../components/Kpi'
@@ -77,17 +77,17 @@ function Detail({ v }: { v: Video }) {
   const seek = (t: number) => {
     const p = playerRef.current
     if (!p) return
-    const apply = () => {
-      const dur = Number.isFinite(p.duration) && p.duration > 0 ? Math.min(t, p.duration - 0.05) : t
-      p.currentTime = Math.max(0, dur)
+    const go = () => {
+      const dur = Number.isFinite(p.duration) && p.duration > 0 ? Math.max(0, p.duration - 0.05) : t
+      p.currentTime = Math.min(Math.max(0, t), dur)
+      if (prefs.autoplay) {
+        const play = () => p.play().catch(() => {})
+        if (p.readyState >= 2) play()
+        else p.addEventListener('canplay', play, { once: true })
+      }
     }
-    if (p.readyState >= 1) apply()
-    else p.addEventListener('loadedmetadata', apply, { once: true })
-    if (prefs.autoplay) {
-      const play = () => p.play().catch(() => {})
-      if (p.readyState >= 1) play()
-      else p.addEventListener('loadedmetadata', play, { once: true })
-    }
+    if (p.readyState >= 1) go()
+    else p.addEventListener('loadedmetadata', go, { once: true })
     setActiveT(t)
   }
 
@@ -296,7 +296,7 @@ function Detail({ v }: { v: Video }) {
             {currentTab === 'subtitulos' && (
               <Subtitulos cues={captions.cues} originals={tr?.captions ? v.captions.cues : null} tag={captions.tag} activeT={activeT} onSeek={seek} canSeek={!!v.video} />
             )}
-            {currentTab === 'fotogramas' && <Fotogramas v={v} onOpen={setLightbox} />}
+            {currentTab === 'fotogramas' && <Fotogramas v={v} onOpen={setLightbox} onSeek={seek} canSeek={!!v.video} />}
             {currentTab === 'datos' && <Datos v={v} />}
           </Panel>
 
@@ -479,7 +479,7 @@ function Subtitulos({ cues, originals, tag, activeT, onSeek, canSeek }: { cues: 
   )
 }
 
-function Fotogramas({ v, onOpen }: { v: Video; onOpen: (src: string) => void }) {
+function Fotogramas({ v, onOpen, onSeek, canSeek }: { v: Video; onOpen: (src: string) => void; onSeek: (t: number) => void; canSeek: boolean }) {
   if (v.sheets.length === 0 && v.frames.length === 0) {
     return <p className="mt-5 text-[14px] text-muted">Sin fotogramas extraídos.</p>
   }
@@ -500,19 +500,29 @@ function Fotogramas({ v, onOpen }: { v: Video; onOpen: (src: string) => void }) 
       {v.frames.length > 0 && (
         <>
           <h4 className="caps mt-7 text-[10px] tracking-[0.2em] text-muted">Fotogramas individuales</h4>
+          <p className="mt-2 text-[12.5px] text-muted">Clic en un fotograma para reproducir el video desde ese segundo; el icono de la esquina lo amplía.</p>
           <ul className="mt-3 grid grid-cols-3 gap-3 sm:grid-cols-4">
             {v.frames.map((f, i) => (
-              <li key={f}>
+              <li key={f} className="group relative">
                 <button
                   type="button"
-                  onClick={() => onOpen(f)}
-                  aria-label={`Ampliar fotograma de ${fmtTime(i * v.frame_interval)}`}
-                  className="group relative block aspect-[9/16] w-full cursor-zoom-in overflow-hidden rounded-[2px] border border-line bg-bg"
+                  disabled={!canSeek}
+                  onClick={() => onSeek(i * v.frame_interval)}
+                  aria-label={`Reproducir desde ${fmtTime(i * v.frame_interval)}`}
+                  className="relative block aspect-[9/16] w-full cursor-pointer overflow-hidden rounded-[2px] border border-line bg-bg transition-opacity disabled:cursor-not-allowed disabled:opacity-55"
                 >
                   <img src={f} alt={`Fotograma ${i + 1}`} loading="lazy" className="size-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" />
                   <span className="tnum absolute bottom-1.5 left-1.5 rounded-[2px] bg-bg/85 px-1.5 py-0.5 font-mono text-[10px] text-fg backdrop-blur-sm">
                     {fmtTime(i * v.frame_interval)}
                   </span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => onOpen(f)}
+                  aria-label={`Ampliar fotograma de ${fmtTime(i * v.frame_interval)}`}
+                  className="absolute top-1.5 right-1.5 grid size-7 cursor-zoom-in place-items-center rounded-full bg-bg/85 text-fg opacity-0 backdrop-blur-sm transition-opacity group-hover:opacity-100 focus-visible:opacity-100 max-sm:opacity-100"
+                >
+                  <Maximize2 className="size-3.5" strokeWidth={1.75} aria-hidden="true" />
                 </button>
               </li>
             ))}

@@ -24,7 +24,13 @@ const MIME: Record<string, string> = {
 
 /** In dev, serve the real extracts/ folder so frame images, posters and videos load from /extracts/<id>/... */
 function serveExtracts(): Plugin {
-  const middleware = (req: { url?: string }, res: { setHeader: (k: string, v: string) => void; statusCode: number; end: () => void }, next: () => void) => {
+  type Req = { url?: string; headers?: Record<string, string | string[] | undefined> }
+  type Res = {
+    setHeader: (k: string, v: string) => void
+    statusCode: number
+    end: () => void
+  }
+  const middleware = (req: Req, res: Res, next: () => void) => {
     const url = (req.url ?? '').split('?')[0] ?? ''
     if (!url.startsWith('/extracts/')) return next()
     let rel = ''
@@ -39,7 +45,38 @@ function serveExtracts(): Plugin {
       res.end()
       return
     }
-    res.setHeader('Content-Type', MIME[extname(file).toLowerCase()] ?? 'application/octet-stream')
+    const mime = MIME[extname(file).toLowerCase()] ?? 'application/octet-stream'
+    const size = statSync(file).size
+    const rangeHeader = req.headers?.range
+    const range = Array.isArray(rangeHeader) ? rangeHeader[0] : rangeHeader
+    const m = range ? /^bytes=(\d*)-(\d*)$/.exec(range.trim()) : null
+    if (m && (m[1] !== '' || m[2] !== '')) {
+      let start: number
+      let end: number
+      if (m[1] === '') {
+        start = Math.max(0, size - Number(m[2]))
+        end = size - 1
+      } else {
+        start = Number(m[1])
+        end = m[2] ? Math.min(Number(m[2]), size - 1) : size - 1
+      }
+      if (start >= size || start > end) {
+        res.statusCode = 416
+        res.setHeader('Content-Range', `bytes */${size}`)
+        res.end()
+        return
+      }
+      res.statusCode = 206
+      res.setHeader('Content-Type', mime)
+      res.setHeader('Accept-Ranges', 'bytes')
+      res.setHeader('Content-Range', `bytes ${start}-${end}/${size}`)
+      res.setHeader('Content-Length', String(end - start + 1))
+      createReadStream(file, { start, end }).pipe(res as unknown as NodeJS.WritableStream)
+      return
+    }
+    res.setHeader('Content-Type', mime)
+    res.setHeader('Accept-Ranges', 'bytes')
+    res.setHeader('Content-Length', String(size))
     createReadStream(file).pipe(res as unknown as NodeJS.WritableStream)
   }
   return {

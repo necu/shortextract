@@ -142,6 +142,62 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def log_message(self, fmt, *args):
         pass
 
+    def end_headers(self):
+        if not getattr(self, "_range_sent", False):
+            self.send_header("Accept-Ranges", "bytes")
+        super().end_headers()
+
+    def _serve_range(self, head: bool = False) -> bool:
+        """Serve a single byte range (206) so <video> can seek. Returns True if handled."""
+        rng = self.headers.get("Range")
+        if not rng:
+            return False
+        m = re.match(r"bytes=(\d*)-(\d*)", rng.strip())
+        if not m or (m.group(1) == "" and m.group(2) == ""):
+            return False
+        path = Path(self.translate_path(self.path))
+        if not path.is_file():
+            return False
+        size = path.stat().st_size
+        if m.group(1) == "":
+            length = int(m.group(2))
+            start = max(0, size - length)
+            end = size - 1
+        else:
+            start = int(m.group(1))
+            end = int(m.group(2)) if m.group(2) else size - 1
+        end = min(end, size - 1)
+        if start >= size or start > end:
+            self.send_response(416)
+            self.send_header("Content-Range", f"bytes */{size}")
+            self.send_header("Content-Length", "0")
+            self._range_sent = True
+            self.end_headers()
+            return True
+        length = end - start + 1
+        self.send_response(206)
+        self.send_header("Content-Type", self.guess_type(str(path)))
+        self.send_header("Accept-Ranges", "bytes")
+        self.send_header("Content-Range", f"bytes {start}-{end}/{size}")
+        self.send_header("Content-Length", str(length))
+        self.send_header("Last-Modified", self.date_time_string(path.stat().st_mtime))
+        self._range_sent = True
+        self.end_headers()
+        if not head:
+            try:
+                with open(path, "rb") as f:
+                    f.seek(start)
+                    remaining = length
+                    while remaining > 0:
+                        chunk = f.read(min(64 * 1024, remaining))
+                        if not chunk:
+                            break
+                        self.wfile.write(chunk)
+                        remaining -= len(chunk)
+            except (BrokenPipeError, ConnectionResetError):
+                pass
+        return True
+
     def _send_json(self, status: int, payload) -> None:
         body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
         self.send_response(status)
@@ -173,6 +229,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             candidate = DIST / route.lstrip("/")
             if not candidate.exists() or candidate.is_dir():
                 self.path = "/index.html"
+        if self._serve_range(head=False):
+            return
         return super().do_GET()
 
     def do_HEAD(self):
@@ -182,6 +240,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             candidate = DIST / route.lstrip("/")
             if not candidate.exists() or candidate.is_dir():
                 self.path = "/index.html"
+        if self._serve_range(head=True):
+            return
         return super().do_HEAD()
 
     def do_POST(self):
