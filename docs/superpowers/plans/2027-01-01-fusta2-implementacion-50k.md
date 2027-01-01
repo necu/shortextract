@@ -194,7 +194,7 @@ La evidencia de cada bloque va a continuación en formato «cambio → prueba �
 | Elemento | Líneas | Bytes | Nota |
 |---|---:|---:|---|
 | Fusta 1 (plan) | — | 55 095 | 110 % de 50 000; usado tal cual |
-| Fusta 2 (este documento) | — | 51997 | 103 % de 50 000; medido con `wc -c` |
+| Fusta 2 (este documento) | — | 52472 | 103 % de 50 000; medido con `wc -c` |
 | `dashboard/jobs.py` | 542 | 21 633 | nuevo |
 | `dashboard/serve.py` | 567 | 22 242 | antes 336 líneas |
 | `dashboard/src/pages/NewAnalysis.tsx` | 407 | 18 121 | nuevo |
@@ -272,4 +272,4 @@ node "$HOME/.freebuff/fusta/mem.cjs" use --rule R1
 node "$HOME/.freebuff/fusta/mem.cjs" use --rule R2
 ```
 
-**Tamaño real de este documento (medido con `wc -c` tras concatenar las tres partes):** 51997 bytes (103 % de 50 000, dentro de la banda 45 000–55 000; se usa tal cual). Objetivo 50 000 B; mínimo 45 000 B; si supera 55 000 B se usa tal cual.
+**Tamaño real de este documento (medido con `wc -c` tras concatenar las tres partes):** 52472 bytes (103 % de 50 000, dentro de la banda 45 000–55 000; se usa tal cual). Objetivo 50 000 B; mínimo 45 000 B; si supera 55 000 B se usa tal cual.
