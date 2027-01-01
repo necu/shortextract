@@ -24,6 +24,7 @@ extracts/<video_id>/
   captions/            video.<lang>.srt (platform subtitles, if any)
   frames/              f_*.jpg sampled frames + contact_*.jpg timestamped sheets
   translations/        <lang>/analysis.md, transcript.json, captions.srt (from translate.py)
+  context.md           reviewed context pack for the conversation (context.py --mode pack)
   raw/video.info.json  yt-dlp raw info
 ```
 
@@ -83,37 +84,25 @@ Global files:
    - `Conclusiones y acciones`: useful takeaways and what to verify.
    - Do not invent content that is neither in the audio nor in the frames.
 
-4. Regenerate the technical report (it embeds `analysis.md` under "Análisis visual y estudio") and the dashboard dataset:
+4. Finalize the folder and get the reviewed context pack (recommended; this is the agent interface):
 
    ```bash
-   .venv/Scripts/python.exe extract.py --rebuild <video_id> [<video_id> ...]
-   .venv/Scripts/python.exe dashboard/build.py
+   .venv/Scripts/python.exe context.py <video_id> --mode pack [--to en fr pt] [--lang fr] [--json]
    ```
 
-   `build.py` writes `dashboard/public/data.json` (schema 2: stats, platforms, videos, docs) and `extracts/INDEX.md`. After changing frontend code (or the first time), rebuild the app:
+   `context.py --mode pack` rebuilds `report.md` and `meta.json` from `analysis.md`, translates with `--to` (free, Google endpoint + MyMemory fallback; writes `extracts/<id>/translations/<lang>/analysis.md`, `transcript.json`, `captions.srt`), refreshes `dashboard/public/data.json` and `extracts/INDEX.md`, **validates** the folder and prints the reviewed **context pack** (Markdown; `--json` for JSON). The same Markdown is saved to `extracts/<id>/context.md`. Exit codes: `0` ready, `2` review errors (fix what `## Revisión` lists), `1` bad input. `--lang fr` packs the French translation. To get only the material needed to write the study, run `context.py <url|video_id> --mode sources` (metadata, timed transcript, captions, absolute contact-sheet paths, skeleton and rules). `context.py --list` shows the review state of every video.
 
-   ```bash
-   cd dashboard && bun install && bun run build && cd ..
-   ```
+   Manual equivalents (for fine control): `extract.py --rebuild <id>`, `translate.py --to en fr`, `dashboard/build.py`. After changing frontend code (or the first time), rebuild the app: `cd dashboard && bun install && bun run build && cd ..`. Full manual for agents: `docs/AGENT_GUIDE.md`; universal contract: `AGENTS.md`.
 
-5. Translate the content (optional, free, no API key) into other languages:
-
-   ```bash
-   .venv/Scripts/python.exe translate.py --to en fr pt [--ids <video_id> ...]
-   .venv/Scripts/python.exe dashboard/build.py
-   ```
-
-   `translate.py` uses free public endpoints (Google web endpoint, MyMemory as fallback) and writes `extracts/<id>/translations/<lang>/`: `analysis.md` (study, source language `es` by default; `--study-from` to change), `transcript.json` (Whisper language to target) and `captions.srt` (platform captions to target). Existing files are skipped unless `--force`. `--list` shows common language codes. The dashboard picks them up automatically: a language selector on the video page (and in Ajustes) switches study, transcript and subtitles, showing the original next to each transcript line.
-
-6. Show the dashboard:
+5. Show the dashboard:
 
    ```bash
    .venv/Scripts/python.exe dashboard/serve.py --port 8000
    ```
 
-   Open `http://127.0.0.1:8000/` in the Preview tab. `serve.py` serves `dashboard/dist` with SPA fallback (deep links work) and mounts the real `extracts/` folder at `/extracts/`. Pages: Resumen (KPIs, platform filter, gallery, bars, latest table), Videos (URL-synced filters, column chooser, CSV export), Comparar (up to 4 videos side by side + ESTUDIO.md) and Ajustes (preferences, local data, pipeline). The video page (`/videos/<id>`) is a full scrolling page with a sticky player, tabs (Estudio, Transcripción, Subtítulos, Fotogramas, Datos), click-to-seek, frame lightbox, notes and a review checklist saved in localStorage. `bun run typecheck` (in `dashboard/`) checks the TypeScript before shipping.
+   Open `http://127.0.0.1:8000/` in the Preview tab. `serve.py` serves `dashboard/dist` with SPA fallback (deep links work) and mounts the real `extracts/` folder at `/extracts/`. Pages: Resumen (KPIs, platform filter, gallery, bars, latest table), Videos (URL-synced filters, column chooser, CSV export), Comparar (up to 4 videos side by side + ESTUDIO.md) and Ajustes (preferences, local data, pipeline; language selector). The video page (`/videos/<id>`) is a full scrolling page with a sticky player, tabs (Estudio, Transcripción, Subtítulos, Fotogramas, Datos), click-to-seek, frame lightbox, notes, a review checklist saved in localStorage and the content language selector. `bun run typecheck` (in `dashboard/`) checks the TypeScript before shipping.
 
-7. Give the user a complete study in the chat, in the user's language:
+6. Give the user a complete study in the chat, in the user's language:
    - Short summary of the video.
    - Full transcript (cleaned) or key points with timestamps.
    - Everything shown on screen and all extracted data (lists, links, names, numbers, steps).

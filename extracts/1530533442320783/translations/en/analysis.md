@@ -1,4 +1,4 @@
-#10 GitHub repos to build AAA-style games with Claude Code
+# 10 GitHub repos to build AAA-style games with Claude Code
 
 - Video: `1530533442320783` (Facebook)
 - Author: Tech Explainer Guy

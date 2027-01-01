@@ -1,0 +1,44 @@
+# shortextract
+
+> Turn any reel, Short, TikTok or short video URL into a timestamped, visual study.
+> Extracts video, audio, Whisper transcript, platform captions, frames/contact sheets,
+> a curated 7-section analysis.md and optional free translations. Includes a React
+> dashboard and an agent interface (context.py) that validates the folder and returns
+> a reviewed context pack ready for a conversation.
+
+## Start here
+
+- [AGENTS.md](AGENTS.md): instructions for AI agents (Freebuff, Claude Code, Codex, Cursor, Gemini CLI). Golden rules, 5-step workflow, command reference, review rules, troubleshooting.
+- [docs/AGENT_GUIDE.md](docs/AGENT_GUIDE.md): deep expert manual: architecture, schemas, all commands and options, workflows, recipes, FAQ.
+- [README.md](README.md): public project page with screenshots and quick start.
+
+## Tools (CLI)
+
+- `extract.py <url>` — download, Whisper transcript, captions, frames, report.md, meta.json, analysis template.
+- `translate.py --to en fr` — free translation (Google web endpoint, MyMemory fallback, no API key) of study, transcript and captions into `extracts/<id>/translations/<lang>/`.
+- `context.py <url|id> --mode sources` — extract and print material (transcript, captions, contact-sheet paths, rules) to write the study.
+- `context.py <url|id> --mode pack [--to en] [--lang fr] [--json]` — rebuild, translate, validate and return the reviewed context pack; saves `extracts/<id>/context.md`.
+- `context.py --list` — review state of every video.
+- `dashboard/build.py` — build `dashboard/public/data.json` and `extracts/INDEX.md`.
+- `dashboard/serve.py --port 8000` — serve the dashboard (SPA + `/extracts`).
+
+## Skills
+
+- [.agents/skills/shortextract/SKILL.md](.agents/skills/shortextract/SKILL.md): Freebuff / agents-skills-compatible skill.
+- [.claude/skills/shortextract/SKILL.md](.claude/skills/shortextract/SKILL.md): Claude Code skill.
+- [GEMINI.md](GEMINI.md): pointer for Gemini CLI.
+
+## Data
+
+- `extracts/<id>/analysis.md` — curated study, 7 sections: Resumen, Transcripción limpia, Qué se ve en pantalla, Datos y recursos extraídos, Estructura y técnicas, Puntos fuertes y débiles, Conclusiones y acciones.
+- `extracts/<id>/context.md` — reviewed context pack for the conversation.
+- `extracts/<id>/meta.json` — normalized metadata and file list.
+- `extracts/<id>/report.md` — technical report with the analysis embedded.
+- `extracts/<id>/translations/<lang>/` — analysis.md, transcript.json, captions.srt.
+- `extracts/INDEX.md` — index of all videos.
+- `dashboard/public/data.json` — dataset for the dashboard.
+
+## Optional
+
+- [LICENSE](LICENSE): MIT.
+- [docs/superpowers/plans/](docs/superpowers/plans/): build plan of the dashboard upgrade.

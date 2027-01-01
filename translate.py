@@ -185,6 +185,14 @@ def restore(text: str, saved: list[str]) -> str:
     return text
 
 
+def _fix_md_spacing(text: str) -> str:
+    """Repair markers the translator may glue to the following word (e.g. '#Title')."""
+    text = re.sub(r"^(#{1,6})(?=[^\s#])", r"\1 ", text)
+    text = re.sub(r"^([-*+])(?=[^\s*+])", r"\1 ", text)
+    text = re.sub(r"^(\d+\.)(?=[^\s\d])", r"\1 ", text)
+    return text
+
+
 def translate_markdown(md: str, sl: str, tl: str, provider: str = "google") -> str:
     """Translate markdown keeping headings, lists, tables, code fences and links."""
     lines = md.replace("\r\n", "\n").split("\n")
@@ -229,11 +237,11 @@ def translate_markdown(md: str, sl: str, tl: str, provider: str = "google") -> s
         parts = translated.split("\n")
         if len(parts) == len(group):
             for (line_no, _, saved), part in zip(group, parts):
-                out[line_no] = restore(part, saved)
+                out[line_no] = _fix_md_spacing(restore(part, saved))
         else:
             # Line mapping broke: translate each line on its own (keeps the structure).
             for line_no, protected, saved in group:
-                out[line_no] = restore(translate_raw(protected, sl, tl, provider).strip("\n"), saved)
+                out[line_no] = _fix_md_spacing(restore(translate_raw(protected, sl, tl, provider).strip("\n"), saved))
         i = j if j > i else i + 1
     return "\n".join(out)
 

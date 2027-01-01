@@ -1,4 +1,4 @@
-#20 repositórios gratuitos do GitHub transformam Claude em um estúdio de movimento
+# 20 repositórios gratuitos do GitHub transformam Claude em um estúdio de movimento
 
 - Vídeo: `1238862365478915` (Facebook)
 - Autor: Uplika-oficial

@@ -360,6 +360,7 @@
        "html": "<ul><li>Test all 4 repos and verify stars and licenses on GitHub before citing figures.</li><li>Useful as an example of a product reel with CTA to a posted comment.</li><li>The on-screen text and description give the list of requirements; The links are not in the video.</li></ul>"
       }
      ],
+     "title": "20 free GitHub repos turn Claude into a motion studio",
      "summary": "Motion graphics reel (orange, black and cream) with a cartoon presenter and a 1-2-3-4 counter. He claims that 20 free GitHub repos turn Claude into a motion studio and that you only need 4. He shows each one with a demo and ends by asking to look at the pinned comment, where the 20 links are. The reel itself claims to be rendered with HyperFrames and published with Uplika.",
      "captions": {
       "tag": "en",
@@ -599,6 +600,7 @@
        "html": "<ul><li>Testez les 4 dépôts et vérifiez les étoiles et les licences sur GitHub avant de citer des chiffres.</li><li>Utile comme exemple de bobine de produit avec CTA pour un commentaire publié.</li><li>Le texte et la description à l&#x27;écran donnent la liste des exigences ; Les liens ne sont pas dans la vidéo.</li></ul>"
       }
      ],
+     "title": "20 dépôts GitHub gratuits transforment Claude en studio de mouvement",
      "summary": "Bobine d'animation graphique (orange, noir et crème) avec un présentateur de dessin animé et un compteur 1-2-3-4. Il affirme que 20 dépôts GitHub gratuits transforment Claude en studio d'animation et que vous n'en avez besoin que de 4. Il montre chacun avec une démo et termine en demandant de regarder le commentaire épinglé, où se trouvent les 20 liens. La bobine elle-même prétend être rendue avec HyperFrames et publiée avec Uplika.",
      "transcript": [
       {
@@ -836,6 +838,7 @@
        "html": "<ul><li>Teste todos os 4 repositórios e verifique as estrelas e licenças no GitHub antes de citar números.</li><li>Útil como exemplo de rolo de produto com CTA para um comentário postado.</li><li>O texto e a descrição na tela fornecem a lista de requisitos; Os links não estão no vídeo.</li></ul>"
       }
      ],
+     "title": "20 repositórios gratuitos do GitHub transformam Claude em um estúdio de movimento",
      "summary": "Carretel de motion graphics (laranja, preto e creme) com apresentador de desenho animado e contador 1-2-3-4. Ele afirma que 20 repositórios gratuitos do GitHub transformam Claude em um estúdio de movimento e que você só precisa de 4. Ele mostra cada um deles com uma demonstração e termina pedindo para olhar o comentário fixado, onde estão os 20 links. O próprio rolo afirma ser renderizado com HyperFrames e publicado com Uplika.",
      "transcript": [
       {
@@ -1079,6 +1082,7 @@
     "frames/f_024.jpg",
     "raw/video.info.json",
     "analysis.md",
+    "context.md",
     "meta.json",
     "report.md"
    ]
@@ -1446,6 +1450,7 @@
        "html": "<ul><li>Useful as a toolmap for a game with Godot/Unity/Unreal; verify each repo on GitHub.</li><li>The flow tip is applicable: choose engine → give the repo to Claude Code → ask him to read the documentation → write code.</li><li>Don&#x27;t take &quot;AAA&quot; literally: repos solve specific pieces (physics, terrain, effects, voxels, routes).</li></ul>"
       }
      ],
+     "title": "10 GitHub repos to build AAA-style games with Claude Code",
      "summary": "AI-generated video game clips with a cartoon narrator (suit, red tie, glasses). Features 5 free GitHub repos that allow Claude Code to build AAA-style games: Jolt Physics, Terrain3D, Effekseer, Voxel Tools, and Recast Navigation. He says the other 5 cover textures, character animation, 3D model optimization, procedural worlds, and writing your own engine. CTA: comment \"GAME\" to receive the 10 links."
     },
     "es": {
@@ -1720,6 +1725,7 @@
        "html": "<ul><li>Utile comme carte d&#x27;outils pour un jeu avec Godot/Unity/Unreal ; vérifiez chaque dépôt sur GitHub.</li><li>L&#x27;astuce flow est applicable : choisir moteur → donner le repo à Claude Code → lui demander de lire la documentation → écrire du code.</li><li>Ne prenez pas &quot;AAA&quot; au pied de la lettre : les dépôts résolvent des éléments spécifiques (physique, terrain, effets, voxels, itinéraires).</li></ul>"
       }
      ],
+     "title": "10 Dépôts GitHub pour créer des jeux de style AAA avec Claude Code",
      "summary": "Extraits de jeux vidéo générés par l'IA avec un narrateur de dessin animé (costume, cravate rouge, lunettes). Comprend 5 dépôts GitHub gratuits qui permettent à Claude Code de créer des jeux de style AAA : Jolt Physics, Terrain3D, Effekseer, Voxel Tools et Recast Navigation. Il parle des 5 autres textures de couverture, de l'animation des personnages, de l'optimisation du modèle 3D, des mondes procéduraux et de l'écriture de votre propre moteur. CTA : commentez « JEU » pour recevoir les 10 liens.",
      "transcript": [
       {
@@ -1992,6 +1998,7 @@
        "html": "<ul><li>Útil como mapa de ferramentas para um jogo com Godot/Unity/Unreal; verifique cada repositório no GitHub.</li><li>A dica de fluxo é aplicável: escolha o motor → entregue o repo para Claude Code → peça para ele ler a documentação → escreva o código.</li><li>Não interprete “AAA” literalmente: os repositórios resolvem peças específicas (física, terreno, efeitos, voxels, rotas).</li></ul>"
       }
      ],
+     "title": "10 repositórios GitHub para construir jogos estilo AAA com Claude Code",
      "summary": "Clipes de videogame gerados por IA com narrador de desenho animado (terno, gravata vermelha, óculos). Apresenta 5 repositórios GitHub gratuitos que permitem que Claude Code crie jogos no estilo AAA: Jolt Physics, Terrain3D, Effekseer, Voxel Tools e Recast Navigation. Ele diz que os outros 5 cobrem texturas, animação de personagens, otimização de modelo 3D, mundos procedurais e escrita de seu próprio mecanismo. CTA: comente “JOGO” para receber os 10 links.",
      "transcript": [
       {
@@ -2271,6 +2278,7 @@
     "frames/f_024.jpg",
     "raw/video.info.json",
     "analysis.md",
+    "context.md",
     "meta.json",
     "report.md"
    ]
@@ -2783,6 +2791,7 @@
     "frames/f_004.jpg",
     "raw/video.info.json",
     "analysis.md",
+    "context.md",
     "meta.json",
     "report.md"
    ]
@@ -4181,6 +4190,7 @@
     "frames/f_016.jpg",
     "raw/video.info.json",
     "analysis.md",
+    "context.md",
     "meta.json",
     "report.md"
    ]

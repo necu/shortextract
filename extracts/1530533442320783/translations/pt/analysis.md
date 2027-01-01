@@ -1,4 +1,4 @@
-#10 repositórios GitHub para construir jogos estilo AAA com Claude Code
+# 10 repositórios GitHub para construir jogos estilo AAA com Claude Code
 
 - Vídeo: `1530533442320783` (Facebook)
 - Autor: Cara do Explicador Técnico

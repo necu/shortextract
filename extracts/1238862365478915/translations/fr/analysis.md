@@ -1,4 +1,4 @@
-#20 dépôts GitHub gratuits transforment Claude en studio de mouvement
+# 20 dépôts GitHub gratuits transforment Claude en studio de mouvement
 
 - Vidéo : `1238862365478915` (Facebook)
 - Auteur : Uplika-officiel

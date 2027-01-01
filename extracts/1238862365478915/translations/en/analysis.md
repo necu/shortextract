@@ -1,4 +1,4 @@
-#20 free GitHub repos turn Claude into a motion studio
+# 20 free GitHub repos turn Claude into a motion studio
 
 - Video: `1238862365478915` (Facebook)
 - Author: Uplika-official

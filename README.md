@@ -13,6 +13,31 @@
 
 ![shortextract dashboard overview](docs/screenshots/overview.png)
 
+## For AI agents
+
+Any coding agent (**Freebuff**, **Claude Code**, **Codex**, **Cursor**, **Gemini CLI**, …)
+can run this project with one command and get a reviewed context pack back:
+
+```bash
+# 1. material + rules to study the video (extracts it if you pass a URL)
+.venv/Scripts/python.exe context.py "<url>" --mode sources
+# 2. the agent reads the contact sheets and writes extracts/<id>/analysis.md
+# 3. rebuild, translate, validate and return the reviewed context pack
+.venv/Scripts/python.exe context.py <id> --mode pack --to en fr
+```
+
+`--mode pack` validates the folder, refreshes the dashboard data, prints the context pack
+(Markdown, or JSON with `--json`) and saves it as `extracts/<id>/context.md`. Exit codes:
+`0` ready, `2` review errors, `1` bad input. `context.py --list` shows every video and
+its review state.
+
+Where agents learn the project:
+
+- [`AGENTS.md`](AGENTS.md) — universal agent contract (golden rules, workflow, commands, review).
+- [`docs/AGENT_GUIDE.md`](docs/AGENT_GUIDE.md) — full expert manual (schemas, recipes, internals).
+- [`llms.txt`](llms.txt) — short documentation index for LLMs.
+- [`.agents/skills/shortextract/SKILL.md`](.agents/skills/shortextract/SKILL.md) (Freebuff) · [`.claude/skills/shortextract/SKILL.md`](.claude/skills/shortextract/SKILL.md) (Claude Code) · [`GEMINI.md`](GEMINI.md) (Gemini CLI).
+
 ## What is shortextract?
 
 shortextract takes a short video URL (Facebook, Instagram, TikTok, YouTube Shorts, X)
@@ -73,6 +98,9 @@ URL ──▶ extract.py ──▶ extracts/<id>/ ──▶ agent reads frames +
 5. **Explore** (`dashboard/serve.py`): serves the built dashboard with deep
    links and mounts `extracts/` so images and videos load.
 
+For agents, `context.py --mode pack` runs steps 3–4, validates the folder and returns
+the reviewed pack; `context.py --mode sources` returns the material to write the study.
+
 ## Quick start
 
 Requirements: Python 3.11+, [Bun](https://bun.sh) 1.2+, `ffmpeg` on your `PATH`.
@@ -103,6 +131,21 @@ rebuild the dashboard data:
 
 ```bash
 .venv/Scripts/python.exe dashboard/build.py
+```
+
+### Agent loop (reviewed context pack)
+
+```bash
+# 1) extract (if URL) and get the sources + rules
+.venv/Scripts/python.exe context.py "<url>" --mode sources
+# 2) write extracts/<id>/analysis.md with your agent (7 sections, Estado: completo)
+# 3) finalize: rebuild + translate + validate + context pack
+.venv/Scripts/python.exe context.py <id> --mode pack --to en fr
+
+# review state of every video
+.venv/Scripts/python.exe context.py --list
+# JSON pack, translated to French, to a file
+.venv/Scripts/python.exe context.py <id> --mode pack --lang fr --json --out pack.json
 ```
 
 ### Translate the content (free, no API key)
@@ -182,13 +225,14 @@ extracts/
     ├── captions/                platform subtitles (.srt)
     ├── frames/                  f_###.jpg + contact_##.jpg
     ├── translations/<lang>/     analysis.md, transcript.json, captions.srt
+    ├── context.md               reviewed context pack       (context.py --mode pack)
     └── raw/                     yt-dlp info json              (not committed)
 ```
 
 ## Tech stack
 
 - **Python 3.11+**: `yt-dlp`, `faster-whisper`, `Pillow` and stdlib only
-  (`translate.py` needs no extra package).
+  (`translate.py` and `context.py` need no extra package).
 - **Dashboard**: React 19, Vite 8, Tailwind CSS 4, Motion, Lucide, TypeScript.
   The visual language comes from the Freebuff **Customer health** dashboard
   template, adapted to a video archive.

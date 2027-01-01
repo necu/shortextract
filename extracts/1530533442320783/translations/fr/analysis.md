@@ -1,4 +1,4 @@
-#10 Dépôts GitHub pour créer des jeux de style AAA avec Claude Code
+# 10 Dépôts GitHub pour créer des jeux de style AAA avec Claude Code
 
 - Vidéo : `1530533442320783` (Facebook)
 - Auteur : Tech Explainer Guy
