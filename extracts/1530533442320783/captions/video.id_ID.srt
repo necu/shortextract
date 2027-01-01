@@ -1,0 +1,139 @@
+1
+00:00:00,000 --> 00:00:02,605
+Kode sekarang dapat membuat permainan gaya triple A jika Anda
+
+2
+00:00:02,605 --> 00:00:05,282
+memberikannya sepuluh postingan ulang ini. Nomor satu, fisika kambing.
+
+3
+00:00:05,335 --> 00:00:05,965
+Itu dibangun
+
+4
+00:00:05,965 --> 00:00:08,365
+oleh seorang pengembang ke studio permainan besar dan sudah berjalan di dalam
+
+5
+00:00:08,365 --> 00:00:10,018
+permainan konsol dengan anggaran besar.
+
+6
+00:00:10,125 --> 00:00:11,565
+Pasang dan setiap sampah,
+
+7
+00:00:11,565 --> 00:00:13,805
+jatuh, dan tabrakan dalam permainan Anda bereaksi seperti yang
+
+8
+00:00:13,805 --> 00:00:14,726
+terjadi di dunia nyata.
+
+9
+00:00:14,768 --> 00:00:16,936
+Nomor dua, medan 3D untuk Goodot.
+
+10
+00:00:16,999 --> 00:00:17,244
+Ambil
+
+11
+00:00:17,245 --> 00:00:18,130
+dunia terbuka yang besar.
+
+12
+00:00:18,182 --> 00:00:20,524
+Anda dapat membentuk bukit dan lembah, rumput merah
+
+13
+00:00:20,525 --> 00:00:23,245
+muda, batu dan salju kemudian menyebar hutan di seluruh peta.
+
+14
+00:00:23,245 --> 00:00:24,403
+Nomor tiga, Epik Sear.
+
+15
+00:00:24,451 --> 00:00:26,284
+Ini adalah editor efek gratis untuk hal-hal
+
+16
+00:00:26,285 --> 00:00:29,325
+seperti api, asap, percikan api, dan ledakan mantra dan jatuh
+
+17
+00:00:29,325 --> 00:00:30,811
+langsung ke mesin permainan Anda.
+
+18
+00:00:30,906 --> 00:00:32,344
+Nomor empat, alat Foxwell untuk
+
+19
+00:00:32,345 --> 00:00:32,565
+Gado.
+
+20
+00:00:32,609 --> 00:00:34,904
+Para pemain Anda dapat membungkuk lubang di tanah, mengukir
+
+21
+00:00:34,905 --> 00:00:37,545
+gua, dan menggali terowongan, dan dunia terus membangun dirinya sendiri saat
+
+22
+00:00:37,545 --> 00:00:38,244
+mereka menjelajah.
+
+23
+00:00:38,280 --> 00:00:39,909
+Nomor 5, kami melemparkan navigasi.
+
+24
+00:00:39,964 --> 00:00:40,824
+Ini adalah teknologi
+
+25
+00:00:40,825 --> 00:00:42,951
+pencarian jalur yang digunakan di beberapa mesin permainan terbesar.
+
+26
+00:00:42,990 --> 00:00:43,144
+Musuh-musuhmu
+
+27
+00:00:43,145 --> 00:00:44,656
+mengejarmu di sekitar dinding.
+
+28
+00:00:44,753 --> 00:00:46,264
+Pemain-pemain NFL berjalan ke tempat yang
+
+29
+00:00:46,265 --> 00:00:48,413
+tepat dan kerumunan besar bergerak tanpa menabrak satu sama lain.
+
+30
+00:00:48,456 --> 00:00:48,584
+Lima
+
+31
+00:00:48,585 --> 00:00:51,465
+terakhir menangani tekstur, animasi karakter, model 3D lebih
+
+32
+00:00:51,465 --> 00:00:53,625
+cepat, dunia prosedural dan bahkan menulis mesin Anda sendiri
+
+33
+00:00:53,625 --> 00:00:54,172
+dari awal.
+
+34
+00:00:54,214 --> 00:00:56,024
+Jadi jika Anda ingin semua 10 untuk diri Anda sendiri, cukup
+
+35
+00:00:56,025 --> 00:01:00,265
+komentar permainan di bawah ini dan saya akan mengirim mereka kepada Anda.

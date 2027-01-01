@@ -1,0 +1,96 @@
+{
+  "language": "en",
+  "language_probability": 0.998,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.52,
+      "text": "23 GitHub Repos turn Claude into a motion studio."
+    },
+    {
+      "start": 3.52,
+      "end": 5.04,
+      "text": "You only need 4."
+    },
+    {
+      "start": 5.04,
+      "end": 6.48,
+      "text": "1. Hyperframes."
+    },
+    {
+      "start": 6.48,
+      "end": 8.48,
+      "text": "Over 100,000 stars."
+    },
+    {
+      "start": 8.48,
+      "end": 11.28,
+      "text": "Claude writes a web page, and this turns it into a video."
+    },
+    {
+      "start": 11.28,
+      "end": 12.96,
+      "text": "This whole reel was rendered with it."
+    },
+    {
+      "start": 12.96,
+      "end": 14.72,
+      "text": "Then posted through Uplika."
+    },
+    {
+      "start": 14.72,
+      "end": 16.32,
+      "text": "2. GSA P-Skills."
+    },
+    {
+      "start": 16.32,
+      "end": 17.36,
+      "text": "The official set."
+    },
+    {
+      "start": 17.36,
+      "end": 19.04,
+      "text": "They teach Claude timing and easing."
+    },
+    {
+      "start": 19.04,
+      "end": 21.2,
+      "text": "So things glide in instead of snapping."
+    },
+    {
+      "start": 21.2,
+      "end": 23.12,
+      "text": "3. MCP for Blender."
+    },
+    {
+      "start": 23.12,
+      "end": 24.72,
+      "text": "Describe a 3D scene."
+    },
+    {
+      "start": 24.72,
+      "end": 27.2,
+      "text": "And Claude builds it in your open Blender file."
+    },
+    {
+      "start": 27.2,
+      "end": 28.96,
+      "text": "4. Video Shotcraft."
+    },
+    {
+      "start": 28.96,
+      "end": 31.04,
+      "text": "150 Ready Made Promot shots."
+    },
+    {
+      "start": 31.04,
+      "end": 33.84,
+      "text": "Claude fills them with your screens and you can edit each one."
+    },
+    {
+      "start": 33.84,
+      "end": 35.84,
+      "text": "Check the pinned comment for all 20."
+    }
+  ]
+}

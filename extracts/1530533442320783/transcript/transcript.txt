@@ -1,0 +1,24 @@
+[   0.0s] The club code can now build triple-a-style games if you give it these 10-github repos.
+[   3.8s] Number one, Zoltz Physics.
+[   5.6s] It was built by a developer at a major game studio and it's already running inside Big
+[   8.8s] Budget Consul game.
+[   9.8s] Plug it in and every trash fall and collision in your game reacts the way it would in
+[  13.8s] the real world.
+[  14.8s] Number two, terrain 3D or good old.
+[  17.0s] Thank you, Joe-Ban-Werls.
+[  18.5s] You can chase hills and valleys, paint grass, rock and snow, then scatter forests across
+[  22.4s] the whole map.
+[  23.4s] Number three, Epic Seer.
+[  24.4s] It's a free-effects editor for things like fire, smoke, spark, and spell blasts.
+[  28.8s] It drops straight into your game industry.
+[  30.6s] Number four, Boxal Tools for Gado.
+[  32.9s] Your players can blow holes in the ground, carve out caves and dig tunnels, and the world keeps
+[  36.7s] building itself as they explore.
+[  38.4s] Number five, Recast Navigation.
+[  40.4s] This is the past finding tech used in some of the biggest game engines.
+[  43.2s] Your enemies chase you around walls, NPCs walk to the right spot, and big crowds move without
+[  47.4s] crashing into each other.
+[  48.4s] The last five handle textures, character animations, faster 3D models, procedural worlds, and even
+[  52.9s] writing your own engine from scratch.
+[  54.1s] So if you want to all tend to yourselves, just comment, game below, and I'll send them
+[  57.6s] through.

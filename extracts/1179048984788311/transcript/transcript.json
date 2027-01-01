@@ -1,0 +1,36 @@
+{
+  "language": "en",
+  "language_probability": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.4,
+      "text": "These four free GitHub repos turn Claude into a full motion studio, and number four makes the whole promo for you."
+    },
+    {
+      "start": 6.4,
+      "end": 16.0,
+      "text": "1. Hyper frames, with 87,000 stars. Claude writes your animation as plain HTML, and it renders straight to video. This whole reel was made with it."
+    },
+    {
+      "start": 16.0,
+      "end": 24.0,
+      "text": "2. Gsap skills, made by Greensock themselves. They teach Claude real easing and timelines, so your motion stops looking robotic."
+    },
+    {
+      "start": 24.0,
+      "end": 30.0,
+      "text": "3. Blender MCP, Claude drives Blender for you. Ask for a 3D scene, and it builds it in front of you."
+    },
+    {
+      "start": 30.0,
+      "end": 38.0,
+      "text": "4. Video shot craft, pointed at your product, and it makes a cinematic promo in Claude code or codex, shot by shot with beat sync and sound."
+    },
+    {
+      "start": 38.0,
+      "end": 42.0,
+      "text": "Comment motion, and I'll send you all 4 plus 16 more."
+    }
+  ]
+}

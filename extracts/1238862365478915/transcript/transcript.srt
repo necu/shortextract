@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:03,520
+23 GitHub Repos turn Claude into a motion studio.
+
+2
+00:00:03,520 --> 00:00:05,040
+You only need 4.
+
+3
+00:00:05,040 --> 00:00:06,480
+1. Hyperframes.
+
+4
+00:00:06,480 --> 00:00:08,480
+Over 100,000 stars.
+
+5
+00:00:08,480 --> 00:00:11,280
+Claude writes a web page, and this turns it into a video.
+
+6
+00:00:11,280 --> 00:00:12,960
+This whole reel was rendered with it.
+
+7
+00:00:12,960 --> 00:00:14,720
+Then posted through Uplika.
+
+8
+00:00:14,720 --> 00:00:16,320
+2. GSA P-Skills.
+
+9
+00:00:16,320 --> 00:00:17,360
+The official set.
+
+10
+00:00:17,360 --> 00:00:19,040
+They teach Claude timing and easing.
+
+11
+00:00:19,040 --> 00:00:21,200
+So things glide in instead of snapping.
+
+12
+00:00:21,200 --> 00:00:23,120
+3. MCP for Blender.
+
+13
+00:00:23,120 --> 00:00:24,720
+Describe a 3D scene.
+
+14
+00:00:24,720 --> 00:00:27,200
+And Claude builds it in your open Blender file.
+
+15
+00:00:27,200 --> 00:00:28,960
+4. Video Shotcraft.
+
+16
+00:00:28,960 --> 00:00:31,040
+150 Ready Made Promot shots.
+
+17
+00:00:31,040 --> 00:00:33,840
+Claude fills them with your screens and you can edit each one.
+
+18
+00:00:33,840 --> 00:00:35,840
+Check the pinned comment for all 20.

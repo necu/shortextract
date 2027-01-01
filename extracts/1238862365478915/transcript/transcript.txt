@@ -1,0 +1,18 @@
+[   0.0s] 23 GitHub Repos turn Claude into a motion studio.
+[   3.5s] You only need 4.
+[   5.0s] 1. Hyperframes.
+[   6.5s] Over 100,000 stars.
+[   8.5s] Claude writes a web page, and this turns it into a video.
+[  11.3s] This whole reel was rendered with it.
+[  13.0s] Then posted through Uplika.
+[  14.7s] 2. GSA P-Skills.
+[  16.3s] The official set.
+[  17.4s] They teach Claude timing and easing.
+[  19.0s] So things glide in instead of snapping.
+[  21.2s] 3. MCP for Blender.
+[  23.1s] Describe a 3D scene.
+[  24.7s] And Claude builds it in your open Blender file.
+[  27.2s] 4. Video Shotcraft.
+[  29.0s] 150 Ready Made Promot shots.
+[  31.0s] Claude fills them with your screens and you can edit each one.
+[  33.8s] Check the pinned comment for all 20.

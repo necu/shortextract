@@ -1,0 +1,126 @@
+{
+  "language": "en",
+  "language_probability": 0.994,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.76,
+      "text": "The club code can now build triple-a-style games if you give it these 10-github repos."
+    },
+    {
+      "start": 3.76,
+      "end": 5.6,
+      "text": "Number one, Zoltz Physics."
+    },
+    {
+      "start": 5.6,
+      "end": 8.76,
+      "text": "It was built by a developer at a major game studio and it's already running inside Big"
+    },
+    {
+      "start": 8.76,
+      "end": 9.76,
+      "text": "Budget Consul game."
+    },
+    {
+      "start": 9.76,
+      "end": 13.76,
+      "text": "Plug it in and every trash fall and collision in your game reacts the way it would in"
+    },
+    {
+      "start": 13.76,
+      "end": 14.76,
+      "text": "the real world."
+    },
+    {
+      "start": 14.76,
+      "end": 17.0,
+      "text": "Number two, terrain 3D or good old."
+    },
+    {
+      "start": 17.0,
+      "end": 18.52,
+      "text": "Thank you, Joe-Ban-Werls."
+    },
+    {
+      "start": 18.52,
+      "end": 22.4,
+      "text": "You can chase hills and valleys, paint grass, rock and snow, then scatter forests across"
+    },
+    {
+      "start": 22.4,
+      "end": 23.4,
+      "text": "the whole map."
+    },
+    {
+      "start": 23.4,
+      "end": 24.4,
+      "text": "Number three, Epic Seer."
+    },
+    {
+      "start": 24.4,
+      "end": 28.84,
+      "text": "It's a free-effects editor for things like fire, smoke, spark, and spell blasts."
+    },
+    {
+      "start": 28.84,
+      "end": 30.64,
+      "text": "It drops straight into your game industry."
+    },
+    {
+      "start": 30.64,
+      "end": 32.92,
+      "text": "Number four, Boxal Tools for Gado."
+    },
+    {
+      "start": 32.92,
+      "end": 36.68,
+      "text": "Your players can blow holes in the ground, carve out caves and dig tunnels, and the world keeps"
+    },
+    {
+      "start": 36.68,
+      "end": 38.4,
+      "text": "building itself as they explore."
+    },
+    {
+      "start": 38.4,
+      "end": 40.44,
+      "text": "Number five, Recast Navigation."
+    },
+    {
+      "start": 40.44,
+      "end": 43.16,
+      "text": "This is the past finding tech used in some of the biggest game engines."
+    },
+    {
+      "start": 43.16,
+      "end": 47.36,
+      "text": "Your enemies chase you around walls, NPCs walk to the right spot, and big crowds move without"
+    },
+    {
+      "start": 47.36,
+      "end": 48.44,
+      "text": "crashing into each other."
+    },
+    {
+      "start": 48.44,
+      "end": 52.88,
+      "text": "The last five handle textures, character animations, faster 3D models, procedural worlds, and even"
+    },
+    {
+      "start": 52.88,
+      "end": 54.08,
+      "text": "writing your own engine from scratch."
+    },
+    {
+      "start": 54.08,
+      "end": 57.6,
+      "text": "So if you want to all tend to yourselves, just comment, game below, and I'll send them"
+    },
+    {
+      "start": 57.6,
+      "end": 58.6,
+      "text": "through."
+    }
+  ]
+}

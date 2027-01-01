@@ -1,0 +1,139 @@
+1
+00:00:00,000 --> 00:00:02,605
+Mã hiện có thể xây dựng trò chơi phong cách ba A nếu bạn
+
+2
+00:00:02,605 --> 00:00:05,282
+đưa nó 10 bài đăng lại GitHub này. Số một, vật lý dê.
+
+3
+00:00:05,335 --> 00:00:05,965
+Nó được xây
+
+4
+00:00:05,965 --> 00:00:08,365
+dựng bởi một nhà phát triển cho studio trò chơi lớn và nó đã được chạy
+
+5
+00:00:08,365 --> 00:00:10,018
+trong trò chơi máy điều khiển ngân sách lớn.
+
+6
+00:00:10,125 --> 00:00:11,565
+Cắm nó vào và tất cả rác
+
+7
+00:00:11,565 --> 00:00:13,805
+rưởi, rơi và va chạm trong trò chơi của bạn phản ứng theo cách nó
+
+8
+00:00:13,805 --> 00:00:14,726
+sẽ trong thế giới thực.
+
+9
+00:00:14,768 --> 00:00:16,936
+Số hai, địa hình 3D cho Goodot.
+
+10
+00:00:16,999 --> 00:00:17,244
+Hãy đón
+
+11
+00:00:17,245 --> 00:00:18,130
+nhận những thế giới rộng lớn mở.
+
+12
+00:00:18,182 --> 00:00:20,524
+Bạn có thể tạo hình đồi và thung lũng, cỏ
+
+13
+00:00:20,525 --> 00:00:23,245
+hồng, đá và tuyết sau đó rải rác rừng khắp bản đồ.
+
+14
+00:00:23,245 --> 00:00:24,403
+Số ba, Epic Sear.
+
+15
+00:00:24,451 --> 00:00:26,284
+Đó là một bộ chỉnh sửa hiệu ứng miễn phí
+
+16
+00:00:26,285 --> 00:00:29,325
+cho những thứ như lửa, khói, tia lửa, và vụ nổ chính tả và nó rơi
+
+17
+00:00:29,325 --> 00:00:30,811
+thẳng vào động cơ trò chơi của bạn.
+
+18
+00:00:30,906 --> 00:00:32,344
+Số 4, công cụ foxwell cho
+
+19
+00:00:32,345 --> 00:00:32,565
+Gado.
+
+20
+00:00:32,609 --> 00:00:34,904
+Những người chơi của bạn có thể cúi đầu những lỗ dưới đất,
+
+21
+00:00:34,905 --> 00:00:37,545
+khắc khoải hang động và đào đường hầm, và thế giới tiếp tục xây dựng chính
+
+22
+00:00:37,545 --> 00:00:38,244
+mình khi họ khám phá.
+
+23
+00:00:38,280 --> 00:00:39,909
+Số 5, chúng tôi thực hiện điều hướng.
+
+24
+00:00:39,964 --> 00:00:40,824
+Đây là con đường tìm
+
+25
+00:00:40,825 --> 00:00:42,951
+kiếm công nghệ được sử dụng trong một số các động cơ trò chơi lớn nhất.
+
+26
+00:00:42,990 --> 00:00:43,144
+Kẻ thù
+
+27
+00:00:43,145 --> 00:00:44,656
+của bạn đuổi theo bạn xung quanh những bức tường.
+
+28
+00:00:44,753 --> 00:00:46,264
+Các NPC đi bộ đến đúng chỗ
+
+29
+00:00:46,265 --> 00:00:48,413
+và đám đông lớn di chuyển mà không đâm vào nhau.
+
+30
+00:00:48,456 --> 00:00:48,584
+Năm
+
+31
+00:00:48,585 --> 00:00:51,465
+kết cấu tay cầm cuối cùng, hoạt hình nhân vật, mô hình 3D nhanh
+
+32
+00:00:51,465 --> 00:00:53,625
+hơn, thế giới thủ tục và thậm chí viết động cơ của riêng
+
+33
+00:00:53,625 --> 00:00:54,172
+bạn từ đầu.
+
+34
+00:00:54,214 --> 00:00:56,024
+Vậy nên bạn nào muốn cả 10 cho bản thân
+
+35
+00:00:56,025 --> 00:01:00,265
+mình thì cmt game bên dưới mình gửi cho nhé.

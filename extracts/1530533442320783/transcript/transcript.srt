@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:03,760
+The club code can now build triple-a-style games if you give it these 10-github repos.
+
+2
+00:00:03,760 --> 00:00:05,600
+Number one, Zoltz Physics.
+
+3
+00:00:05,600 --> 00:00:08,760
+It was built by a developer at a major game studio and it's already running inside Big
+
+4
+00:00:08,760 --> 00:00:09,760
+Budget Consul game.
+
+5
+00:00:09,760 --> 00:00:13,760
+Plug it in and every trash fall and collision in your game reacts the way it would in
+
+6
+00:00:13,760 --> 00:00:14,760
+the real world.
+
+7
+00:00:14,760 --> 00:00:17,000
+Number two, terrain 3D or good old.
+
+8
+00:00:17,000 --> 00:00:18,520
+Thank you, Joe-Ban-Werls.
+
+9
+00:00:18,520 --> 00:00:22,400
+You can chase hills and valleys, paint grass, rock and snow, then scatter forests across
+
+10
+00:00:22,400 --> 00:00:23,400
+the whole map.
+
+11
+00:00:23,400 --> 00:00:24,400
+Number three, Epic Seer.
+
+12
+00:00:24,400 --> 00:00:28,840
+It's a free-effects editor for things like fire, smoke, spark, and spell blasts.
+
+13
+00:00:28,840 --> 00:00:30,640
+It drops straight into your game industry.
+
+14
+00:00:30,640 --> 00:00:32,920
+Number four, Boxal Tools for Gado.
+
+15
+00:00:32,920 --> 00:00:36,680
+Your players can blow holes in the ground, carve out caves and dig tunnels, and the world keeps
+
+16
+00:00:36,680 --> 00:00:38,400
+building itself as they explore.
+
+17
+00:00:38,400 --> 00:00:40,440
+Number five, Recast Navigation.
+
+18
+00:00:40,440 --> 00:00:43,160
+This is the past finding tech used in some of the biggest game engines.
+
+19
+00:00:43,160 --> 00:00:47,360
+Your enemies chase you around walls, NPCs walk to the right spot, and big crowds move without
+
+20
+00:00:47,360 --> 00:00:48,440
+crashing into each other.
+
+21
+00:00:48,440 --> 00:00:52,880
+The last five handle textures, character animations, faster 3D models, procedural worlds, and even
+
+22
+00:00:52,880 --> 00:00:54,080
+writing your own engine from scratch.
+
+23
+00:00:54,080 --> 00:00:57,600
+So if you want to all tend to yourselves, just comment, game below, and I'll send them
+
+24
+00:00:57,600 --> 00:00:58,600
+through.

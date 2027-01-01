@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "1179048984788311",
+  "platform": "Facebook",
+  "url": "https://m.facebook.com/watch/?v=1179048984788311&_rdr",
+  "title": "66 shares · 422 comments | Comment \"MOTION\" and I'll send you the link (all 4 + 16 more motion repos).. These 4 free GitHub repos turn Claude into a full motion studio 🎬 1. HyperFrames (87K ★): Claude writes your animation as plain HTML and it renders straight to MP4. This whole reel was made with it. 2. GSAP Skills: official skills from GreenSock that teach Claude real easing and timelines, so your motion stops looking robotic. 3. Blender MCP: Claude drives Blender for you. Ask for a 3D scene and it builds it in front of you (a community project, not by the Blender Foundation). 4. Video Shotcraft: point it at your product and it makes a cinematic promo in Claude Code or Codex, shot by shot, with beat sync and sound. All free and open source (Apache-2.0 / MIT). #claudecode #claude #ai #motiondesign #animation w | Ahmed Al-Ghaili",
+  "description": "Comment \"MOTION\" and I'll send you the link (all 4 + 16 more motion repos)..\n\nThese 4 free GitHub repos turn Claude into a full motion studio 🎬\n\n1. HyperFrames (87K ★): Claude writes your animation as plain HTML and it renders straight to MP4. This whole reel was made with it.\n2. GSAP Skills: official skills from GreenSock that teach Claude real easing and timelines, so your motion stops looking robotic.\n3. Blender MCP: Claude drives Blender for you. Ask for a 3D scene and it builds it in front of you (a community project, not by the Blender Foundation).\n4. Video Shotcraft: point it at your product and it makes a cinematic promo in Claude Code or Codex, shot by shot, with beat sync and sound.\n\nAll free and open source (Apache-2.0 / MIT).\n\n#claudecode #claude #ai #motiondesign #animation w",
+  "uploader": "Ahmed Al-Ghaili",
+  "duration_s": 42.75,
+  "upload_date": "20261120",
+  "stats": {
+    "views": 18268,
+    "likes": null,
+    "comments": null
+  },
+  "language": "en",
+  "frames": {
+    "count": 24,
+    "interval_s": 1.781,
+    "sheets": [
+      "contact_01.jpg",
+      "contact_02.jpg"
+    ]
+  },
+  "analysis": {
+    "file": "analysis.md",
+    "status": "complete"
+  },
+  "files": [
+    "media/audio.wav",
+    "media/video.mp4",
+    "transcript/transcript.json",
+    "transcript/transcript.srt",
+    "transcript/transcript.txt",
+    "frames/contact_01.jpg",
+    "frames/contact_02.jpg",
+    "frames/f_001.jpg",
+    "frames/f_002.jpg",
+    "frames/f_003.jpg",
+    "frames/f_004.jpg",
+    "frames/f_005.jpg",
+    "frames/f_006.jpg",
+    "frames/f_007.jpg",
+    "frames/f_008.jpg",
+    "frames/f_009.jpg",
+    "frames/f_010.jpg",
+    "frames/f_011.jpg",
+    "frames/f_012.jpg",
+    "frames/f_013.jpg",
+    "frames/f_014.jpg",
+    "frames/f_015.jpg",
+    "frames/f_016.jpg",
+    "frames/f_017.jpg",
+    "frames/f_018.jpg",
+    "frames/f_019.jpg",
+    "frames/f_020.jpg",
+    "frames/f_021.jpg",
+    "frames/f_022.jpg",
+    "frames/f_023.jpg",
+    "frames/f_024.jpg",
+    "raw/video.info.json",
+    "analysis.md",
+    "meta.json",
+    "report.md"
+  ]
+}

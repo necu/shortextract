@@ -1,0 +1,139 @@
+1
+00:00:00,000 --> 00:00:02,605
+Code ahora puede construir juegos de estilo triple A si le das estos
+
+2
+00:00:02,605 --> 00:00:05,282
+diez republicanos de GitHub. Número uno, física de cabras.
+
+3
+00:00:05,335 --> 00:00:05,965
+Fue construido por
+
+4
+00:00:05,965 --> 00:00:08,365
+un desarrollador para un estudio de juegos importante y ya se está ejecutando dentro
+
+5
+00:00:08,365 --> 00:00:10,018
+de un juego de consola de gran presupuesto.
+
+6
+00:00:10,125 --> 00:00:11,565
+Conéctalo y cada basura, caída
+
+7
+00:00:11,565 --> 00:00:13,805
+y colisión en tu juego reacciona de la forma en que lo haría en
+
+8
+00:00:13,805 --> 00:00:14,726
+el mundo real.
+
+9
+00:00:14,768 --> 00:00:16,936
+Número dos, terreno 3D para Goodot.
+
+10
+00:00:16,999 --> 00:00:17,244
+Toma
+
+11
+00:00:17,245 --> 00:00:18,130
+grandes mundos abiertos.
+
+12
+00:00:18,182 --> 00:00:20,524
+Puedes moldear colinas y valles, hierba rosa,
+
+13
+00:00:20,525 --> 00:00:23,245
+roca y nieve y luego dispersar bosques por todo el mapa.
+
+14
+00:00:23,245 --> 00:00:24,403
+Número tres, Epic Sear.
+
+15
+00:00:24,451 --> 00:00:26,284
+Es un editor de efectos gratuitos para
+
+16
+00:00:26,285 --> 00:00:29,325
+cosas como fuego, humo, chispas y hechizos y cae
+
+17
+00:00:29,325 --> 00:00:30,811
+directamente en el motor de tu juego.
+
+18
+00:00:30,906 --> 00:00:32,344
+Número cuatro, herramientas Foxwell
+
+19
+00:00:32,345 --> 00:00:32,565
+para Gado.
+
+20
+00:00:32,609 --> 00:00:34,904
+Tus jugadores pueden hacer agujeros en el suelo, esculpir
+
+21
+00:00:34,905 --> 00:00:37,545
+cuevas y cavar túneles, y el mundo sigue construyéndose a medida
+
+22
+00:00:37,545 --> 00:00:38,244
+que exploran.
+
+23
+00:00:38,280 --> 00:00:39,909
+Número 5, lanzamos navegación.
+
+24
+00:00:39,964 --> 00:00:40,824
+Esta es la tecnología
+
+25
+00:00:40,825 --> 00:00:42,951
+de búsqueda de caminos usada en algunos de los motores de juego más grandes.
+
+26
+00:00:42,990 --> 00:00:43,144
+Tus
+
+27
+00:00:43,145 --> 00:00:44,656
+enemigos te persiguen alrededor de las paredes.
+
+28
+00:00:44,753 --> 00:00:46,264
+Los NPCs caminan hacia el lugar
+
+29
+00:00:46,265 --> 00:00:48,413
+correcto y grandes multitudes se mueven sin chocar entre sí.
+
+30
+00:00:48,456 --> 00:00:48,584
+Las
+
+31
+00:00:48,585 --> 00:00:51,465
+últimas cinco texturas de manejo, animación de personajes, modelos 3D
+
+32
+00:00:51,465 --> 00:00:53,625
+más rápidos, mundo de los procedimientos e incluso escribir tu propio
+
+33
+00:00:53,625 --> 00:00:54,172
+motor desde cero.
+
+34
+00:00:54,214 --> 00:00:56,024
+Así que si quieren los 10 para ustedes mismos,
+
+35
+00:00:56,025 --> 00:01:00,265
+simplemente comenten el juego abajo y se los enviaré.

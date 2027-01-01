@@ -1,0 +1,139 @@
+1
+00:00:00,000 --> 00:00:02,605
+O código pode agora construir jogos de estilo triplo A se lhe
+
+2
+00:00:02,605 --> 00:00:05,282
+der estes dez repost GitHub. Número um, física de cabras.
+
+3
+00:00:05,335 --> 00:00:05,965
+Foi construído
+
+4
+00:00:05,965 --> 00:00:08,365
+por um desenvolvedor para um grande estúdio de jogos e já está rodando dentro
+
+5
+00:00:08,365 --> 00:00:10,018
+de um jogo de console de grande orçamento.
+
+6
+00:00:10,125 --> 00:00:11,565
+Liga-o e cada lixo, queda
+
+7
+00:00:11,565 --> 00:00:13,805
+e colisão no teu jogo reage da forma que faria no
+
+8
+00:00:13,805 --> 00:00:14,726
+mundo real.
+
+9
+00:00:14,768 --> 00:00:16,936
+Número dois, terreno 3D para Goodot.
+
+10
+00:00:16,999 --> 00:00:17,244
+Pegue
+
+11
+00:00:17,245 --> 00:00:18,130
+mundos abertos enormes.
+
+12
+00:00:18,182 --> 00:00:20,524
+Você pode moldar colinas e vales, erva rosa,
+
+13
+00:00:20,525 --> 00:00:23,245
+rocha e neve e depois espalhar florestas por todo o mapa.
+
+14
+00:00:23,245 --> 00:00:24,403
+Número três, Epic Sear.
+
+15
+00:00:24,451 --> 00:00:26,284
+É um editor de efeitos gratuito para
+
+16
+00:00:26,285 --> 00:00:29,325
+coisas como fogo, fumo, faíscas e explosão de feitiços e
+
+17
+00:00:29,325 --> 00:00:30,811
+cai diretamente no seu motor de jogo.
+
+18
+00:00:30,906 --> 00:00:32,344
+Número quatro, ferramentas Foxwell para
+
+19
+00:00:32,345 --> 00:00:32,565
+o Gado.
+
+20
+00:00:32,609 --> 00:00:34,904
+Seus jogadores podem fazer buracos no chão, esculpir
+
+21
+00:00:34,905 --> 00:00:37,545
+cavernas e escavar túneis, e o mundo continua se construindo
+
+22
+00:00:37,545 --> 00:00:38,244
+enquanto exploram.
+
+23
+00:00:38,280 --> 00:00:39,909
+Número 5, lançamos navegação.
+
+24
+00:00:39,964 --> 00:00:40,824
+Este é o caminho
+
+25
+00:00:40,825 --> 00:00:42,951
+para encontrar tecnologia usada em alguns dos maiores motores de jogo.
+
+26
+00:00:42,990 --> 00:00:43,144
+Os teus
+
+27
+00:00:43,145 --> 00:00:44,656
+inimigos perseguem-te ao redor das muralhas.
+
+28
+00:00:44,753 --> 00:00:46,264
+NPCs caminham para o lugar certo e
+
+29
+00:00:46,265 --> 00:00:48,413
+grandes multidões movem-se sem bater uns contra os outros.
+
+30
+00:00:48,456 --> 00:00:48,584
+As
+
+31
+00:00:48,585 --> 00:00:51,465
+últimas cinco texturas de alça, animação de personagens, modelos
+
+32
+00:00:51,465 --> 00:00:53,625
+3D mais rápidos, mundo processual e até mesmo escrever o seu próprio
+
+33
+00:00:53,625 --> 00:00:54,172
+motor do zero.
+
+34
+00:00:54,214 --> 00:00:56,024
+Então, se quiserem os 10 para vocês, basta
+
+35
+00:00:56,025 --> 00:01:00,265
+comentar jogo abaixo que eu envio para vocês.

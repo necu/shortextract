@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:06,400
+These four free GitHub repos turn Claude into a full motion studio, and number four makes the whole promo for you.
+
+2
+00:00:06,400 --> 00:00:16,000
+1. Hyper frames, with 87,000 stars. Claude writes your animation as plain HTML, and it renders straight to video. This whole reel was made with it.
+
+3
+00:00:16,000 --> 00:00:24,000
+2. Gsap skills, made by Greensock themselves. They teach Claude real easing and timelines, so your motion stops looking robotic.
+
+4
+00:00:24,000 --> 00:00:30,000
+3. Blender MCP, Claude drives Blender for you. Ask for a 3D scene, and it builds it in front of you.
+
+5
+00:00:30,000 --> 00:00:38,000
+4. Video shot craft, pointed at your product, and it makes a cinematic promo in Claude code or codex, shot by shot with beat sync and sound.
+
+6
+00:00:38,000 --> 00:00:42,000
+Comment motion, and I'll send you all 4 plus 16 more.

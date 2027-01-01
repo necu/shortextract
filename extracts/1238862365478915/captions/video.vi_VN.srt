@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:03,401
+20 bản đăng lại GitHub miễn phí biến Claude thành một studio chuyển động.
+
+2
+00:00:03,401 --> 00:00:04,891
+Bạn chỉ cần bốn người.
+
+3
+00:00:04,929 --> 00:00:06,381
+Một, khung hyperframes.
+
+4
+00:00:06,461 --> 00:00:07,481
+Hơn 100.000
+
+5
+00:00:07,481 --> 00:00:07,826
+ngôi sao.
+
+6
+00:00:07,883 --> 00:00:11,160
+Claude viết một trang web và điều này biến nó thành một video.
+
+7
+00:00:11,161 --> 00:00:12,861
+Toàn bộ thước phim này đã được hiển thị với nó.
+
+8
+00:00:12,906 --> 00:00:13,800
+Sau đó đăng nó qua
+
+9
+00:00:13,801 --> 00:00:14,306
+Uplika.
+
+10
+00:00:14,366 --> 00:00:16,979
+Hai, kỹ năng GSAP, bộ chính thức.
+
+11
+00:00:17,052 --> 00:00:18,280
+Họ dạy Claude thời
+
+12
+00:00:18,281 --> 00:00:20,921
+gian và giải thoát để những thứ lướt qua thay vì giật giật.
+
+13
+00:00:20,921 --> 00:00:22,728
+Ba, MCP cho Blender.
+
+14
+00:00:22,885 --> 00:00:25,320
+Mô tả cảnh 3 D và Claude xây dựng
+
+15
+00:00:25,321 --> 00:00:27,541
+nó trong tập tin máy xay sinh tố mở của bạn.
+
+16
+00:00:27,601 --> 00:00:28,921
+Bốn, Video Shotcraft 150 bức
+
+17
+00:00:28,921 --> 00:00:32,521
+ảnh quảng cáo, Claude lấp đầy các màn hình của bạn và bạn có
+
+18
+00:00:32,521 --> 00:00:33,672
+thể chỉnh sửa từng bức ảnh.
+
+19
+00:00:33,761 --> 00:00:35,001
+Kiểm tra bình luận đã ghim cho
+
+20
+00:00:35,001 --> 00:00:37,561
+cả hai mươi.

@@ -1,0 +1,1457 @@
+{
+ "schema": 2,
+ "generated": "2027-01-01",
+ "stats": {
+  "videos": 6,
+  "platforms": 4,
+  "duration_s": 205.52,
+  "frames": 116,
+  "analyzed": 6,
+  "views": 233898682
+ },
+ "platforms": [
+  {
+   "slug": "facebook",
+   "label": "Facebook",
+   "count": 3
+  },
+  {
+   "slug": "instagram",
+   "label": "Instagram",
+   "count": 1
+  },
+  {
+   "slug": "tiktok",
+   "label": "TikTok",
+   "count": 1
+  },
+  {
+   "slug": "youtube",
+   "label": "YouTube",
+   "count": 1
+  }
+ ],
+ "videos": [
+  {
+   "id": "1238862365478915",
+   "platform": "Facebook",
+   "platform_slug": "facebook",
+   "url": "https://m.facebook.com/watch/?v=1238862365478915&_rdr",
+   "title": "20 free GitHub repos turn Claude into a motion studio",
+   "uploader": "Uplika-official",
+   "description": "20 free GitHub repos turn Claude into a motion studio. You only need four 👇\n\n1️⃣ HyperFrames. Claude writes a web page, and this turns it into a video\n2️⃣ GSAP skills. The official set. They teach Claude timing and easing, so things glide in instead of snapping\n3️⃣ MCP for Blender. Describe a 3D scene, and Claude builds it in your open Blender file\n4️⃣ Video Shotcraft. 150 ready-made promo shots. Claude fills them with your screens, and you can edit each one\n\nThis whole reel was rendered with HyperFrames, then posted through Uplika.\n\nThe other 16 are more engines, more looks and finishing tools, like captions. The guide has a line to say to Claude for each one.\n\nBefore you start: you need Claude Code on a paid Claude plan, Node.js and FFmpeg. Blender and Video Shotcraft are optional. These are other people's projects and each one has its own licence, so check it before client work. Video Shotcraft renders with Remotion, which is free for individuals and companies of up to 3 people.\n\nTo have Claude post the finished video, connect Uplika. Nothing goes out until you say yes.\n\n📌 All 20 links and the setup prompt are in the pinned comment.\n\n#claude #claudecode #motiongraphics #github #hyperframes",
+   "duration_s": 37.2,
+   "duration_label": "0:37",
+   "upload_date": "20261231",
+   "stats": {
+    "views": 2769,
+    "likes": null,
+    "comments": null
+   },
+   "language": "en",
+   "status": "complete",
+   "thumbnail": "/extracts/1238862365478915/frames/f_001.jpg",
+   "video": "/extracts/1238862365478915/media/video.mp4",
+   "report": "/extracts/1238862365478915/report.md",
+   "analysis": "/extracts/1238862365478915/analysis.md",
+   "raw": "/extracts/1238862365478915/raw/video.info.json",
+   "sheets": [
+    "/extracts/1238862365478915/frames/contact_01.jpg",
+    "/extracts/1238862365478915/frames/contact_02.jpg"
+   ],
+   "frames": [
+    "/extracts/1238862365478915/frames/f_001.jpg",
+    "/extracts/1238862365478915/frames/f_002.jpg",
+    "/extracts/1238862365478915/frames/f_003.jpg",
+    "/extracts/1238862365478915/frames/f_004.jpg",
+    "/extracts/1238862365478915/frames/f_005.jpg",
+    "/extracts/1238862365478915/frames/f_006.jpg",
+    "/extracts/1238862365478915/frames/f_007.jpg",
+    "/extracts/1238862365478915/frames/f_008.jpg",
+    "/extracts/1238862365478915/frames/f_009.jpg",
+    "/extracts/1238862365478915/frames/f_010.jpg",
+    "/extracts/1238862365478915/frames/f_011.jpg",
+    "/extracts/1238862365478915/frames/f_012.jpg",
+    "/extracts/1238862365478915/frames/f_013.jpg",
+    "/extracts/1238862365478915/frames/f_014.jpg",
+    "/extracts/1238862365478915/frames/f_015.jpg",
+    "/extracts/1238862365478915/frames/f_016.jpg",
+    "/extracts/1238862365478915/frames/f_017.jpg",
+    "/extracts/1238862365478915/frames/f_018.jpg",
+    "/extracts/1238862365478915/frames/f_019.jpg",
+    "/extracts/1238862365478915/frames/f_020.jpg",
+    "/extracts/1238862365478915/frames/f_021.jpg",
+    "/extracts/1238862365478915/frames/f_022.jpg",
+    "/extracts/1238862365478915/frames/f_023.jpg",
+    "/extracts/1238862365478915/frames/f_024.jpg"
+   ],
+   "frame_interval": 1.55,
+   "summary": "Reel de motion graphics (naranja, negro y crema) con un presentador caricatura y un contador 1-2-3-4. Afirma que 20 repos gratuitos de GitHub convierten a Claude en un estudio de motion y que solo necesitas 4. Muestra cada uno con una demo y termina pidiendo mirar el comentario fijado, donde están los 20 enlaces. El propio reel dice estar renderizado con HyperFrames y publicado con Uplika.",
+   "sections": [
+    {
+     "title": "Resumen",
+     "raw": "Reel de motion graphics (naranja, negro y crema) con un presentador caricatura y un contador 1-2-3-4. Afirma que 20 repos gratuitos de GitHub convierten a Claude en un estudio de motion y que solo necesitas 4. Muestra cada uno con una demo y termina pidiendo mirar el comentario fijado, donde están los 20 enlaces. El propio reel dice estar renderizado con HyperFrames y publicado con Uplika.",
+     "html": "<p>Reel de motion graphics (naranja, negro y crema) con un presentador caricatura y un contador 1-2-3-4. Afirma que 20 repos gratuitos de GitHub convierten a Claude en un estudio de motion y que solo necesitas 4. Muestra cada uno con una demo y termina pidiendo mirar el comentario fijado, donde están los 20 enlaces. El propio reel dice estar renderizado con HyperFrames y publicado con Uplika.</p>"
+    },
+    {
+     "title": "Transcripción limpia",
+     "raw": "_(Corregida con el texto en pantalla y la descripción: Whisper dijo \"23 GitHub Repos\" en vez de \"20\", \"GSA P-Skills\" en vez de \"GSAP skills\" y \"Promot shots\" en vez de \"promo shots\".)_\n\n> 20 free GitHub repos turn Claude into a motion studio. You only need four.\n> 1. HyperFrames — over 100,000 stars. Claude writes a web page, and this turns it into a video. This whole reel was rendered with it, then posted through Uplika.\n> 2. GSAP skills — the official set. They teach Claude timing and easing, so things glide in instead of snapping.\n> 3. MCP for Blender — describe a 3D scene, and Claude builds it in your open Blender file.\n> 4. Video Shotcraft — 150 ready-made promo shots. Claude fills them with your screens, and you can edit each one.\n> Check the pinned comment for all 20.",
+     "html": "<p><em>(Corregida con el texto en pantalla y la descripción: Whisper dijo &quot;23 GitHub Repos&quot; en vez de &quot;20&quot;, &quot;GSA P-Skills&quot; en vez de &quot;GSAP skills&quot; y &quot;Promot shots&quot; en vez de &quot;promo shots&quot;.)</em></p>\n<blockquote>20 free GitHub repos turn Claude into a motion studio. You only need four.<br>1. HyperFrames — over 100,000 stars. Claude writes a web page, and this turns it into a video. This whole reel was rendered with it, then posted through Uplika.<br>2. GSAP skills — the official set. They teach Claude timing and easing, so things glide in instead of snapping.<br>3. MCP for Blender — describe a 3D scene, and Claude builds it in your open Blender file.<br>4. Video Shotcraft — 150 ready-made promo shots. Claude fills them with your screens, and you can edit each one.<br>Check the pinned comment for all 20.</blockquote>"
+    },
+    {
+     "title": "Qué se ve en pantalla",
+     "raw": "- 00:00-00:04 Intro: título grande \"20 FREE REPOS\", collage de logos de repos con estrellas (Whisper 145K, HyperFrames 112K, GSAP 20K, three.js 123K, Lottie 33K, Anime.js 78K, Motion Canvas 23K, tsParticles 9.2K, Rough.js 23K, Matter.js 18K, MCP for Blender 40K), presentador (chaqueta roja, gafas) y la idea \"Claude is now a motion studio\".\n- 00:05-00:13 1. HyperFrames: contador de estrellas 22,250 → 112,812 (\"GitHub stars, Dec 24, 2025\"), lema \"HTML in, MP4 out\"; ventana de código `index.html` con `<h1>Hello, motion</h1>`, `<div class=\"ball\">` y `tl.to(\".ball\", { x: 680 })`; móvil reproduciendo el reel renderizado; \"rendered, then posted through Uplika\".\n- 00:15-00:21 2. GSAP skills: título \"GSAP skills\", insignia verde \"official\", tarjetas `gsap`, `gsap-core`, `skill.md`, `skill.json`; panel \"Timing\"; comparación \"Glide vs Snap\" (bola que se desliza frente a bola que salta).\n- 00:21-00:27 3. MCP for Blender: \"MCP for Blender\", 40K estrellas; un cubo se convierte en \"a desk with a warm lamp\" y luego en una escena completa dentro del archivo de Blender; texto \"Describe a 3D scene\" → \"builds it in ... Blender file\".\n- 00:27-00:33 4. Video Shotcraft: móvil con insignia REC y \"28K\"; mosaico \"150 promo shots\" de iconos naranjas; \"Your screens\" con 3 tarjetas de toma (01, 02, 03 + añadir); \"Your app\" con interfaz de móvil y gráfico de barras naranja; rótulos \"Shot 03\", \"Your app\".\n- 00:34-00:37 Outro: comentario fijado simulado de Uplika \"All 20 repos, linked\"; lista con #14 GS 114K, #15 Matter.js 18K, #16 tsParticles 9.2K, #17 Lottie 33K, #18 FFmpeg 70K; fila de iconos de repos (GSAP skills, MCP for Blender, Video Shotcraft, Matter.js, three.js 125K); CTA \"Check the pinned comment for all 20\".",
+     "html": "<ul><li>00:00-00:04 Intro: título grande &quot;20 FREE REPOS&quot;, collage de logos de repos con estrellas (Whisper 145K, HyperFrames 112K, GSAP 20K, three.js 123K, Lottie 33K, Anime.js 78K, Motion Canvas 23K, tsParticles 9.2K, Rough.js 23K, Matter.js 18K, MCP for Blender 40K), presentador (chaqueta roja, gafas) y la idea &quot;Claude is now a motion studio&quot;.</li><li>00:05-00:13 1. HyperFrames: contador de estrellas 22,250 → 112,812 (&quot;GitHub stars, Dec 24, 2025&quot;), lema &quot;HTML in, MP4 out&quot;; ventana de código <code>index.html</code> con <code>&lt;h1&gt;Hello, motion&lt;/h1&gt;</code>, <code>&lt;div class=&quot;ball&quot;&gt;</code> y <code>tl.to(&quot;.ball&quot;, { x: 680 })</code>; móvil reproduciendo el reel renderizado; &quot;rendered, then posted through Uplika&quot;.</li><li>00:15-00:21 2. GSAP skills: título &quot;GSAP skills&quot;, insignia verde &quot;official&quot;, tarjetas <code>gsap</code>, <code>gsap-core</code>, <code>skill.md</code>, <code>skill.json</code>; panel &quot;Timing&quot;; comparación &quot;Glide vs Snap&quot; (bola que se desliza frente a bola que salta).</li><li>00:21-00:27 3. MCP for Blender: &quot;MCP for Blender&quot;, 40K estrellas; un cubo se convierte en &quot;a desk with a warm lamp&quot; y luego en una escena completa dentro del archivo de Blender; texto &quot;Describe a 3D scene&quot; → &quot;builds it in ... Blender file&quot;.</li><li>00:27-00:33 4. Video Shotcraft: móvil con insignia REC y &quot;28K&quot;; mosaico &quot;150 promo shots&quot; de iconos naranjas; &quot;Your screens&quot; con 3 tarjetas de toma (01, 02, 03 + añadir); &quot;Your app&quot; con interfaz de móvil y gráfico de barras naranja; rótulos &quot;Shot 03&quot;, &quot;Your app&quot;.</li><li>00:34-00:37 Outro: comentario fijado simulado de Uplika &quot;All 20 repos, linked&quot;; lista con #14 GS 114K, #15 Matter.js 18K, #16 tsParticles 9.2K, #17 Lottie 33K, #18 FFmpeg 70K; fila de iconos de repos (GSAP skills, MCP for Blender, Video Shotcraft, Matter.js, three.js 125K); CTA &quot;Check the pinned comment for all 20&quot;.</li></ul>"
+    },
+    {
+     "title": "Datos y recursos extraídos",
+     "raw": "- Repos destacados: HyperFrames, GSAP skills, MCP for Blender, Video Shotcraft.\n- Herramientas citadas: Claude Code, Node.js, FFmpeg, Blender, Remotion, Uplika (publicación).\n- Cifras que da el video: HyperFrames \"over 100,000 stars\"; contador 22,250 → 112,812 (24 dic 2025); 150 tomas promocionales; 20 repos en total (16 restantes sin nombrar: \"more engines, more looks and finishing tools, like captions\").\n- Requisitos (descripción): Claude Code en un plan de Claude de pago, Node.js y FFmpeg. Blender y Video Shotcraft son opcionales.\n- Avisos (descripción): cada repo tiene su licencia (revisar antes de trabajo con clientes); Video Shotcraft usa Remotion, gratis para individuos y empresas de hasta 3 personas; Uplika no publica nada hasta que lo confirmas.\n- Enlace: comentario fijado con los 20 enlaces y el prompt de configuración.\n- Hashtags: #claude #claudecode #motiongraphics #github #hyperframes.",
+     "html": "<ul><li>Repos destacados: HyperFrames, GSAP skills, MCP for Blender, Video Shotcraft.</li><li>Herramientas citadas: Claude Code, Node.js, FFmpeg, Blender, Remotion, Uplika (publicación).</li><li>Cifras que da el video: HyperFrames &quot;over 100,000 stars&quot;; contador 22,250 → 112,812 (24 dic 2025); 150 tomas promocionales; 20 repos en total (16 restantes sin nombrar: &quot;more engines, more looks and finishing tools, like captions&quot;).</li><li>Requisitos (descripción): Claude Code en un plan de Claude de pago, Node.js y FFmpeg. Blender y Video Shotcraft son opcionales.</li><li>Avisos (descripción): cada repo tiene su licencia (revisar antes de trabajo con clientes); Video Shotcraft usa Remotion, gratis para individuos y empresas de hasta 3 personas; Uplika no publica nada hasta que lo confirmas.</li><li>Enlace: comentario fijado con los 20 enlaces y el prompt de configuración.</li><li>Hashtags: #claude #claudecode #motiongraphics #github #hyperframes.</li></ul>"
+    },
+    {
+     "title": "Estructura y técnicas",
+     "raw": "- Gancho: \"20 repos, solo necesitas 4\" (reduce la carga percibida).\n- Lista numerada con contador 1-2-3-4 y una demo visual por repo.\n- Prueba de producto: el reel está hecho con HyperFrames y publicado con Uplika; se usa a sí mismo como demostración.\n- CTA único: mirar el comentario fijado.\n- Motion graphics como prueba de calidad; ritmo rápido, 37 s.",
+     "html": "<ul><li>Gancho: &quot;20 repos, solo necesitas 4&quot; (reduce la carga percibida).</li><li>Lista numerada con contador 1-2-3-4 y una demo visual por repo.</li><li>Prueba de producto: el reel está hecho con HyperFrames y publicado con Uplika; se usa a sí mismo como demostración.</li><li>CTA único: mirar el comentario fijado.</li><li>Motion graphics como prueba de calidad; ritmo rápido, 37 s.</li></ul>"
+    },
+    {
+     "title": "Puntos fuertes y débiles",
+     "raw": "- Fuerte: demos concretas, requisitos reales, avisos de licencia, prueba propia del flujo.\n- Débil: las cifras de estrellas son instantáneas ilustrativas y no coinciden con el otro reel (HyperFrames 112K aquí, 87K allí); 16 repos no se nombran; los enlaces viven fuera del video (comentario fijado); el tono es más promocional que técnico.",
+     "html": "<ul><li>Fuerte: demos concretas, requisitos reales, avisos de licencia, prueba propia del flujo.</li><li>Débil: las cifras de estrellas son instantáneas ilustrativas y no coinciden con el otro reel (HyperFrames 112K aquí, 87K allí); 16 repos no se nombran; los enlaces viven fuera del video (comentario fijado); el tono es más promocional que técnico.</li></ul>"
+    },
+    {
+     "title": "Conclusiones y acciones",
+     "raw": "- Probar los 4 repos y verificar estrellas y licencias en GitHub antes de citar cifras.\n- Útil como ejemplo de reel de producto con CTA a comentario fijado.\n- El texto en pantalla y la descripción dan la lista de requisitos; los enlaces no están en el video.",
+     "html": "<ul><li>Probar los 4 repos y verificar estrellas y licencias en GitHub antes de citar cifras.</li><li>Útil como ejemplo de reel de producto con CTA a comentario fijado.</li><li>El texto en pantalla y la descripción dan la lista de requisitos; los enlaces no están en el video.</li></ul>"
+    }
+   ],
+   "transcript": [
+    {
+     "start": 0.0,
+     "end": 3.52,
+     "text": "23 GitHub Repos turn Claude into a motion studio."
+    },
+    {
+     "start": 3.52,
+     "end": 5.04,
+     "text": "You only need 4."
+    },
+    {
+     "start": 5.04,
+     "end": 6.48,
+     "text": "1. Hyperframes."
+    },
+    {
+     "start": 6.48,
+     "end": 8.48,
+     "text": "Over 100,000 stars."
+    },
+    {
+     "start": 8.48,
+     "end": 11.28,
+     "text": "Claude writes a web page, and this turns it into a video."
+    },
+    {
+     "start": 11.28,
+     "end": 12.96,
+     "text": "This whole reel was rendered with it."
+    },
+    {
+     "start": 12.96,
+     "end": 14.72,
+     "text": "Then posted through Uplika."
+    },
+    {
+     "start": 14.72,
+     "end": 16.32,
+     "text": "2. GSA P-Skills."
+    },
+    {
+     "start": 16.32,
+     "end": 17.36,
+     "text": "The official set."
+    },
+    {
+     "start": 17.36,
+     "end": 19.04,
+     "text": "They teach Claude timing and easing."
+    },
+    {
+     "start": 19.04,
+     "end": 21.2,
+     "text": "So things glide in instead of snapping."
+    },
+    {
+     "start": 21.2,
+     "end": 23.12,
+     "text": "3. MCP for Blender."
+    },
+    {
+     "start": 23.12,
+     "end": 24.72,
+     "text": "Describe a 3D scene."
+    },
+    {
+     "start": 24.72,
+     "end": 27.2,
+     "text": "And Claude builds it in your open Blender file."
+    },
+    {
+     "start": 27.2,
+     "end": 28.96,
+     "text": "4. Video Shotcraft."
+    },
+    {
+     "start": 28.96,
+     "end": 31.04,
+     "text": "150 Ready Made Promot shots."
+    },
+    {
+     "start": 31.04,
+     "end": 33.84,
+     "text": "Claude fills them with your screens and you can edit each one."
+    },
+    {
+     "start": 33.84,
+     "end": 35.84,
+     "text": "Check the pinned comment for all 20."
+    }
+   ],
+   "captions": {
+    "tag": "es_LA",
+    "cues": [
+     {
+      "start": "00:00:00,000",
+      "end": "00:00:03,401",
+      "text": "20 repos gratis de GitHub convierten a Claude en un estudio de movimiento."
+     },
+     {
+      "start": "00:00:03,401",
+      "end": "00:00:04,891",
+      "text": "Solo necesitas cuatro."
+     },
+     {
+      "start": "00:00:04,929",
+      "end": "00:00:06,381",
+      "text": "Uno, hiperframes."
+     },
+     {
+      "start": "00:00:06,461",
+      "end": "00:00:07,481",
+      "text": "Más de 100.000"
+     },
+     {
+      "start": "00:00:07,481",
+      "end": "00:00:07,826",
+      "text": "estrellas."
+     },
+     {
+      "start": "00:00:07,883",
+      "end": "00:00:11,160",
+      "text": "Claude escribe una página web y esto la convierte en un vídeo."
+     },
+     {
+      "start": "00:00:11,161",
+      "end": "00:00:12,861",
+      "text": "Todo este carrete fue representado con él."
+     },
+     {
+      "start": "00:00:12,906",
+      "end": "00:00:13,800",
+      "text": "Entonces publícalo a través"
+     },
+     {
+      "start": "00:00:13,801",
+      "end": "00:00:14,306",
+      "text": "de Uplika."
+     },
+     {
+      "start": "00:00:14,366",
+      "end": "00:00:16,979",
+      "text": "Dos, habilidades GSAP, el conjunto oficial."
+     },
+     {
+      "start": "00:00:17,052",
+      "end": "00:00:18,280",
+      "text": "Le enseñan a Claude el"
+     },
+     {
+      "start": "00:00:18,281",
+      "end": "00:00:20,921",
+      "text": "tiempo y la flexibilidad para que las cosas se deslicen en lugar de romperse."
+     },
+     {
+      "start": "00:00:20,921",
+      "end": "00:00:22,728",
+      "text": "Tres, MCP para Blender."
+     },
+     {
+      "start": "00:00:22,885",
+      "end": "00:00:25,320",
+      "text": "Describe una escena 3D y Claude la"
+     },
+     {
+      "start": "00:00:25,321",
+      "end": "00:00:27,541",
+      "text": "construye en tu archivo abierto de licuadora."
+     },
+     {
+      "start": "00:00:27,601",
+      "end": "00:00:28,921",
+      "text": "Cuatro, video shotcraft."
+     },
+     {
+      "start": "00:00:28,921",
+      "end": "00:00:32,521",
+      "text": "150 tomas promocionales hechas, Claude las llena con tus pantallas"
+     },
+     {
+      "start": "00:00:32,521",
+      "end": "00:00:33,672",
+      "text": "y puedes editar cada una."
+     },
+     {
+      "start": "00:00:33,761",
+      "end": "00:00:35,001",
+      "text": "Revisa el comentario fijado para"
+     },
+     {
+      "start": "00:00:35,001",
+      "end": "00:00:37,561",
+      "text": "todos los veinte."
+     }
+    ]
+   },
+   "files": [
+    "media/audio.wav",
+    "media/video.mp4",
+    "transcript/transcript.json",
+    "transcript/transcript.srt",
+    "transcript/transcript.txt",
+    "captions/video.es_LA.srt",
+    "captions/video.hi_IN.srt",
+    "captions/video.id_ID.srt",
+    "captions/video.pt_PT.srt",
+    "captions/video.ta_IN.srt",
+    "captions/video.te_IN.srt",
+    "captions/video.th_TH.srt",
+    "captions/video.ur_PK.srt",
+    "captions/video.vi_VN.srt",
+    "frames/contact_01.jpg",
+    "frames/contact_02.jpg",
+    "frames/f_001.jpg",
+    "frames/f_002.jpg",
+    "frames/f_003.jpg",
+    "frames/f_004.jpg",
+    "frames/f_005.jpg",
+    "frames/f_006.jpg",
+    "frames/f_007.jpg",
+    "frames/f_008.jpg",
+    "frames/f_009.jpg",
+    "frames/f_010.jpg",
+    "frames/f_011.jpg",
+    "frames/f_012.jpg",
+    "frames/f_013.jpg",
+    "frames/f_014.jpg",
+    "frames/f_015.jpg",
+    "frames/f_016.jpg",
+    "frames/f_017.jpg",
+    "frames/f_018.jpg",
+    "frames/f_019.jpg",
+    "frames/f_020.jpg",
+    "frames/f_021.jpg",
+    "frames/f_022.jpg",
+    "frames/f_023.jpg",
+    "frames/f_024.jpg",
+    "raw/video.info.json",
+    "analysis.md",
+    "meta.json",
+    "report.md"
+   ]
+  },
+  {
+   "id": "1530533442320783",
+   "platform": "Facebook",
+   "platform_slug": "facebook",
+   "url": "https://m.facebook.com/watch/?v=1530533442320783&_rdr",
+   "title": "10 GitHub repos to build AAA-style games with Claude Code",
+   "uploader": "Tech Explainer Guy",
+   "description": "👇 Comment “GAME” and I’ll DM you the links to all 10 GitHub repositories!\n\n🎮 Want to build a professional-looking 3D game with Claude Code?\n\nHere’s the secret: Don’t make AI build everything from scratch. Give it access to proven open-source game development tools and let it use them to build faster!\n\nHere are 5 repositories you should know:\n\n1️⃣ Jolt Physics\n💥 Add realistic physics, collisions, crashes, and object interactions. Used in games like Horizon Forbidden West and Death Stranding 2.\n\n2️⃣ Terrain3D\n🌍 Create, sculpt, and paint massive open-world environments in Godot 4.\n\n3️⃣ Effekseer\n🔥 Create stunning visual effects like fire, smoke, explosions, sparks, and magical spells. Supports Unity, Unreal, and Godot.\n\n4️⃣ Voxel Tools\n⛏️ Build destructible environments where players can dig, blast, and tunnel through terrain in Godot.\n\n5️⃣ Recast Navigation\n🤖 Create intelligent pathfinding for enemies, NPCs, and crowds across Unity, Unreal, and Godot.\n\nAnd that’s just the beginning!\n\nThe remaining 5 repositories cover:\n🎨 Textures and materials\n🏃 Character animation\n⚡ 3D model optimization\n🌎 Procedural world generation\n🛠️ Building your own game engine\n\n💡 Pro tip: Pick your game engine first, give Claude Code the relevant GitHub repository, and ask it to study the documentation before writing any code.\n\nYou don’t need to reinvent every part of game development. Use the tools that already exist and focus on building your game! 🚀\n\n🔖 Save this post and follow for more Claude Code and game development resources!\n\n#ClaudeCode #GameDev #GitHub #GameDevelopment #OpenSource",
+   "duration_s": 58.86,
+   "duration_label": "0:59",
+   "upload_date": "20261228",
+   "stats": {
+    "views": 27825,
+    "likes": null,
+    "comments": null
+   },
+   "language": "en",
+   "status": "complete",
+   "thumbnail": "/extracts/1530533442320783/frames/f_001.jpg",
+   "video": "/extracts/1530533442320783/media/video.mp4",
+   "report": "/extracts/1530533442320783/report.md",
+   "analysis": "/extracts/1530533442320783/analysis.md",
+   "raw": "/extracts/1530533442320783/raw/video.info.json",
+   "sheets": [
+    "/extracts/1530533442320783/frames/contact_01.jpg",
+    "/extracts/1530533442320783/frames/contact_02.jpg"
+   ],
+   "frames": [
+    "/extracts/1530533442320783/frames/f_001.jpg",
+    "/extracts/1530533442320783/frames/f_002.jpg",
+    "/extracts/1530533442320783/frames/f_003.jpg",
+    "/extracts/1530533442320783/frames/f_004.jpg",
+    "/extracts/1530533442320783/frames/f_005.jpg",
+    "/extracts/1530533442320783/frames/f_006.jpg",
+    "/extracts/1530533442320783/frames/f_007.jpg",
+    "/extracts/1530533442320783/frames/f_008.jpg",
+    "/extracts/1530533442320783/frames/f_009.jpg",
+    "/extracts/1530533442320783/frames/f_010.jpg",
+    "/extracts/1530533442320783/frames/f_011.jpg",
+    "/extracts/1530533442320783/frames/f_012.jpg",
+    "/extracts/1530533442320783/frames/f_013.jpg",
+    "/extracts/1530533442320783/frames/f_014.jpg",
+    "/extracts/1530533442320783/frames/f_015.jpg",
+    "/extracts/1530533442320783/frames/f_016.jpg",
+    "/extracts/1530533442320783/frames/f_017.jpg",
+    "/extracts/1530533442320783/frames/f_018.jpg",
+    "/extracts/1530533442320783/frames/f_019.jpg",
+    "/extracts/1530533442320783/frames/f_020.jpg",
+    "/extracts/1530533442320783/frames/f_021.jpg",
+    "/extracts/1530533442320783/frames/f_022.jpg",
+    "/extracts/1530533442320783/frames/f_023.jpg",
+    "/extracts/1530533442320783/frames/f_024.jpg"
+   ],
+   "frame_interval": 2.453,
+   "summary": "Clips de videojuego generados por IA con un narrador caricatura (traje, corbata roja, gafas). Presenta 5 repos gratuitos de GitHub que permiten a Claude Code construir juegos estilo AAA: Jolt Physics, Terrain3D, Effekseer, Voxel Tools y Recast Navigation. Dice que los otros 5 cubren texturas, animación de personajes, optimización de modelos 3D, mundos procedurales y escribir tu propio motor. CTA: comentar \"GAME\" para recibir los 10 enlaces.",
+   "sections": [
+    {
+     "title": "Resumen",
+     "raw": "Clips de videojuego generados por IA con un narrador caricatura (traje, corbata roja, gafas). Presenta 5 repos gratuitos de GitHub que permiten a Claude Code construir juegos estilo AAA: Jolt Physics, Terrain3D, Effekseer, Voxel Tools y Recast Navigation. Dice que los otros 5 cubren texturas, animación de personajes, optimización de modelos 3D, mundos procedurales y escribir tu propio motor. CTA: comentar \"GAME\" para recibir los 10 enlaces.",
+     "html": "<p>Clips de videojuego generados por IA con un narrador caricatura (traje, corbata roja, gafas). Presenta 5 repos gratuitos de GitHub que permiten a Claude Code construir juegos estilo AAA: Jolt Physics, Terrain3D, Effekseer, Voxel Tools y Recast Navigation. Dice que los otros 5 cubren texturas, animación de personajes, optimización de modelos 3D, mundos procedurales y escribir tu propio motor. CTA: comentar &quot;GAME&quot; para recibir los 10 enlaces.</p>"
+    },
+    {
+     "title": "Transcripción limpia",
+     "raw": "_(Corregida con la descripción y los subtítulos de Facebook: Whisper escribió \"The club code\" por \"Claude Code\", \"Zoltz Physics\" por \"Jolt Physics\", \"terrain 3D or good old\" por \"Terrain3D for Godot\", \"Epic Seer\" por \"Effekseer\", \"Boxal Tools for Gado\" por \"Voxel Tools for Godot\", \"past finding\" por \"pathfinding\" y \"trash, fall\" por \"crash, fall\".)_\n\n> Claude Code can now build AAA-style games if you give it these 10 GitHub repos.\n> 1. Jolt Physics. It was built by a developer at a major game studio and it's already running inside big-budget console games. Plug it in and every crash, fall and collision in your game reacts the way it would in the real world.\n> 2. Terrain3D for Godot. Make huge open worlds. You can sculpt hills and valleys, paint grass, rock and snow, then scatter forests across the whole map.\n> 3. Effekseer. It's a free effects editor for things like fire, smoke, sparks and spell blasts, and it drops straight into your game engine.\n> 4. Voxel Tools for Godot. Your players can blow holes in the ground, carve out caves and dig tunnels, and the world keeps building itself as they explore.\n> 5. Recast Navigation. This is the pathfinding tech used in some of the biggest game engines. Your enemies chase you around walls, NPCs walk to the right spot, and big crowds move without crashing into each other.\n> The last five handle textures, character animation, faster 3D models, procedural worlds, and even writing your own engine from scratch.\n> So if you want all 10 for yourselves, just comment GAME below and I'll send them to you.",
+     "html": "<p><em>(Corregida con la descripción y los subtítulos de Facebook: Whisper escribió &quot;The club code&quot; por &quot;Claude Code&quot;, &quot;Zoltz Physics&quot; por &quot;Jolt Physics&quot;, &quot;terrain 3D or good old&quot; por &quot;Terrain3D for Godot&quot;, &quot;Epic Seer&quot; por &quot;Effekseer&quot;, &quot;Boxal Tools for Gado&quot; por &quot;Voxel Tools for Godot&quot;, &quot;past finding&quot; por &quot;pathfinding&quot; y &quot;trash, fall&quot; por &quot;crash, fall&quot;.)</em></p>\n<blockquote>Claude Code can now build AAA-style games if you give it these 10 GitHub repos.<br>1. Jolt Physics. It was built by a developer at a major game studio and it&#x27;s already running inside big-budget console games. Plug it in and every crash, fall and collision in your game reacts the way it would in the real world.<br>2. Terrain3D for Godot. Make huge open worlds. You can sculpt hills and valleys, paint grass, rock and snow, then scatter forests across the whole map.<br>3. Effekseer. It&#x27;s a free effects editor for things like fire, smoke, sparks and spell blasts, and it drops straight into your game engine.<br>4. Voxel Tools for Godot. Your players can blow holes in the ground, carve out caves and dig tunnels, and the world keeps building itself as they explore.<br>5. Recast Navigation. This is the pathfinding tech used in some of the biggest game engines. Your enemies chase you around walls, NPCs walk to the right spot, and big crowds move without crashing into each other.<br>The last five handle textures, character animation, faster 3D models, procedural worlds, and even writing your own engine from scratch.<br>So if you want all 10 for yourselves, just comment GAME below and I&#x27;ll send them to you.</blockquote>"
+    },
+    {
+     "title": "Qué se ve en pantalla",
+     "raw": "- 00:00-00:04 Intro: explosión al atardecer sobre un paisaje rocoso; rótulo \"10 GitHub repos\"; narrador caricatura; línea de apertura sobre \"Claude Code\" y juegos \"AAA-style\".\n- 00:05-00:14 1. Jolt Physics: choques y amontonamientos de coches en una calle de ciudad, colisiones de camión y autobús, escombros; rótulos \"It was built\", \"inside big-budget\", \"and every crash\", \"in the\"; narrador en el salpicadero de un coche. Afirma que se usa en producciones de estudios importantes y juegos de consola de gran presupuesto.\n- 00:14-00:23 2. Terrain3D (Godot): caballos ante la puerta de un castillo en ruinas; mundo abierto con montañas; pico nevado con valle verde; rótulos \"Number two: Terrain3D\", \"huge open worlds\", \"rock and snow\". Modelar colinas y valles, pintar hierba, roca y nieve, repartir bosques.\n- 00:23-00:30 3. Effekseer: columnas de fuego; bola de fuego con gizmo 3D; rayo azul de hechizo golpeando la silueta de un mago; rótulos \"Number 3\", \"it's a free effects\", \"and spell blasts\". Editor de efectos gratuito para fuego, humo, chispas y explosiones; se integra en Unity, Unreal y Godot (según la descripción).\n- 00:30-00:38 4. Voxel Tools (Godot): cantera de vóxeles amarilla y naranja, paredes de terreno por capas, tuneladora perforando; rótulos \"Number 4\", \"Your\", \"and dig tunnels\", \"as they explore\". El terreno se actualiza mientras el jugador explora.\n- 00:38-00:48 5. Recast Navigation: ciudad cenital con líneas azules de depuración de rutas; NPC en una calle adoquinada; multitud de figuras naranjas y verdes cruzándose en una plaza; rótulos \"This\", \"the biggest game engines\", \"NPCs walk to the\", \"into\". Enemigos rodean muros, NPCs van a su sitio, multitudes sin chocarse.\n- 00:48-00:54 Últimos 5: esqueleto corriendo (animación de personajes), clip de modelo 3D oscuro, escena de volcán y lava con iconos de mando; rótulos \"character animation\", \"and\". Según la descripción: texturas y materiales, animación de personajes, optimización de modelos 3D, generación procedural de mundos y crear tu propio motor.\n- 00:54-00:59 Outro: narrador en una escena de lava y volcán, título 3D \"GAME\"; rótulos \"and I'll send them to you\"; CTA: comentar \"GAME\" para recibir los 10 enlaces por mensaje.",
+     "html": "<ul><li>00:00-00:04 Intro: explosión al atardecer sobre un paisaje rocoso; rótulo &quot;10 GitHub repos&quot;; narrador caricatura; línea de apertura sobre &quot;Claude Code&quot; y juegos &quot;AAA-style&quot;.</li><li>00:05-00:14 1. Jolt Physics: choques y amontonamientos de coches en una calle de ciudad, colisiones de camión y autobús, escombros; rótulos &quot;It was built&quot;, &quot;inside big-budget&quot;, &quot;and every crash&quot;, &quot;in the&quot;; narrador en el salpicadero de un coche. Afirma que se usa en producciones de estudios importantes y juegos de consola de gran presupuesto.</li><li>00:14-00:23 2. Terrain3D (Godot): caballos ante la puerta de un castillo en ruinas; mundo abierto con montañas; pico nevado con valle verde; rótulos &quot;Number two: Terrain3D&quot;, &quot;huge open worlds&quot;, &quot;rock and snow&quot;. Modelar colinas y valles, pintar hierba, roca y nieve, repartir bosques.</li><li>00:23-00:30 3. Effekseer: columnas de fuego; bola de fuego con gizmo 3D; rayo azul de hechizo golpeando la silueta de un mago; rótulos &quot;Number 3&quot;, &quot;it&#x27;s a free effects&quot;, &quot;and spell blasts&quot;. Editor de efectos gratuito para fuego, humo, chispas y explosiones; se integra en Unity, Unreal y Godot (según la descripción).</li><li>00:30-00:38 4. Voxel Tools (Godot): cantera de vóxeles amarilla y naranja, paredes de terreno por capas, tuneladora perforando; rótulos &quot;Number 4&quot;, &quot;Your&quot;, &quot;and dig tunnels&quot;, &quot;as they explore&quot;. El terreno se actualiza mientras el jugador explora.</li><li>00:38-00:48 5. Recast Navigation: ciudad cenital con líneas azules de depuración de rutas; NPC en una calle adoquinada; multitud de figuras naranjas y verdes cruzándose en una plaza; rótulos &quot;This&quot;, &quot;the biggest game engines&quot;, &quot;NPCs walk to the&quot;, &quot;into&quot;. Enemigos rodean muros, NPCs van a su sitio, multitudes sin chocarse.</li><li>00:48-00:54 Últimos 5: esqueleto corriendo (animación de personajes), clip de modelo 3D oscuro, escena de volcán y lava con iconos de mando; rótulos &quot;character animation&quot;, &quot;and&quot;. Según la descripción: texturas y materiales, animación de personajes, optimización de modelos 3D, generación procedural de mundos y crear tu propio motor.</li><li>00:54-00:59 Outro: narrador en una escena de lava y volcán, título 3D &quot;GAME&quot;; rótulos &quot;and I&#x27;ll send them to you&quot;; CTA: comentar &quot;GAME&quot; para recibir los 10 enlaces por mensaje.</li></ul>"
+    },
+    {
+     "title": "Datos y recursos extraídos",
+     "raw": "- Repos mostrados: Jolt Physics, Terrain3D, Effekseer, Voxel Tools, Recast Navigation.\n- Uso/claims: Jolt Physics se usa en *Horizon Forbidden West* y *Death Stranding 2* (descripción); física realista de choques, caídas y colisiones.\n- Motores compatibles (descripción): Terrain3D en Godot 4; Effekseer en Unity, Unreal y Godot; Voxel Tools en Godot; Recast Navigation en Unity, Unreal y Godot.\n- Categorías de los últimos 5: texturas y materiales, animación de personajes, optimización de modelos 3D, generación procedural de mundos, construir tu propio motor.\n- Consejo de la descripción: elegir primero el motor de juego, dar a Claude Code el repo relevante y pedirle que estudie la documentación antes de escribir código.\n- CTA: comentar \"GAME\"; guardar el post.\n- Hashtags: #ClaudeCode #GameDev #GitHub #GameDevelopment #OpenSource.",
+     "html": "<ul><li>Repos mostrados: Jolt Physics, Terrain3D, Effekseer, Voxel Tools, Recast Navigation.</li><li>Uso/claims: Jolt Physics se usa en <em>Horizon Forbidden West</em> y <em>Death Stranding 2</em> (descripción); física realista de choques, caídas y colisiones.</li><li>Motores compatibles (descripción): Terrain3D en Godot 4; Effekseer en Unity, Unreal y Godot; Voxel Tools en Godot; Recast Navigation en Unity, Unreal y Godot.</li><li>Categorías de los últimos 5: texturas y materiales, animación de personajes, optimización de modelos 3D, generación procedural de mundos, construir tu propio motor.</li><li>Consejo de la descripción: elegir primero el motor de juego, dar a Claude Code el repo relevante y pedirle que estudie la documentación antes de escribir código.</li><li>CTA: comentar &quot;GAME&quot;; guardar el post.</li><li>Hashtags: #ClaudeCode #GameDev #GitHub #GameDevelopment #OpenSource.</li></ul>"
+    },
+    {
+     "title": "Estructura y técnicas",
+     "raw": "- Gancho: \"Claude Code puede ahora construir juegos AAA con estos 10 repos\".\n- Formato lista 1-5 con clip de ejemplo por repo y narrador caricatura entre clips.\n- Últimos 5 repos solo por categoría, sin nombrarlos (genera el CTA).\n- CTA claro en el último tercio: comentar \"GAME\".\n- Ritmo: 58 s, unos 8-9 s por repo; el clip visual ilustra la función.",
+     "html": "<ul><li>Gancho: &quot;Claude Code puede ahora construir juegos AAA con estos 10 repos&quot;.</li><li>Formato lista 1-5 con clip de ejemplo por repo y narrador caricatura entre clips.</li><li>Últimos 5 repos solo por categoría, sin nombrarlos (genera el CTA).</li><li>CTA claro en el último tercio: comentar &quot;GAME&quot;.</li><li>Ritmo: 58 s, unos 8-9 s por repo; el clip visual ilustra la función.</li></ul>"
+    },
+    {
+     "title": "Puntos fuertes y débiles",
+     "raw": "- Fuerte: los 5 repos son reales, útiles y con descripción clara de para qué sirven; motores compatibles; consejo práctico (estudiar la documentación primero).\n- Débil: los clips son generados por IA y no demos reales de los repos; los 5 repos restantes no se nombran; \"AAA-style\" es una promesa exagerada; nombres de juegos citados sin enlace; CTA fuera del video.",
+     "html": "<ul><li>Fuerte: los 5 repos son reales, útiles y con descripción clara de para qué sirven; motores compatibles; consejo práctico (estudiar la documentación primero).</li><li>Débil: los clips son generados por IA y no demos reales de los repos; los 5 repos restantes no se nombran; &quot;AAA-style&quot; es una promesa exagerada; nombres de juegos citados sin enlace; CTA fuera del video.</li></ul>"
+    },
+    {
+     "title": "Conclusiones y acciones",
+     "raw": "- Útil como mapa de herramientas para un juego con Godot/Unity/Unreal; verificar cada repo en GitHub.\n- El consejo de flujo es aplicable: elegir motor → dar el repo a Claude Code → pedir que lea la documentación → escribir código.\n- No tomar \"AAA\" al pie de la letra: los repos resuelven piezas concretas (física, terreno, efectos, vóxeles, rutas).",
+     "html": "<ul><li>Útil como mapa de herramientas para un juego con Godot/Unity/Unreal; verificar cada repo en GitHub.</li><li>El consejo de flujo es aplicable: elegir motor → dar el repo a Claude Code → pedir que lea la documentación → escribir código.</li><li>No tomar &quot;AAA&quot; al pie de la letra: los repos resuelven piezas concretas (física, terreno, efectos, vóxeles, rutas).</li></ul>"
+    }
+   ],
+   "transcript": [
+    {
+     "start": 0.0,
+     "end": 3.76,
+     "text": "The club code can now build triple-a-style games if you give it these 10-github repos."
+    },
+    {
+     "start": 3.76,
+     "end": 5.6,
+     "text": "Number one, Zoltz Physics."
+    },
+    {
+     "start": 5.6,
+     "end": 8.76,
+     "text": "It was built by a developer at a major game studio and it's already running inside Big"
+    },
+    {
+     "start": 8.76,
+     "end": 9.76,
+     "text": "Budget Consul game."
+    },
+    {
+     "start": 9.76,
+     "end": 13.76,
+     "text": "Plug it in and every trash fall and collision in your game reacts the way it would in"
+    },
+    {
+     "start": 13.76,
+     "end": 14.76,
+     "text": "the real world."
+    },
+    {
+     "start": 14.76,
+     "end": 17.0,
+     "text": "Number two, terrain 3D or good old."
+    },
+    {
+     "start": 17.0,
+     "end": 18.52,
+     "text": "Thank you, Joe-Ban-Werls."
+    },
+    {
+     "start": 18.52,
+     "end": 22.4,
+     "text": "You can chase hills and valleys, paint grass, rock and snow, then scatter forests across"
+    },
+    {
+     "start": 22.4,
+     "end": 23.4,
+     "text": "the whole map."
+    },
+    {
+     "start": 23.4,
+     "end": 24.4,
+     "text": "Number three, Epic Seer."
+    },
+    {
+     "start": 24.4,
+     "end": 28.84,
+     "text": "It's a free-effects editor for things like fire, smoke, spark, and spell blasts."
+    },
+    {
+     "start": 28.84,
+     "end": 30.64,
+     "text": "It drops straight into your game industry."
+    },
+    {
+     "start": 30.64,
+     "end": 32.92,
+     "text": "Number four, Boxal Tools for Gado."
+    },
+    {
+     "start": 32.92,
+     "end": 36.68,
+     "text": "Your players can blow holes in the ground, carve out caves and dig tunnels, and the world keeps"
+    },
+    {
+     "start": 36.68,
+     "end": 38.4,
+     "text": "building itself as they explore."
+    },
+    {
+     "start": 38.4,
+     "end": 40.44,
+     "text": "Number five, Recast Navigation."
+    },
+    {
+     "start": 40.44,
+     "end": 43.16,
+     "text": "This is the past finding tech used in some of the biggest game engines."
+    },
+    {
+     "start": 43.16,
+     "end": 47.36,
+     "text": "Your enemies chase you around walls, NPCs walk to the right spot, and big crowds move without"
+    },
+    {
+     "start": 47.36,
+     "end": 48.44,
+     "text": "crashing into each other."
+    },
+    {
+     "start": 48.44,
+     "end": 52.88,
+     "text": "The last five handle textures, character animations, faster 3D models, procedural worlds, and even"
+    },
+    {
+     "start": 52.88,
+     "end": 54.08,
+     "text": "writing your own engine from scratch."
+    },
+    {
+     "start": 54.08,
+     "end": 57.6,
+     "text": "So if you want to all tend to yourselves, just comment, game below, and I'll send them"
+    },
+    {
+     "start": 57.6,
+     "end": 58.6,
+     "text": "through."
+    }
+   ],
+   "captions": {
+    "tag": "en_US",
+    "cues": [
+     {
+      "start": "00:00:00,000",
+      "end": "00:00:02,605",
+      "text": "Code can now build triple A style games if you give it"
+     },
+     {
+      "start": "00:00:02,605",
+      "end": "00:00:05,965",
+      "text": "these ten GitHub repost. Number one, goat physics. It was built"
+     },
+     {
+      "start": "00:00:05,965",
+      "end": "00:00:08,365",
+      "text": "by a developer to major game studio and it's already running"
+     },
+     {
+      "start": "00:00:08,365",
+      "end": "00:00:11,565",
+      "text": "inside big budget console game. Plug it in and every trash,"
+     },
+     {
+      "start": "00:00:11,565",
+      "end": "00:00:13,805",
+      "text": "fall, and collision in your game reacts the way it would in"
+     },
+     {
+      "start": "00:00:13,805",
+      "end": "00:00:17,245",
+      "text": "the real world. Number two, terrain 3D for Goodot. Take"
+     },
+     {
+      "start": "00:00:17,245",
+      "end": "00:00:20,525",
+      "text": "huge open worlds. You can shape hills and valleys, pink grass,"
+     },
+     {
+      "start": "00:00:20,525",
+      "end": "00:00:23,245",
+      "text": "rock and snow then scatter forests across the whole map."
+     },
+     {
+      "start": "00:00:23,245",
+      "end": "00:00:26,285",
+      "text": "Number three, Epic Sear. It's a free effects editor for things"
+     },
+     {
+      "start": "00:00:26,285",
+      "end": "00:00:29,325",
+      "text": "like fire, smoke, sparks, and spell blast and it drops"
+     },
+     {
+      "start": "00:00:29,325",
+      "end": "00:00:32,345",
+      "text": "straight into your game engine. Number four, foxwell tools for"
+     },
+     {
+      "start": "00:00:32,345",
+      "end": "00:00:34,905",
+      "text": "Gado. Your players can bow holes in the ground, carve out"
+     },
+     {
+      "start": "00:00:34,905",
+      "end": "00:00:37,545",
+      "text": "caves, and dig tunnels, and the world keeps building itself as"
+     },
+     {
+      "start": "00:00:37,545",
+      "end": "00:00:40,825",
+      "text": "they explore. Number 5, we cast navigation. This is the path"
+     },
+     {
+      "start": "00:00:40,825",
+      "end": "00:00:43,145",
+      "text": "finding tech used in some of the biggest game engines. Your"
+     },
+     {
+      "start": "00:00:43,145",
+      "end": "00:00:46,265",
+      "text": "enemies chase you around walls. NPCs walk to the right spot and"
+     },
+     {
+      "start": "00:00:46,265",
+      "end": "00:00:48,585",
+      "text": "big crowds move without crashing into each other. The"
+     },
+     {
+      "start": "00:00:48,585",
+      "end": "00:00:51,465",
+      "text": "last five handle textures, character animation, faster 3D"
+     },
+     {
+      "start": "00:00:51,465",
+      "end": "00:00:53,625",
+      "text": "models, procedural world and even writing your own engine"
+     },
+     {
+      "start": "00:00:53,625",
+      "end": "00:00:56,025",
+      "text": "from scratch. So if you want all 10 for yourselves, just"
+     },
+     {
+      "start": "00:00:56,025",
+      "end": "00:01:00,265",
+      "text": "comment game below and I'll send them to you."
+     }
+    ]
+   },
+   "files": [
+    "media/audio.wav",
+    "media/video.mp4",
+    "transcript/transcript.json",
+    "transcript/transcript.srt",
+    "transcript/transcript.txt",
+    "captions/video.en_US.srt",
+    "captions/video.es_LA.srt",
+    "captions/video.hi_IN.srt",
+    "captions/video.id_ID.srt",
+    "captions/video.pt_PT.srt",
+    "captions/video.ta_IN.srt",
+    "captions/video.te_IN.srt",
+    "captions/video.th_TH.srt",
+    "captions/video.ur_PK.srt",
+    "captions/video.vi_VN.srt",
+    "frames/contact_01.jpg",
+    "frames/contact_02.jpg",
+    "frames/f_001.jpg",
+    "frames/f_002.jpg",
+    "frames/f_003.jpg",
+    "frames/f_004.jpg",
+    "frames/f_005.jpg",
+    "frames/f_006.jpg",
+    "frames/f_007.jpg",
+    "frames/f_008.jpg",
+    "frames/f_009.jpg",
+    "frames/f_010.jpg",
+    "frames/f_011.jpg",
+    "frames/f_012.jpg",
+    "frames/f_013.jpg",
+    "frames/f_014.jpg",
+    "frames/f_015.jpg",
+    "frames/f_016.jpg",
+    "frames/f_017.jpg",
+    "frames/f_018.jpg",
+    "frames/f_019.jpg",
+    "frames/f_020.jpg",
+    "frames/f_021.jpg",
+    "frames/f_022.jpg",
+    "frames/f_023.jpg",
+    "frames/f_024.jpg",
+    "raw/video.info.json",
+    "analysis.md",
+    "meta.json",
+    "report.md"
+   ]
+  },
+  {
+   "id": "7720734780983151885",
+   "platform": "TikTok",
+   "platform_slug": "tiktok",
+   "url": "https://www.tiktok.com/@nasa/video/7720734780983151885",
+   "title": "What does a star being born sound like?",
+   "uploader": "nasa",
+   "description": "What does a star being born sound like? ✨ We turned X-ray data from Chandra and infrared data from Webb into sound to bring the Cosmic Cliffs of the Carina Nebula to life. Listen for the short string notes. Those represent individual baby stars. 🥹",
+   "duration_s": 36.0,
+   "duration_label": "0:36",
+   "upload_date": "20261221",
+   "stats": {
+    "views": 408100,
+    "likes": 48500,
+    "comments": 1546
+   },
+   "language": "en",
+   "status": "complete",
+   "thumbnail": "/extracts/7720734780983151885/frames/f_001.jpg",
+   "video": "/extracts/7720734780983151885/media/video.mp4",
+   "report": "/extracts/7720734780983151885/report.md",
+   "analysis": "/extracts/7720734780983151885/analysis.md",
+   "raw": "/extracts/7720734780983151885/raw/video.info.json",
+   "sheets": [
+    "/extracts/7720734780983151885/frames/contact_01.jpg",
+    "/extracts/7720734780983151885/frames/contact_02.jpg"
+   ],
+   "frames": [
+    "/extracts/7720734780983151885/frames/f_001.jpg",
+    "/extracts/7720734780983151885/frames/f_002.jpg",
+    "/extracts/7720734780983151885/frames/f_003.jpg",
+    "/extracts/7720734780983151885/frames/f_004.jpg",
+    "/extracts/7720734780983151885/frames/f_005.jpg",
+    "/extracts/7720734780983151885/frames/f_006.jpg",
+    "/extracts/7720734780983151885/frames/f_007.jpg",
+    "/extracts/7720734780983151885/frames/f_008.jpg",
+    "/extracts/7720734780983151885/frames/f_009.jpg",
+    "/extracts/7720734780983151885/frames/f_010.jpg",
+    "/extracts/7720734780983151885/frames/f_011.jpg",
+    "/extracts/7720734780983151885/frames/f_012.jpg",
+    "/extracts/7720734780983151885/frames/f_013.jpg",
+    "/extracts/7720734780983151885/frames/f_014.jpg",
+    "/extracts/7720734780983151885/frames/f_015.jpg",
+    "/extracts/7720734780983151885/frames/f_016.jpg",
+    "/extracts/7720734780983151885/frames/f_017.jpg",
+    "/extracts/7720734780983151885/frames/f_018.jpg",
+    "/extracts/7720734780983151885/frames/f_019.jpg",
+    "/extracts/7720734780983151885/frames/f_020.jpg",
+    "/extracts/7720734780983151885/frames/f_021.jpg",
+    "/extracts/7720734780983151885/frames/f_022.jpg",
+    "/extracts/7720734780983151885/frames/f_023.jpg",
+    "/extracts/7720734780983151885/frames/f_024.jpg"
+   ],
+   "frame_interval": 1.5,
+   "summary": "Sonificación de datos de los Acantilados Cósmicos de la nebulosa de Carina. NASA convierte en sonido los datos de rayos X del telescopio Chandra (azul y violeta) y los datos infrarrojos del telescopio Webb (naranja y rojo). Una línea horizontal recorre la imagen de arriba abajo y suena al cruzar cada zona; los destellos blancos y las notas cortas de cuerda representan estrellas bebé. No hay voz ni subtítulos: el video es imagen y sonido, el texto está en la descripción y el título es la pregunta que responde.",
+   "sections": [
+    {
+     "title": "Resumen",
+     "raw": "Sonificación de datos de los Acantilados Cósmicos de la nebulosa de Carina. NASA convierte en sonido los datos de rayos X del telescopio Chandra (azul y violeta) y los datos infrarrojos del telescopio Webb (naranja y rojo). Una línea horizontal recorre la imagen de arriba abajo y suena al cruzar cada zona; los destellos blancos y las notas cortas de cuerda representan estrellas bebé. No hay voz ni subtítulos: el video es imagen y sonido, el texto está en la descripción y el título es la pregunta que responde.",
+     "html": "<p>Sonificación de datos de los Acantilados Cósmicos de la nebulosa de Carina. NASA convierte en sonido los datos de rayos X del telescopio Chandra (azul y violeta) y los datos infrarrojos del telescopio Webb (naranja y rojo). Una línea horizontal recorre la imagen de arriba abajo y suena al cruzar cada zona; los destellos blancos y las notas cortas de cuerda representan estrellas bebé. No hay voz ni subtítulos: el video es imagen y sonido, el texto está en la descripción y el título es la pregunta que responde.</p>"
+    },
+    {
+     "title": "Transcripción limpia",
+     "raw": "No hay voz. Whisper solo detectó la etiqueta \"MUSIC\" (no hay diálogo). Los subtítulos de la plataforma no existen. El contenido hablado es nulo; el mensaje está en el audio y en la descripción:\n\n> What does a star being born sound like? ✨ We turned X-ray data from Chandra and infrared data from Webb into sound to bring the Cosmic Cliffs of the Carina Nebula to life. Listen for the short string notes. Those represent individual baby stars. 🥹",
+     "html": "<p>No hay voz. Whisper solo detectó la etiqueta &quot;MUSIC&quot; (no hay diálogo). Los subtítulos de la plataforma no existen. El contenido hablado es nulo; el mensaje está en el audio y en la descripción:</p>\n<blockquote>What does a star being born sound like? ✨ We turned X-ray data from Chandra and infrared data from Webb into sound to bring the Cosmic Cliffs of the Carina Nebula to life. Listen for the short string notes. Those represent individual baby stars. 🥹</blockquote>"
+    },
+    {
+     "title": "Qué se ve en pantalla",
+     "raw": "- 00:00-00:24: imagen fija de los Acantilados Cósmicos: a la izquierda, nubes de polvo naranja y marrón (infrarrojo de Webb); a la derecha, campo azul y violeta con estrellas (rayos X de Chandra); en el centro, el borde iluminado de la nebulosa.\n- 00:00: una línea horizontal blanca y fina aparece cerca del borde superior y baja de forma continua. A su paso se genera un trazo brillante a ambos lados: naranja en la zona infrarroja y azul-violeta en la zona de rayos X.\n- 00:03-00:21: la línea cruza estrellas puntuales; en cada cruce aparecen destellos blancos (00:04.5, 00:06, 00:09, 00:10.5, 00:12, 00:13.5, 00:15, 00:16.5, 00:18, 00:19.5, 00:21). Los destellos coinciden con las notas cortas de cuerda de las que habla la descripción.\n- 00:22-00:27: la línea llega al borde inferior y el último destello grande aparece en 00:25.5-00:27.\n- 00:27-00:36: la línea desaparece y queda la imagen compuesta completa, sin movimiento ni texto en pantalla.",
+     "html": "<ul><li>00:00-00:24: imagen fija de los Acantilados Cósmicos: a la izquierda, nubes de polvo naranja y marrón (infrarrojo de Webb); a la derecha, campo azul y violeta con estrellas (rayos X de Chandra); en el centro, el borde iluminado de la nebulosa.</li><li>00:00: una línea horizontal blanca y fina aparece cerca del borde superior y baja de forma continua. A su paso se genera un trazo brillante a ambos lados: naranja en la zona infrarroja y azul-violeta en la zona de rayos X.</li><li>00:03-00:21: la línea cruza estrellas puntuales; en cada cruce aparecen destellos blancos (00:04.5, 00:06, 00:09, 00:10.5, 00:12, 00:13.5, 00:15, 00:16.5, 00:18, 00:19.5, 00:21). Los destellos coinciden con las notas cortas de cuerda de las que habla la descripción.</li><li>00:22-00:27: la línea llega al borde inferior y el último destello grande aparece en 00:25.5-00:27.</li><li>00:27-00:36: la línea desaparece y queda la imagen compuesta completa, sin movimiento ni texto en pantalla.</li></ul>"
+    },
+    {
+     "title": "Datos y recursos extraídos",
+     "raw": "- Fuentes: telescopio Chandra (rayos X, azul-violeta) y telescopio Webb (infrarrojo, naranja-rojo), ambos de NASA.\n- Objeto: Cosmic Cliffs (Acantilados Cósmicos) de la nebulosa de Carina.\n- Técnica: sonificación de datos (\"data sonification\"): cada punto de la imagen se traduce en sonido al ser barrido por la línea.\n- Clave para escuchar: las notas cortas de cuerda = estrellas bebé individuales.\n- Métricas: 408,100 visitas, 48,500 me gusta, 1,546 comentarios; fecha 2026-12-21; autor `nasa`.\n- Sin enlaces ni CTA en la descripción; el título es una pregunta.",
+     "html": "<ul><li>Fuentes: telescopio Chandra (rayos X, azul-violeta) y telescopio Webb (infrarrojo, naranja-rojo), ambos de NASA.</li><li>Objeto: Cosmic Cliffs (Acantilados Cósmicos) de la nebulosa de Carina.</li><li>Técnica: sonificación de datos (&quot;data sonification&quot;): cada punto de la imagen se traduce en sonido al ser barrido por la línea.</li><li>Clave para escuchar: las notas cortas de cuerda = estrellas bebé individuales.</li><li>Métricas: 408,100 visitas, 48,500 me gusta, 1,546 comentarios; fecha 2026-12-21; autor <code>nasa</code>.</li><li>Sin enlaces ni CTA en la descripción; el título es una pregunta.</li></ul>"
+    },
+    {
+     "title": "Estructura y técnicas",
+     "raw": "- Pieza visual-científica hipnótica de 36 s, sin narrador ni texto en pantalla.\n- Un solo movimiento: barrido vertical de arriba abajo que sincroniza imagen y sonido.\n- Gancho en la pregunta del título y en la curiosidad de \"cómo suena una estrella\".\n- Los destellos blancos marcan los puntos de interés para el oído.\n- El final vuelve a la imagen completa (cierre limpio, sin CTA).",
+     "html": "<ul><li>Pieza visual-científica hipnótica de 36 s, sin narrador ni texto en pantalla.</li><li>Un solo movimiento: barrido vertical de arriba abajo que sincroniza imagen y sonido.</li><li>Gancho en la pregunta del título y en la curiosidad de &quot;cómo suena una estrella&quot;.</li><li>Los destellos blancos marcan los puntos de interés para el oído.</li><li>El final vuelve a la imagen completa (cierre limpio, sin CTA).</li></ul>"
+    },
+    {
+     "title": "Puntos fuertes y débiles",
+     "raw": "- Fuerte: idea original, divulgación científica de calidad, identidad NASA, imagen icónica del Webb, gran rendimiento (408 mil visitas) sin narrador.\n- Débil: sin texto ni voz que explique cómo escuchar; quien tiene el sonido apagado no entiende la pieza; el sentido depende de la descripción; Whisper no aporta transcripción y la accesibilidad depende de la descripción.",
+     "html": "<ul><li>Fuerte: idea original, divulgación científica de calidad, identidad NASA, imagen icónica del Webb, gran rendimiento (408 mil visitas) sin narrador.</li><li>Débil: sin texto ni voz que explique cómo escuchar; quien tiene el sonido apagado no entiende la pieza; el sentido depende de la descripción; Whisper no aporta transcripción y la accesibilidad depende de la descripción.</li></ul>"
+    },
+    {
+     "title": "Conclusiones y acciones",
+     "raw": "- Ejemplo de marca que comunica con imagen y sonido sin narrador; el título-pregunta y la descripción hacen de guion.\n- Para el archivo: cuando no hay voz, la descripción es la fuente principal de texto y el análisis visual es la única lectura del contenido.\n- Dato reutilizable para divulgación: X-ray + infrarrojo = sonido; notas cortas = estrellas en formación.",
+     "html": "<ul><li>Ejemplo de marca que comunica con imagen y sonido sin narrador; el título-pregunta y la descripción hacen de guion.</li><li>Para el archivo: cuando no hay voz, la descripción es la fuente principal de texto y el análisis visual es la única lectura del contenido.</li><li>Dato reutilizable para divulgación: X-ray + infrarrojo = sonido; notas cortas = estrellas en formación.</li></ul>"
+    }
+   ],
+   "transcript": [
+    {
+     "start": 0.0,
+     "end": 2.0,
+     "text": "MUSIC"
+    }
+   ],
+   "captions": {
+    "tag": null,
+    "cues": []
+   },
+   "files": [
+    "media/audio.wav",
+    "media/video.mp4",
+    "transcript/transcript.json",
+    "transcript/transcript.srt",
+    "transcript/transcript.txt",
+    "frames/contact_01.jpg",
+    "frames/contact_02.jpg",
+    "frames/f_001.jpg",
+    "frames/f_002.jpg",
+    "frames/f_003.jpg",
+    "frames/f_004.jpg",
+    "frames/f_005.jpg",
+    "frames/f_006.jpg",
+    "frames/f_007.jpg",
+    "frames/f_008.jpg",
+    "frames/f_009.jpg",
+    "frames/f_010.jpg",
+    "frames/f_011.jpg",
+    "frames/f_012.jpg",
+    "frames/f_013.jpg",
+    "frames/f_014.jpg",
+    "frames/f_015.jpg",
+    "frames/f_016.jpg",
+    "frames/f_017.jpg",
+    "frames/f_018.jpg",
+    "frames/f_019.jpg",
+    "frames/f_020.jpg",
+    "frames/f_021.jpg",
+    "frames/f_022.jpg",
+    "frames/f_023.jpg",
+    "frames/f_024.jpg",
+    "raw/video.info.json",
+    "analysis.md",
+    "meta.json",
+    "report.md"
+   ]
+  },
+  {
+   "id": "DhHAEgUJQPq",
+   "platform": "Instagram",
+   "platform_slug": "instagram",
+   "url": "https://www.instagram.com/reel/DhHAEgUJQPq",
+   "title": "Video by ocheerup (morenas verdes: \"us if we were eels...\")",
+   "uploader": "Kirsten G.",
+   "description": "🖤🐉🐉🖤< best emoji for eels I can find 😂 \n\nTaken with my DJI osmo action 4\n\nFunny reel or funny reel? 🤔 \n\nUse code DECFLASH10 Until dec 21 for 10% off Viator excursions. Link below, use in a web browser, link also in bio. Email or dm me for help Kirsten.guiliano@luxrallytravel.com\n\nhttps://www.viator.com/?pid=P00074014&uid=U00763470&mcid=58086&currency=USD\n\n#diving #fyp #funny #funnyreel #funnyvideo",
+   "duration_s": 6.71,
+   "duration_label": "0:07",
+   "upload_date": "20261219",
+   "stats": {
+    "views": null,
+    "likes": 96,
+    "comments": 0
+   },
+   "language": "en",
+   "status": "complete",
+   "thumbnail": "/extracts/DhHAEgUJQPq/frames/f_001.jpg",
+   "video": "/extracts/DhHAEgUJQPq/media/video.mp4",
+   "report": "/extracts/DhHAEgUJQPq/report.md",
+   "analysis": "/extracts/DhHAEgUJQPq/analysis.md",
+   "raw": "/extracts/DhHAEgUJQPq/raw/video.info.json",
+   "sheets": [
+    "/extracts/DhHAEgUJQPq/frames/contact_01.jpg"
+   ],
+   "frames": [
+    "/extracts/DhHAEgUJQPq/frames/f_001.jpg",
+    "/extracts/DhHAEgUJQPq/frames/f_002.jpg",
+    "/extracts/DhHAEgUJQPq/frames/f_003.jpg",
+    "/extracts/DhHAEgUJQPq/frames/f_004.jpg"
+   ],
+   "frame_interval": 1.5,
+   "summary": "Reel corto de buceo grabado con una DJI Osmo Action 4. Muestra a morenas verdes en un arrecife de coral con arena blanca y agua azul; una caja de texto negra arriba a la izquierda dice \"us if we were eels...\". No hay voz ni subtítulos: es un micro-reel cómico con texto en pantalla. La descripción lleva el chiste, el aviso de código de descuento de Viator (hasta el 21 de diciembre) y el enlace de afiliado, además de un correo de contacto y hashtags de buceo y humor.",
+   "sections": [
+    {
+     "title": "Resumen",
+     "raw": "Reel corto de buceo grabado con una DJI Osmo Action 4. Muestra a morenas verdes en un arrecife de coral con arena blanca y agua azul; una caja de texto negra arriba a la izquierda dice \"us if we were eels...\". No hay voz ni subtítulos: es un micro-reel cómico con texto en pantalla. La descripción lleva el chiste, el aviso de código de descuento de Viator (hasta el 21 de diciembre) y el enlace de afiliado, además de un correo de contacto y hashtags de buceo y humor.",
+     "html": "<p>Reel corto de buceo grabado con una DJI Osmo Action 4. Muestra a morenas verdes en un arrecife de coral con arena blanca y agua azul; una caja de texto negra arriba a la izquierda dice &quot;us if we were eels...&quot;. No hay voz ni subtítulos: es un micro-reel cómico con texto en pantalla. La descripción lleva el chiste, el aviso de código de descuento de Viator (hasta el 21 de diciembre) y el enlace de afiliado, además de un correo de contacto y hashtags de buceo y humor.</p>"
+    },
+    {
+     "title": "Transcripción limpia",
+     "raw": "No hay voz. Whisper no devolvió segmentos (transcripción vacía) y no hay subtítulos de la plataforma. El único texto hablado/escrito es el rótulo en pantalla y la descripción:\n\n> us if we were eels...\n\n> 🖤🐉🐉🖤< best emoji for eels I can find 😂\n> Taken with my DJI osmo action 4\n> Funny reel or funny reel? 🤔\n> Use code DECFLASH10 Until dec 21 for 10% off Viator excursions. Link below, use in a web browser, link also in bio. Email or dm me for help Kirsten.guiliano@luxrallytravel.com\n> #diving #fyp #funny #funnyreel #funnyvideo",
+     "html": "<p>No hay voz. Whisper no devolvió segmentos (transcripción vacía) y no hay subtítulos de la plataforma. El único texto hablado/escrito es el rótulo en pantalla y la descripción:</p>\n<blockquote>us if we were eels...</blockquote>\n<blockquote>🖤🐉🐉🖤&lt; best emoji for eels I can find 😂<br>Taken with my DJI osmo action 4<br>Funny reel or funny reel? 🤔<br>Use code DECFLASH10 Until dec 21 for 10% off Viator excursions. Link below, use in a web browser, link also in bio. Email or dm me for help Kirsten.guiliano@luxrallytravel.com<br>#diving #fyp #funny #funnyreel #funnyvideo</blockquote>"
+    },
+    {
+     "title": "Qué se ve en pantalla",
+     "raw": "- 00:00-00:06.7: plano subacuático en primer plano de una morena verde junto a un arrecife de coral; fondo de arena blanca y agua azul; la morena abre la boca y mira hacia la cámara.\n- 00:01.5-00:04.5: la cámara se mueve; se ven dos morenas verdes juntas sobre el coral (una más clara y otra más oscura); peces pequeños amarillos y azules pasan cerca.\n- En todo el clip, arriba a la izquierda, una caja negra redondeada con texto blanco: \"us if we were eels...\" (minúsculas, tres puntos).\n- Sin música vocal detectada ni voz; no hay más texto ni marca de agua visible en los fotogramas.",
+     "html": "<ul><li>00:00-00:06.7: plano subacuático en primer plano de una morena verde junto a un arrecife de coral; fondo de arena blanca y agua azul; la morena abre la boca y mira hacia la cámara.</li><li>00:01.5-00:04.5: la cámara se mueve; se ven dos morenas verdes juntas sobre el coral (una más clara y otra más oscura); peces pequeños amarillos y azules pasan cerca.</li><li>En todo el clip, arriba a la izquierda, una caja negra redondeada con texto blanco: &quot;us if we were eels...&quot; (minúsculas, tres puntos).</li><li>Sin música vocal detectada ni voz; no hay más texto ni marca de agua visible en los fotogramas.</li></ul>"
+    },
+    {
+     "title": "Datos y recursos extraídos",
+     "raw": "- Equipo: DJI Osmo Action 4 (cámara de acción).\n- Código promocional: `DECFLASH10`, 10% de descuento en excursiones Viator, hasta el 21 de diciembre.\n- Enlace de afiliado: `https://www.viator.com/?pid=P00074014&uid=U00763470&mcid=58086&currency=USD` (también en la bio).\n- Contacto: `Kirsten.guiliano@luxrallytravel.com` (correo o mensaje directo).\n- Texto en pantalla: \"us if we were eels...\".\n- Hashtags: #diving #fyp #funny #funnyreel #funnyvideo.\n- Métricas: 96 me gusta, 0 comentarios, visitas no disponibles; fecha 2026-12-19; 4 fotogramas cada 1,5 s.",
+     "html": "<ul><li>Equipo: DJI Osmo Action 4 (cámara de acción).</li><li>Código promocional: <code>DECFLASH10</code>, 10% de descuento en excursiones Viator, hasta el 21 de diciembre.</li><li>Enlace de afiliado: <code>https://www.viator.com/?pid=P00074014&amp;uid=U00763470&amp;mcid=58086&amp;currency=USD</code> (también en la bio).</li><li>Contacto: <code>Kirsten.guiliano@luxrallytravel.com</code> (correo o mensaje directo).</li><li>Texto en pantalla: &quot;us if we were eels...&quot;.</li><li>Hashtags: #diving #fyp #funny #funnyreel #funnyvideo.</li><li>Métricas: 96 me gusta, 0 comentarios, visitas no disponibles; fecha 2026-12-19; 4 fotogramas cada 1,5 s.</li></ul>"
+    },
+    {
+     "title": "Estructura y técnicas",
+     "raw": "- Micro-reel de 6,7 s, un solo plano con rótulo fijo y gancho visual (morenas que parecen \"sonreír\" con la boca abierta).\n- El chiste se completa con la comparación \"us if we were eels...\" y el texto de la descripción (\"Funny reel or funny reel? 🤔\").\n- Sin narración ni edición compleja; cámara en mano.\n- CTA comercial fuera del video: código, enlace y bio.",
+     "html": "<ul><li>Micro-reel de 6,7 s, un solo plano con rótulo fijo y gancho visual (morenas que parecen &quot;sonreír&quot; con la boca abierta).</li><li>El chiste se completa con la comparación &quot;us if we were eels...&quot; y el texto de la descripción (&quot;Funny reel or funny reel? 🤔&quot;).</li><li>Sin narración ni edición compleja; cámara en mano.</li><li>CTA comercial fuera del video: código, enlace y bio.</li></ul>"
+    },
+    {
+     "title": "Puntos fuertes y débiles",
+     "raw": "- Fuerte: formato mínimo y claro, gancho animal + texto gracioso, buen uso del loop corto; la descripción monetiza (afiliado Viator) sin ensuciar el video.\n- Débil: sin audio informativo ni subtítulos; el gancho depende de la gracia del texto; el CTA comercial solo está en la descripción; las métricas son bajas (96 me gusta) frente a los otros videos.",
+     "html": "<ul><li>Fuerte: formato mínimo y claro, gancho animal + texto gracioso, buen uso del loop corto; la descripción monetiza (afiliado Viator) sin ensuciar el video.</li><li>Débil: sin audio informativo ni subtítulos; el gancho depende de la gracia del texto; el CTA comercial solo está en la descripción; las métricas son bajas (96 me gusta) frente a los otros videos.</li></ul>"
+    },
+    {
+     "title": "Conclusiones y acciones",
+     "raw": "- Ejemplo de micro-reel de marca personal con contenido de buceo y afiliación; sirve como referencia de formato corto sin voz.\n- Para el archivo: sin voz, el análisis visual, el texto en pantalla y la descripción son las únicas fuentes; no hay transcripción que corregir.\n- Al reutilizar: verificar que el código y el enlace sigan vigentes antes de citarlos.",
+     "html": "<ul><li>Ejemplo de micro-reel de marca personal con contenido de buceo y afiliación; sirve como referencia de formato corto sin voz.</li><li>Para el archivo: sin voz, el análisis visual, el texto en pantalla y la descripción son las únicas fuentes; no hay transcripción que corregir.</li><li>Al reutilizar: verificar que el código y el enlace sigan vigentes antes de citarlos.</li></ul>"
+    }
+   ],
+   "transcript": [],
+   "captions": {
+    "tag": null,
+    "cues": []
+   },
+   "files": [
+    "media/audio.wav",
+    "media/video.mp4",
+    "transcript/transcript.json",
+    "transcript/transcript.srt",
+    "transcript/transcript.txt",
+    "frames/contact_01.jpg",
+    "frames/f_001.jpg",
+    "frames/f_002.jpg",
+    "frames/f_003.jpg",
+    "frames/f_004.jpg",
+    "raw/video.info.json",
+    "analysis.md",
+    "meta.json",
+    "report.md"
+   ]
+  },
+  {
+   "id": "1179048984788311",
+   "platform": "Facebook",
+   "platform_slug": "facebook",
+   "url": "https://m.facebook.com/watch/?v=1179048984788311&_rdr",
+   "title": "These 4 free GitHub repos turn Claude into a full motion studio",
+   "uploader": "Ahmed Al-Ghaili",
+   "description": "Comment \"MOTION\" and I'll send you the link (all 4 + 16 more motion repos)..\n\nThese 4 free GitHub repos turn Claude into a full motion studio 🎬\n\n1. HyperFrames (87K ★): Claude writes your animation as plain HTML and it renders straight to MP4. This whole reel was made with it.\n2. GSAP Skills: official skills from GreenSock that teach Claude real easing and timelines, so your motion stops looking robotic.\n3. Blender MCP: Claude drives Blender for you. Ask for a 3D scene and it builds it in front of you (a community project, not by the Blender Foundation).\n4. Video Shotcraft: point it at your product and it makes a cinematic promo in Claude Code or Codex, shot by shot, with beat sync and sound.\n\nAll free and open source (Apache-2.0 / MIT).\n\n#claudecode #claude #ai #motiondesign #animation w",
+   "duration_s": 42.75,
+   "duration_label": "0:43",
+   "upload_date": "20261120",
+   "stats": {
+    "views": 18268,
+    "likes": null,
+    "comments": null
+   },
+   "language": "en",
+   "status": "complete",
+   "thumbnail": "/extracts/1179048984788311/frames/f_001.jpg",
+   "video": "/extracts/1179048984788311/media/video.mp4",
+   "report": "/extracts/1179048984788311/report.md",
+   "analysis": "/extracts/1179048984788311/analysis.md",
+   "raw": "/extracts/1179048984788311/raw/video.info.json",
+   "sheets": [
+    "/extracts/1179048984788311/frames/contact_01.jpg",
+    "/extracts/1179048984788311/frames/contact_02.jpg"
+   ],
+   "frames": [
+    "/extracts/1179048984788311/frames/f_001.jpg",
+    "/extracts/1179048984788311/frames/f_002.jpg",
+    "/extracts/1179048984788311/frames/f_003.jpg",
+    "/extracts/1179048984788311/frames/f_004.jpg",
+    "/extracts/1179048984788311/frames/f_005.jpg",
+    "/extracts/1179048984788311/frames/f_006.jpg",
+    "/extracts/1179048984788311/frames/f_007.jpg",
+    "/extracts/1179048984788311/frames/f_008.jpg",
+    "/extracts/1179048984788311/frames/f_009.jpg",
+    "/extracts/1179048984788311/frames/f_010.jpg",
+    "/extracts/1179048984788311/frames/f_011.jpg",
+    "/extracts/1179048984788311/frames/f_012.jpg",
+    "/extracts/1179048984788311/frames/f_013.jpg",
+    "/extracts/1179048984788311/frames/f_014.jpg",
+    "/extracts/1179048984788311/frames/f_015.jpg",
+    "/extracts/1179048984788311/frames/f_016.jpg",
+    "/extracts/1179048984788311/frames/f_017.jpg",
+    "/extracts/1179048984788311/frames/f_018.jpg",
+    "/extracts/1179048984788311/frames/f_019.jpg",
+    "/extracts/1179048984788311/frames/f_020.jpg",
+    "/extracts/1179048984788311/frames/f_021.jpg",
+    "/extracts/1179048984788311/frames/f_022.jpg",
+    "/extracts/1179048984788311/frames/f_023.jpg",
+    "/extracts/1179048984788311/frames/f_024.jpg"
+   ],
+   "frame_interval": 1.781,
+   "summary": "Presentación 3D azul neón con un robot (\"Otto\") y una laptop-escenario. Explica los mismos 4 repos de motion graphics con más detalle técnico que el reel de Uplika: tarjetas de GitHub con licencia y estrellas, código real y listas de tomas. Afirma que el nº 4 hace el promo completo. CTA: comentar \"MOTION\" para recibir los 4 repos más 16 adicionales.",
+   "sections": [
+    {
+     "title": "Resumen",
+     "raw": "Presentación 3D azul neón con un robot (\"Otto\") y una laptop-escenario. Explica los mismos 4 repos de motion graphics con más detalle técnico que el reel de Uplika: tarjetas de GitHub con licencia y estrellas, código real y listas de tomas. Afirma que el nº 4 hace el promo completo. CTA: comentar \"MOTION\" para recibir los 4 repos más 16 adicionales.",
+     "html": "<p>Presentación 3D azul neón con un robot (&quot;Otto&quot;) y una laptop-escenario. Explica los mismos 4 repos de motion graphics con más detalle técnico que el reel de Uplika: tarjetas de GitHub con licencia y estrellas, código real y listas de tomas. Afirma que el nº 4 hace el promo completo. CTA: comentar &quot;MOTION&quot; para recibir los 4 repos más 16 adicionales.</p>"
+    },
+    {
+     "title": "Transcripción limpia",
+     "raw": "_(Corregida con el texto en pantalla y la descripción: Whisper escribió \"Hyper frames\", \"Gsap skills\", \"Greensock\", \"Video shot craft\" y \"Claude code\"; los nombres correctos van en mayúsculas propias.)_\n\n> These four free GitHub repos turn Claude into a full motion studio, and number four makes the whole promo for you.\n> 1. HyperFrames, with 87,000 stars. Claude writes your animation as plain HTML, and it renders straight to video. This whole reel was made with it.\n> 2. GSAP skills, made by GreenSock themselves. They teach Claude real easing and timelines, so your motion stops looking robotic.\n> 3. Blender MCP, Claude drives Blender for you. Ask for a 3D scene, and it builds it in front of you.\n> 4. Video Shotcraft. Point it at your product, and it makes a cinematic promo in Claude Code or Codex, shot by shot with beat sync and sound.\n> Comment MOTION, and I'll send you all 4 plus 16 more.",
+     "html": "<p><em>(Corregida con el texto en pantalla y la descripción: Whisper escribió &quot;Hyper frames&quot;, &quot;Gsap skills&quot;, &quot;Greensock&quot;, &quot;Video shot craft&quot; y &quot;Claude code&quot;; los nombres correctos van en mayúsculas propias.)</em></p>\n<blockquote>These four free GitHub repos turn Claude into a full motion studio, and number four makes the whole promo for you.<br>1. HyperFrames, with 87,000 stars. Claude writes your animation as plain HTML, and it renders straight to video. This whole reel was made with it.<br>2. GSAP skills, made by GreenSock themselves. They teach Claude real easing and timelines, so your motion stops looking robotic.<br>3. Blender MCP, Claude drives Blender for you. Ask for a 3D scene, and it builds it in front of you.<br>4. Video Shotcraft. Point it at your product, and it makes a cinematic promo in Claude Code or Codex, shot by shot with beat sync and sound.<br>Comment MOTION, and I&#x27;ll send you all 4 plus 16 more.</blockquote>"
+    },
+    {
+     "title": "Qué se ve en pantalla",
+     "raw": "- 00:00-00:06 Intro: robot Otto, laptop con icono de estrella; palabras animadas \"These 4 free ...\", \"into a ...\", \"and number 4 ...\", \"the whole promo for you.\"\n- 00:07-00:15 1. HyperFrames: insignia 1; tarjeta de GitHub `heygen-com / hyperframes`, Public, Apache-2.0, 87,000 estrellas; código `index.html` (`<div id=\"stage\" data-composition-id=\"launch\" data-width=\"1920\" data-height=\"1080\">`, `<h1 id=\"title\" class=\"clip\" data-start=\"0\" ...`); terminal `npx hyperframes render 25%` → `launch.mp4 1920x1080`; barra de progreso.\n- 00:16-00:24 2. GSAP skills: pantalla verde; tarjeta `greensock / gsap-skills`, Public, MIT, 18,761 estrellas, insignia \"official GreenSock\"; archivo `SKILL.md gsap-core` (name: gsap-core; description: \"Official GSAP skill for the core API - easing, timelin...\"); logo verde GSAP; comparación \"no skill\" frente a \"with GSAP skills\"; código `gsap.timeline()`, `title`, `card`, `cta`.\n- 00:24-00:30 3. Blender MCP: escenario de rejilla naranja con el logo de Blender; tarjeta `ahujasid / mcp-for-blender`, Public, MIT, 35,046 estrellas, insignia \"works with Blender\"; rejilla vacía que recibe un cubo; prompt visible \"Build a 3D scene: a cube, a light and a camera\".\n- 00:30-00:38 4. Video Shotcraft: pantalla azul; tarjeta `Vincentwei1029 / video-shotcraft`, Public, Apache-2.0, 21,654 estrellas; auriculares blancos sobre pedestal con \"REC 09:13\" y \"REC 02:16\"; iconos de Claude Code y Codex; panel de tomas 01 graze-face-tour, 02 tension-camera-moves, 03 exploded-view, 04 spot-light-hero-card; línea \"beat\" con forma de onda de sonido.\n- 00:39-00:42 Outro: comentario simulado de Facebook \"MOTION\"; respuesta de Ahmed Al-Ghaili \"Motion studio pack: 4 repos + 16 more ✓\" / \"I'll send you the links\"; insignias GSAP, GSAP, Blender, Shotcraft, +16.",
+     "html": "<ul><li>00:00-00:06 Intro: robot Otto, laptop con icono de estrella; palabras animadas &quot;These 4 free ...&quot;, &quot;into a ...&quot;, &quot;and number 4 ...&quot;, &quot;the whole promo for you.&quot;</li><li>00:07-00:15 1. HyperFrames: insignia 1; tarjeta de GitHub <code>heygen-com / hyperframes</code>, Public, Apache-2.0, 87,000 estrellas; código <code>index.html</code> (<code>&lt;div id=&quot;stage&quot; data-composition-id=&quot;launch&quot; data-width=&quot;1920&quot; data-height=&quot;1080&quot;&gt;</code>, <code>&lt;h1 id=&quot;title&quot; class=&quot;clip&quot; data-start=&quot;0&quot; ...</code>); terminal <code>npx hyperframes render 25%</code> → <code>launch.mp4 1920x1080</code>; barra de progreso.</li><li>00:16-00:24 2. GSAP skills: pantalla verde; tarjeta <code>greensock / gsap-skills</code>, Public, MIT, 18,761 estrellas, insignia &quot;official GreenSock&quot;; archivo <code>SKILL.md gsap-core</code> (name: gsap-core; description: &quot;Official GSAP skill for the core API - easing, timelin...&quot;); logo verde GSAP; comparación &quot;no skill&quot; frente a &quot;with GSAP skills&quot;; código <code>gsap.timeline()</code>, <code>title</code>, <code>card</code>, <code>cta</code>.</li><li>00:24-00:30 3. Blender MCP: escenario de rejilla naranja con el logo de Blender; tarjeta <code>ahujasid / mcp-for-blender</code>, Public, MIT, 35,046 estrellas, insignia &quot;works with Blender&quot;; rejilla vacía que recibe un cubo; prompt visible &quot;Build a 3D scene: a cube, a light and a camera&quot;.</li><li>00:30-00:38 4. Video Shotcraft: pantalla azul; tarjeta <code>Vincentwei1029 / video-shotcraft</code>, Public, Apache-2.0, 21,654 estrellas; auriculares blancos sobre pedestal con &quot;REC 09:13&quot; y &quot;REC 02:16&quot;; iconos de Claude Code y Codex; panel de tomas 01 graze-face-tour, 02 tension-camera-moves, 03 exploded-view, 04 spot-light-hero-card; línea &quot;beat&quot; con forma de onda de sonido.</li><li>00:39-00:42 Outro: comentario simulado de Facebook &quot;MOTION&quot;; respuesta de Ahmed Al-Ghaili &quot;Motion studio pack: 4 repos + 16 more ✓&quot; / &quot;I&#x27;ll send you the links&quot;; insignias GSAP, GSAP, Blender, Shotcraft, +16.</li></ul>"
+    },
+    {
+     "title": "Datos y recursos extraídos",
+     "raw": "- Repos con licencia y estrellas (según el video): `heygen-com/hyperframes` (Apache-2.0, 87,000 ★), `greensock/gsap-skills` (MIT, 18,761 ★), `ahujasid/mcp-for-blender` (MIT, 35,046 ★), `Vincentwei1029/video-shotcraft` (Apache-2.0, 21,654 ★).\n- Comando visible: `npx hyperframes render` → `launch.mp4` 1920x1080.\n- Prompts visibles: \"Build a 3D scene: a cube, a light and a camera\".\n- Tomas de ejemplo en Video Shotcraft: graze-face-tour, tension-camera-moves, exploded-view, spot-light-hero-card; sincronización con beat y sonido.\n- Herramientas citadas: Claude Code, Codex, Blender, GreenSock (GSAP).\n- Descripción: los 4 son gratis y open source (Apache-2.0 / MIT); Blender MCP es un proyecto de la comunidad, no de la Blender Foundation.\n- CTA: comentar \"MOTION\" para recibir 4 + 16 repos.",
+     "html": "<ul><li>Repos con licencia y estrellas (según el video): <code>heygen-com/hyperframes</code> (Apache-2.0, 87,000 ★), <code>greensock/gsap-skills</code> (MIT, 18,761 ★), <code>ahujasid/mcp-for-blender</code> (MIT, 35,046 ★), <code>Vincentwei1029/video-shotcraft</code> (Apache-2.0, 21,654 ★).</li><li>Comando visible: <code>npx hyperframes render</code> → <code>launch.mp4</code> 1920x1080.</li><li>Prompts visibles: &quot;Build a 3D scene: a cube, a light and a camera&quot;.</li><li>Tomas de ejemplo en Video Shotcraft: graze-face-tour, tension-camera-moves, exploded-view, spot-light-hero-card; sincronización con beat y sonido.</li><li>Herramientas citadas: Claude Code, Codex, Blender, GreenSock (GSAP).</li><li>Descripción: los 4 son gratis y open source (Apache-2.0 / MIT); Blender MCP es un proyecto de la comunidad, no de la Blender Foundation.</li><li>CTA: comentar &quot;MOTION&quot; para recibir 4 + 16 repos.</li></ul>"
+    },
+    {
+     "title": "Estructura y técnicas",
+     "raw": "- Gancho: \"y el número 4 hace el promo entero por ti\".\n- Presentación 3D con escenario, robot mascota y contador de pasos; una demo por repo.\n- Prueba de producto: el reel está hecho con HyperFrames.\n- Cierra con el comentario y la respuesta automática como prueba del CTA.\n- Ritmo: 42 s, 4 bloques de ~8 s.",
+     "html": "<ul><li>Gancho: &quot;y el número 4 hace el promo entero por ti&quot;.</li><li>Presentación 3D con escenario, robot mascota y contador de pasos; una demo por repo.</li><li>Prueba de producto: el reel está hecho con HyperFrames.</li><li>Cierra con el comentario y la respuesta automática como prueba del CTA.</li><li>Ritmo: 42 s, 4 bloques de ~8 s.</li></ul>"
+    },
+    {
+     "title": "Puntos fuertes y débiles",
+     "raw": "- Fuerte: datos verificables (nombre de repo, licencia, estrellas), código y comandos reales, prompt visible, buena separación por bloques.\n- Débil: el dato de estrellas de HyperFrames (87K) no coincide con el otro reel (112K); los repos de pago o de terceros no se prueban; los 16 repos extra no se muestran; CTA fuera del video.\n- Nota: la descripción aclara que Blender MCP no es de la Blender Foundation, algo que el video no dice.",
+     "html": "<ul><li>Fuerte: datos verificables (nombre de repo, licencia, estrellas), código y comandos reales, prompt visible, buena separación por bloques.</li><li>Débil: el dato de estrellas de HyperFrames (87K) no coincide con el otro reel (112K); los repos de pago o de terceros no se prueban; los 16 repos extra no se muestran; CTA fuera del video.</li><li>Nota: la descripción aclara que Blender MCP no es de la Blender Foundation, algo que el video no dice.</li></ul>"
+    },
+    {
+     "title": "Conclusiones y acciones",
+     "raw": "- Es la versión más útil de los dos reels de motion: usar sus tarjetas de repo, licencias y prompts como referencia.\n- Verificar estrellas y licencias actuales en GitHub antes de citarlas.\n- El flujo concreto que propone: HTML animate con HyperFrames → render a MP4; GSAP skills para easing; Blender MCP para 3D; Video Shotcraft para promos por tomas.",
+     "html": "<ul><li>Es la versión más útil de los dos reels de motion: usar sus tarjetas de repo, licencias y prompts como referencia.</li><li>Verificar estrellas y licencias actuales en GitHub antes de citarlas.</li><li>El flujo concreto que propone: HTML animate con HyperFrames → render a MP4; GSAP skills para easing; Blender MCP para 3D; Video Shotcraft para promos por tomas.</li></ul>"
+    }
+   ],
+   "transcript": [
+    {
+     "start": 0.0,
+     "end": 6.4,
+     "text": "These four free GitHub repos turn Claude into a full motion studio, and number four makes the whole promo for you."
+    },
+    {
+     "start": 6.4,
+     "end": 16.0,
+     "text": "1. Hyper frames, with 87,000 stars. Claude writes your animation as plain HTML, and it renders straight to video. This whole reel was made with it."
+    },
+    {
+     "start": 16.0,
+     "end": 24.0,
+     "text": "2. Gsap skills, made by Greensock themselves. They teach Claude real easing and timelines, so your motion stops looking robotic."
+    },
+    {
+     "start": 24.0,
+     "end": 30.0,
+     "text": "3. Blender MCP, Claude drives Blender for you. Ask for a 3D scene, and it builds it in front of you."
+    },
+    {
+     "start": 30.0,
+     "end": 38.0,
+     "text": "4. Video shot craft, pointed at your product, and it makes a cinematic promo in Claude code or codex, shot by shot with beat sync and sound."
+    },
+    {
+     "start": 38.0,
+     "end": 42.0,
+     "text": "Comment motion, and I'll send you all 4 plus 16 more."
+    }
+   ],
+   "captions": {
+    "tag": null,
+    "cues": []
+   },
+   "files": [
+    "media/audio.wav",
+    "media/video.mp4",
+    "transcript/transcript.json",
+    "transcript/transcript.srt",
+    "transcript/transcript.txt",
+    "frames/contact_01.jpg",
+    "frames/contact_02.jpg",
+    "frames/f_001.jpg",
+    "frames/f_002.jpg",
+    "frames/f_003.jpg",
+    "frames/f_004.jpg",
+    "frames/f_005.jpg",
+    "frames/f_006.jpg",
+    "frames/f_007.jpg",
+    "frames/f_008.jpg",
+    "frames/f_009.jpg",
+    "frames/f_010.jpg",
+    "frames/f_011.jpg",
+    "frames/f_012.jpg",
+    "frames/f_013.jpg",
+    "frames/f_014.jpg",
+    "frames/f_015.jpg",
+    "frames/f_016.jpg",
+    "frames/f_017.jpg",
+    "frames/f_018.jpg",
+    "frames/f_019.jpg",
+    "frames/f_020.jpg",
+    "frames/f_021.jpg",
+    "frames/f_022.jpg",
+    "frames/f_023.jpg",
+    "frames/f_024.jpg",
+    "raw/video.info.json",
+    "analysis.md",
+    "meta.json",
+    "report.md"
+   ]
+  },
+  {
+   "id": "Y8IJi7iP5vk",
+   "platform": "YouTube",
+   "platform_slug": "youtube",
+   "url": "https://www.youtube.com/watch?v=Y8IJi7iP5vk",
+   "title": "Last To Fall Wins",
+   "uploader": "MrBeast",
+   "description": "",
+   "duration_s": 24.0,
+   "duration_label": "0:24",
+   "upload_date": "20261016",
+   "stats": {
+    "views": 233441720,
+    "likes": 1810403,
+    "comments": 16000
+   },
+   "language": "en",
+   "status": "complete",
+   "thumbnail": "/extracts/Y8IJi7iP5vk/frames/f_001.jpg",
+   "video": "/extracts/Y8IJi7iP5vk/media/video.mp4",
+   "report": "/extracts/Y8IJi7iP5vk/report.md",
+   "analysis": "/extracts/Y8IJi7iP5vk/analysis.md",
+   "raw": "/extracts/Y8IJi7iP5vk/raw/video.info.json",
+   "sheets": [
+    "/extracts/Y8IJi7iP5vk/frames/contact_01.jpg"
+   ],
+   "frames": [
+    "/extracts/Y8IJi7iP5vk/frames/f_001.jpg",
+    "/extracts/Y8IJi7iP5vk/frames/f_002.jpg",
+    "/extracts/Y8IJi7iP5vk/frames/f_003.jpg",
+    "/extracts/Y8IJi7iP5vk/frames/f_004.jpg",
+    "/extracts/Y8IJi7iP5vk/frames/f_005.jpg",
+    "/extracts/Y8IJi7iP5vk/frames/f_006.jpg",
+    "/extracts/Y8IJi7iP5vk/frames/f_007.jpg",
+    "/extracts/Y8IJi7iP5vk/frames/f_008.jpg",
+    "/extracts/Y8IJi7iP5vk/frames/f_009.jpg",
+    "/extracts/Y8IJi7iP5vk/frames/f_010.jpg",
+    "/extracts/Y8IJi7iP5vk/frames/f_011.jpg",
+    "/extracts/Y8IJi7iP5vk/frames/f_012.jpg",
+    "/extracts/Y8IJi7iP5vk/frames/f_013.jpg",
+    "/extracts/Y8IJi7iP5vk/frames/f_014.jpg",
+    "/extracts/Y8IJi7iP5vk/frames/f_015.jpg",
+    "/extracts/Y8IJi7iP5vk/frames/f_016.jpg"
+   ],
+   "frame_interval": 1.5,
+   "summary": "Short de competición de MrBeast. Cuatro participantes con chándal de colores (azul, rojo, verde y amarillo) forcejean con cuerdas alrededor de un foso gigante de cubos de espuma negra en una arena blanca. Van cayendo uno a uno; al final uno está dentro del foso y otro de pie en el borde. Una franja con caras de los participantes en la parte superior indica quién sigue. No hay voz explicativa: solo gritos y cuenta atrás. Los subtítulos automáticos de YouTube aclaran el gag de la zapatilla (\"my shoe\").",
+   "sections": [
+    {
+     "title": "Resumen",
+     "raw": "Short de competición de MrBeast. Cuatro participantes con chándal de colores (azul, rojo, verde y amarillo) forcejean con cuerdas alrededor de un foso gigante de cubos de espuma negra en una arena blanca. Van cayendo uno a uno; al final uno está dentro del foso y otro de pie en el borde. Una franja con caras de los participantes en la parte superior indica quién sigue. No hay voz explicativa: solo gritos y cuenta atrás. Los subtítulos automáticos de YouTube aclaran el gag de la zapatilla (\"my shoe\").",
+     "html": "<p>Short de competición de MrBeast. Cuatro participantes con chándal de colores (azul, rojo, verde y amarillo) forcejean con cuerdas alrededor de un foso gigante de cubos de espuma negra en una arena blanca. Van cayendo uno a uno; al final uno está dentro del foso y otro de pie en el borde. Una franja con caras de los participantes en la parte superior indica quién sigue. No hay voz explicativa: solo gritos y cuenta atrás. Los subtítulos automáticos de YouTube aclaran el gag de la zapatilla (&quot;my shoe&quot;).</p>"
+    },
+    {
+     "title": "Transcripción limpia",
+     "raw": "_(Corregida con los subtítulos automáticos de YouTube: Whisper escribió \"I'm my shoe\" por \"Oh my shoe\", \"Kill this wolf\" y \"AUH\" como ruidos, y \"I started slipping on my shoe camera\" por \"I started slipping when my shoe came off\".)_\n\n> 3, 2, 1, pull!\n> Go, go, go!\n> Yes! Pull!\n> Bye-bye.\n> Pull!\n> Oh oh oh ... go go go.\n> Oh gosh. No no!\n> [laughter]\n> Oh my shoe!\n> My shoe, my ...\n> I started slipping when my shoe came off.\n> Excuses.",
+     "html": "<p><em>(Corregida con los subtítulos automáticos de YouTube: Whisper escribió &quot;I&#x27;m my shoe&quot; por &quot;Oh my shoe&quot;, &quot;Kill this wolf&quot; y &quot;AUH&quot; como ruidos, y &quot;I started slipping on my shoe camera&quot; por &quot;I started slipping when my shoe came off&quot;.)</em></p>\n<blockquote>3, 2, 1, pull!<br>Go, go, go!<br>Yes! Pull!<br>Bye-bye.<br>Pull!<br>Oh oh oh ... go go go.<br>Oh gosh. No no!<br>[laughter]<br>Oh my shoe!<br>My shoe, my ...<br>I started slipping when my shoe came off.<br>Excuses.</blockquote>"
+    },
+    {
+     "title": "Qué se ve en pantalla",
+     "raw": "- 00:00-00:03: arena blanca con un foso circular ribeteado en rojo; dentro, cubos de espuma negra; participantes con chándal azul y rojo sujetan cuerdas rojas; otros con verde y amarillo entran en escena. En la parte superior, cuatro avatares redondos con las caras de los concursantes.\n- 00:04-00:06: el jugador amarillo cae de espaldas dentro del foso mientras azul y rojo tiran de las cuerdas; un avatar se resalta en rojo.\n- 00:07-00:10: azul y amarillo forcejean con la cuerda; rojo cae al suelo junto al borde; azul y rojo quedan tendidos en la arena.\n- 00:12-00:16: rojo cae al foso; azul y amarillo tiran; azul resbala y cae dentro del foso entre los cubos de espuma.\n- 00:18-00:20: azul, dentro del foso, agarra una cuerda; amarillo tira desde el borde.\n- 00:21-00:23: azul aparece sentado entre los cubos de espuma negra; amarillo está de pie en el borde mirando hacia abajo. Corte final a los 24 s.\n- Durante todo el clip, algunos avatares de la franja superior pasan de color a gris, marcando a los eliminados.",
+     "html": "<ul><li>00:00-00:03: arena blanca con un foso circular ribeteado en rojo; dentro, cubos de espuma negra; participantes con chándal azul y rojo sujetan cuerdas rojas; otros con verde y amarillo entran en escena. En la parte superior, cuatro avatares redondos con las caras de los concursantes.</li><li>00:04-00:06: el jugador amarillo cae de espaldas dentro del foso mientras azul y rojo tiran de las cuerdas; un avatar se resalta en rojo.</li><li>00:07-00:10: azul y amarillo forcejean con la cuerda; rojo cae al suelo junto al borde; azul y rojo quedan tendidos en la arena.</li><li>00:12-00:16: rojo cae al foso; azul y amarillo tiran; azul resbala y cae dentro del foso entre los cubos de espuma.</li><li>00:18-00:20: azul, dentro del foso, agarra una cuerda; amarillo tira desde el borde.</li><li>00:21-00:23: azul aparece sentado entre los cubos de espuma negra; amarillo está de pie en el borde mirando hacia abajo. Corte final a los 24 s.</li><li>Durante todo el clip, algunos avatares de la franja superior pasan de color a gris, marcando a los eliminados.</li></ul>"
+    },
+    {
+     "title": "Datos y recursos extraídos",
+     "raw": "- Título: \"Last To Fall Wins\"; autor MrBeast; fecha 2026-10-16.\n- Métricas: 233,441,720 visitas, 1,810,403 me gusta, 16,000 comentarios.\n- Formato: vertical 9:16; 16 fotogramas muestreados cada 1,5 s.\n- Frase clave del gag: \"I started slipping when my shoe came off.\" / \"Excuses.\" (subtítulos automáticos).\n- No hay enlaces, productos ni CTA en el video.",
+     "html": "<ul><li>Título: &quot;Last To Fall Wins&quot;; autor MrBeast; fecha 2026-10-16.</li><li>Métricas: 233,441,720 visitas, 1,810,403 me gusta, 16,000 comentarios.</li><li>Formato: vertical 9:16; 16 fotogramas muestreados cada 1,5 s.</li><li>Frase clave del gag: &quot;I started slipping when my shoe came off.&quot; / &quot;Excuses.&quot; (subtítulos automáticos).</li><li>No hay enlaces, productos ni CTA en el video.</li></ul>"
+    },
+    {
+     "title": "Estructura y técnicas",
+     "raw": "- Sin intro: el short empieza con la acción ya en marcha.\n- Regla simple y visible: no caer al foso; el que aguanta gana.\n- Eliminaciones en cadena cada 3-5 s; los avatares de arriba hacen de marcador.\n- Remate cómico: la zapatilla y la excusa (\"Excuses\").\n- Edición rápida, plano general fijo con cortes a la caída; audio de gritos y música.\n- Cierre brusco, sin despedida ni CTA.",
+     "html": "<ul><li>Sin intro: el short empieza con la acción ya en marcha.</li><li>Regla simple y visible: no caer al foso; el que aguanta gana.</li><li>Eliminaciones en cadena cada 3-5 s; los avatares de arriba hacen de marcador.</li><li>Remate cómico: la zapatilla y la excusa (&quot;Excuses&quot;).</li><li>Edición rápida, plano general fijo con cortes a la caída; audio de gritos y música.</li><li>Cierre brusco, sin despedida ni CTA.</li></ul>"
+    },
+    {
+     "title": "Puntos fuertes y débiles",
+     "raw": "- Fuerte: energía constante, reglas claras en segundos, gag con remate verbal, identidad visual de MrBeast, retención alta (233 M de visitas).\n- Débil: poca información verbal (los subtítulos incluyen ruido), no explica el juego a quien llega nuevo, cero CTA o contexto en el video, el final no muestra claramente quién gana.",
+     "html": "<ul><li>Fuerte: energía constante, reglas claras en segundos, gag con remate verbal, identidad visual de MrBeast, retención alta (233 M de visitas).</li><li>Débil: poca información verbal (los subtítulos incluyen ruido), no explica el juego a quien llega nuevo, cero CTA o contexto en el video, el final no muestra claramente quién gana.</li></ul>"
+    },
+    {
+     "title": "Conclusiones y acciones",
+     "raw": "- Buen ejemplo de retención por caos controlado: gancho en el frame 0, una regla, eliminaciones frecuentes y un gag final.\n- Para estudiar: ritmo de corte (3-5 s por caída) y uso de marcador visual (caras).\n- El transcript de Whisper falla con gritos; los subtítulos de la plataforma son la fuente fiable.",
+     "html": "<ul><li>Buen ejemplo de retención por caos controlado: gancho en el frame 0, una regla, eliminaciones frecuentes y un gag final.</li><li>Para estudiar: ritmo de corte (3-5 s por caída) y uso de marcador visual (caras).</li><li>El transcript de Whisper falla con gritos; los subtítulos de la plataforma son la fuente fiable.</li></ul>"
+    }
+   ],
+   "transcript": [
+    {
+     "start": 0.0,
+     "end": 1.0,
+     "text": "3..2..1.."
+    },
+    {
+     "start": 1.0,
+     "end": 2.0,
+     "text": "Hurr!"
+    },
+    {
+     "start": 2.0,
+     "end": 4.0,
+     "text": "Ok, ok, ok, ok, go!"
+    },
+    {
+     "start": 4.0,
+     "end": 5.0,
+     "text": "Yeah!"
+    },
+    {
+     "start": 5.0,
+     "end": 6.0,
+     "text": "Oh!"
+    },
+    {
+     "start": 6.0,
+     "end": 7.0,
+     "text": "Bye-bye!"
+    },
+    {
+     "start": 7.0,
+     "end": 8.0,
+     "text": "Woah!"
+    },
+    {
+     "start": 8.0,
+     "end": 9.0,
+     "text": "Oh, woah!"
+    },
+    {
+     "start": 9.0,
+     "end": 10.0,
+     "text": "Look- oh, woah!"
+    },
+    {
+     "start": 10.0,
+     "end": 11.0,
+     "text": "Woah!"
+    },
+    {
+     "start": 11.0,
+     "end": 12.0,
+     "text": "No!"
+    },
+    {
+     "start": 12.0,
+     "end": 13.0,
+     "text": "AHHH!"
+    },
+    {
+     "start": 13.0,
+     "end": 14.0,
+     "text": "Ah!"
+    },
+    {
+     "start": 14.0,
+     "end": 15.0,
+     "text": "Kill this wolf!"
+    },
+    {
+     "start": 15.0,
+     "end": 16.0,
+     "text": "Oh!"
+    },
+    {
+     "start": 16.0,
+     "end": 17.0,
+     "text": "I'm my shoe!"
+    },
+    {
+     "start": 17.0,
+     "end": 18.0,
+     "text": "NO!"
+    },
+    {
+     "start": 18.0,
+     "end": 19.0,
+     "text": "I'm my shoe!"
+    },
+    {
+     "start": 19.0,
+     "end": 20.0,
+     "text": "NO!"
+    },
+    {
+     "start": 20.0,
+     "end": 21.0,
+     "text": "AUH!"
+    },
+    {
+     "start": 21.0,
+     "end": 23.0,
+     "text": "I started slipping on my shoe camera!!"
+    },
+    {
+     "start": 23.0,
+     "end": 24.0,
+     "text": "Excuses!"
+    }
+   ],
+   "captions": {
+    "tag": "en-orig",
+    "cues": [
+     {
+      "start": "00:00:00,000",
+      "end": "00:00:04,760",
+      "text": "3 2 1 [screaming] pull!"
+     },
+     {
+      "start": "00:00:03,280",
+      "end": "00:00:05,760",
+      "text": ">> Go go go"
+     },
+     {
+      "start": "00:00:04,760",
+      "end": "00:00:06,800",
+      "text": ">> Yes! Pull!"
+     },
+     {
+      "start": "00:00:05,760",
+      "end": "00:00:07,680",
+      "text": ">> Bye-bye."
+     },
+     {
+      "start": "00:00:06,800",
+      "end": "00:00:08,680",
+      "text": ">> Pull!"
+     },
+     {
+      "start": "00:00:07,680",
+      "end": "00:00:09,320",
+      "text": ">> Oh oh oh"
+     },
+     {
+      "start": "00:00:08,680",
+      "end": "00:00:10,080",
+      "text": "Oh"
+     },
+     {
+      "start": "00:00:09,320",
+      "end": "00:00:12,760",
+      "text": "go go go"
+     },
+     {
+      "start": "00:00:10,080",
+      "end": "00:00:12,760",
+      "text": "Oh gosh. No no"
+     },
+     {
+      "start": "00:00:13,755",
+      "end": "00:00:15,775",
+      "text": ">> [laughter]"
+     },
+     {
+      "start": "00:00:18,480",
+      "end": "00:00:21,200",
+      "text": ">> Oh my shoe!"
+     },
+     {
+      "start": "00:00:19,720",
+      "end": "00:00:22,840",
+      "text": "My shoe my"
+     },
+     {
+      "start": "00:00:21,200",
+      "end": "00:00:23,160",
+      "text": "I started slipping when my shoe came"
+     },
+     {
+      "start": "00:00:22,840",
+      "end": "00:00:26,040",
+      "text": "off."
+     },
+     {
+      "start": "00:00:23,160",
+      "end": "00:00:26,040",
+      "text": ">> Excuses."
+     }
+    ]
+   },
+   "files": [
+    "media/audio.wav",
+    "media/video.mp4",
+    "transcript/transcript.json",
+    "transcript/transcript.srt",
+    "transcript/transcript.txt",
+    "captions/video.en-orig.srt",
+    "captions/video.en.srt",
+    "frames/contact_01.jpg",
+    "frames/f_001.jpg",
+    "frames/f_002.jpg",
+    "frames/f_003.jpg",
+    "frames/f_004.jpg",
+    "frames/f_005.jpg",
+    "frames/f_006.jpg",
+    "frames/f_007.jpg",
+    "frames/f_008.jpg",
+    "frames/f_009.jpg",
+    "frames/f_010.jpg",
+    "frames/f_011.jpg",
+    "frames/f_012.jpg",
+    "frames/f_013.jpg",
+    "frames/f_014.jpg",
+    "frames/f_015.jpg",
+    "frames/f_016.jpg",
+    "raw/video.info.json",
+    "analysis.md",
+    "meta.json",
+    "report.md"
+   ]
+  }
+ ],
+ "docs": [
+  {
+   "slug": "estudio-facebook",
+   "title": "Estudio de 3 reels de Facebook (Claude Code + GitHub)",
+   "html": "<p>Extraído con <code>extract.py</code> el 2027-01-01. Cada reel tiene su carpeta en <code>extracts/&lt;id&gt;/</code> con video, audio, transcripción, subtítulos, capturas y <code>report.md</code>.</p>\n<hr>\n<h3>1. Reel 1238862365478915 — Uplika-official (37 s)</h3>\n<p><strong>Tema:</strong> 20 repos gratuitos de GitHub convierten a Claude en un estudio de motion graphics; el reel recomienda 4.</p>\n<p><strong>Resumen:</strong> Reel de motion graphics (naranja/negro/crema) hecho con HyperFrames, con un presentador animado y un contador de pasos 1-2-3-4. Dice que solo necesitas 4 de 20 repos, muestra cada uno y termina pidiendo mirar el comentario fijado, donde están los 20 enlaces.</p>\n<p><strong>Transcripción limpia (corregida con el texto en pantalla y la descripción):</strong></p>\n<blockquote>20 free GitHub repos turn Claude into a motion studio. You only need four.<br>1. HyperFrames — over 100,000 stars. Claude writes a web page, and this turns it into a video. This whole reel was rendered with it, then posted through Uplika.<br>2. GSAP skills — the official set. They teach Claude timing and easing, so things glide in instead of snapping.<br>3. MCP for Blender — describe a 3D scene, and Claude builds it in your open Blender file.<br>4. Video Shotcraft — 150 ready-made promo shots. Claude fills them with your screens, and you can edit each one.<br>Check the pinned comment for all 20.</blockquote>\n<p><strong>Qué se ve en pantalla:</strong></p>\n<ul><li>Intro: collage de logos con estrellas (Whisper 145K, HyperFrames 112K, GSAP 20K, three.js 123K, Lottie 33K, Anime.js 78K, Motion Canvas 23K, tsParticles 9.2K, Rough.js 23K, Matter.js 18K, MCP for Blender 40K).</li><li>HyperFrames: contador 22,250 → 112,812 estrellas (24 dic 2025), lema &quot;HTML in, MP4 out&quot;, código <code>index.html</code> con <code>tl.to(&quot;.ball&quot;, { x: 680 })</code>, móvil reproduciendo el reel renderizado.</li><li>GSAP skills: tarjetas <code>gsap</code>, <code>gsap-core</code>, <code>skill.md</code>, <code>skill.json</code>; comparación &quot;Timing&quot; y &quot;Glide vs Snap&quot;.</li><li>MCP for Blender: un cubo se convierte en &quot;a desk with a warm lamp&quot; y luego en una escena en Blender.</li><li>Video Shotcraft: &quot;150 promo shots&quot;, &quot;Your screens / Your app&quot;, 3 tarjetas de tomas.</li><li>Cierre: comentario fijado simulado de Uplika &quot;All 20 repos, linked&quot; con la lista (#14 GS 114K, #15 Matter.js 18K, #16 tsParticles 9.2K, #17 Lottie 33K, #18 FFmpeg 70K).</li></ul>\n<p><strong>Datos extra de la descripción:</strong> necesitas Claude Code en un plan de Claude de pago, Node.js y FFmpeg. Blender y Video Shotcraft son opcionales. Cada proyecto tiene su licencia (revisar antes de trabajo con clientes). Video Shotcraft usa Remotion (gratis para individuos y empresas de hasta 3 personas).</p>\n<hr>\n<h3>2. Reel 1179048984788311 — Ahmed Al-Ghaili (42,7 s)</h3>\n<p><strong>Tema:</strong> Los mismos 4 repos explicados con más detalle técnico; el nº 4 hace el promo completo.</p>\n<p><strong>Resumen:</strong> Presentación 3D azul neón con un robot (&quot;Otto&quot;) y una laptop-escenario. Muestra tarjetas de GitHub con licencia y estrellas, código real y una lista de tomas. Pide comentar &quot;MOTION&quot; para recibir 4 repos + 16 más.</p>\n<p><strong>Transcripción limpia (corregida):</strong></p>\n<blockquote>These four free GitHub repos turn Claude into a full motion studio, and number four makes the whole promo for you.<br>1. HyperFrames, with 87,000 stars. Claude writes your animation as plain HTML, and it renders straight to video. This whole reel was made with it.<br>2. GSAP skills, made by GreenSock themselves. They teach Claude real easing and timelines, so your motion stops looking robotic.<br>3. Blender MCP, Claude drives Blender for you. Ask for a 3D scene, and it builds it in front of you.<br>4. Video Shotcraft. Point it at your product, and it makes a cinematic promo in Claude Code or Codex, shot by shot with beat sync and sound.<br>Comment MOTION, and I&#x27;ll send you all 4 plus 16 more.</blockquote>\n<p><strong>Qué se ve en pantalla:</strong></p>\n<ul><li><code>heygen-com / hyperframes</code> — Apache-2.0, 87,000 ★. Código <code>index.html</code> con <code>data-composition-id=&quot;launch&quot; data-width=&quot;1920&quot; data-height=&quot;1080&quot;</code>; terminal <code>npx hyperframes render</code> → <code>launch.mp4 1920x1080</code>.</li><li><code>greensock / gsap-skills</code> — MIT, 18,761 ★, &quot;official GreenSock&quot;. Archivo <code>SKILL.md gsap-core</code> (name: gsap-core; description: &quot;Official GSAP skill for the core API - easing, timeline...&quot;). Comparación &quot;no skill&quot; vs &quot;with GSAP skills&quot; con <code>gsap.timeline()</code>.</li><li><code>ahujasid / mcp-for-blender</code> — MIT, 35,046 ★, &quot;works with Blender&quot;. Prompt visible: &quot;Build a 3D scene: a cube, a light and a camera&quot;.</li><li><code>Vincentwei1029 / video-shotcraft</code> — Apache-2.0, 21,654 ★. Producto: auriculares sobre pedestal con REC. Iconos de Claude Code y Codex. Lista de tomas: 01 graze-face-tour, 02 tension-camera-moves, 03 exploded-view, 04 spot-light-hero-card; línea de &quot;beat&quot; con forma de onda de sonido.</li><li>Cierre: comentario &quot;MOTION&quot; → respuesta &quot;Motion studio pack: 4 repos + 16 more ✓&quot;; insignias GSAP, GSAP, Blender, Shotcraft, +16.</li></ul>\n<p><strong>Datos extra de la descripción:</strong> los 4 son gratis y open source (Apache-2.0 / MIT). HyperFrames aparece con 87K ★ en este reel (en el otro, 112K; son datos de fechas distintas o ilustrativos).</p>\n<hr>\n<h3>3. Reel 1530533442320783 — Tech Explainer Guy (58,9 s)</h3>\n<p><strong>Tema:</strong> 10 repos de GitHub para que Claude Code construya juegos estilo AAA; muestra 5 y menciona los otros 5.</p>\n<p><strong>Resumen:</strong> Clips de videojuego generados por IA con un narrador caricatura (traje, corbata roja, gafas). Presenta 5 repos con clips de ejemplo y dice que los otros 5 cubren texturas, animación de personajes, optimización de modelos 3D, generación procedural y crear tu propio motor. Pide comentar &quot;GAME&quot; para recibir los 10 enlaces.</p>\n<p><strong>Transcripción limpia (corregida):</strong></p>\n<blockquote>Claude Code can now build AAA-style games if you give it these 10 GitHub repos.<br>1. Jolt Physics. It was built by a developer at a major game studio and it&#x27;s already running inside big-budget console games. Plug it in and every crash, fall and collision in your game reacts the way it would in the real world.<br>2. Terrain3D for Godot. Make huge open worlds. You can sculpt hills and valleys, paint grass, rock and snow, then scatter forests across the whole map.<br>3. Effekseer. It&#x27;s a free effects editor for things like fire, smoke, sparks and spell blasts, and it drops straight into your game engine.<br>4. Voxel Tools for Godot. Your players can blow holes in the ground, carve out caves and dig tunnels, and the world keeps building itself as they explore.<br>5. Recast Navigation. This is the pathfinding tech used in some of the biggest game engines. Your enemies chase you around walls, NPCs walk to the right spot, and big crowds move without crashing into each other.<br>The last five handle textures, character animation, faster 3D models, procedural worlds, and even writing your own engine from scratch.<br>So if you want all 10 for yourselves, just comment GAME below and I&#x27;ll send them to you.</blockquote>\n<p><strong>Qué se ve en pantalla:</strong></p>\n<ul><li>1. Jolt Physics: explosión al atardecer, choques de coches y camiones en la ciudad, coche aplastado.</li><li>2. Terrain3D: caballos ante la puerta de un castillo en ruinas, mundo abierto con montañas, pico nevado con valle verde.</li><li>3. Effekseer: columnas de fuego, bola de fuego con gizmo 3D, rayo azul golpeando a un mago.</li><li>4. Voxel Tools: cantera de vóxeles amarilla/naranja, paredes por capas, tuneladora cavando.</li><li>5. Recast Navigation: ciudad cenital con líneas azules de navegación, NPC en calle adoquinada, multitud de figuras naranjas/verdes cruzándose.</li><li>Últimos 5: esqueleto corriendo (animación), clip de modelo 3D oscuro, escena de volcán/lava con iconos de mando; título 3D &quot;GAME&quot;; CTA comentar &quot;GAME&quot;.</li></ul>\n<p><strong>Datos extra de la descripción:</strong></p>\n<ul><li>Jolt Physics: física realista; usado en <em>Horizon Forbidden West</em> y <em>Death Stranding 2</em>.</li><li>Terrain3D: entornos abiertos en Godot 4. Effekseer: efectos para Unity, Unreal y Godot. Voxel Tools: entornos destructibles en Godot. Recast Navigation: pathfinding para Unity, Unreal y Godot.</li><li>Últimos 5: texturas y materiales, animación de personajes, optimización de modelos 3D, generación procedural de mundos, crear tu propio motor.</li><li>Consejo: elige primero el motor de juego, dale el repo relevante a Claude Code y pídele que estudie la documentación antes de escribir código.</li></ul>\n<hr>\n<h3>Comparación de los 3 reels</h3>\n<div class=\"table-wrap\"><table><thead><tr><th></th><th>1238862365478915</th><th>1179048984788311</th><th>1530533442320783</th></tr></thead><tbody><tr><td>Autor</td><td>Uplika-official</td><td>Ahmed Al-Ghaili</td><td>Tech Explainer Guy</td></tr><tr><td>Tema</td><td>20 repos de motion; 4 destacados</td><td>Los mismos 4 de motion, con detalle técnico</td><td>10 repos de gamedev; 5 mostrados</td></tr><tr><td>Estilo</td><td>Motion graphics naranja/negro, presentador</td><td>3D azul neón con robot y laptop</td><td>Clips de videojuego + narrador caricatura</td></tr><tr><td>Repos mostrados</td><td>HyperFrames, GSAP skills, MCP Blender, Video Shotcraft</td><td>HyperFrames, GSAP skills, Blender MCP, Video Shotcraft</td><td>Jolt Physics, Terrain3D, Effekseer, Voxel Tools, Recast Navigation</td></tr><tr><td>Datos concretos</td><td>150 tomas; star counts ilustrativos</td><td>Licencias MIT/Apache-2.0; nombres de repo; 87K ★ HyperFrames; 150+ tomas</td><td>Usos en juegos reales; motores compatibles; 5 categorías extra</td></tr><tr><td>CTA</td><td>Ver comentario fijado</td><td>Comentar &quot;MOTION&quot;</td><td>Comentar &quot;GAME&quot;</td></tr><tr><td>Calidad de la info</td><td>Media: mucho bombo, pocos datos técnicos</td><td>Alta: repos, licencias, prompts, comandos</td><td>Media-alta: los 5 repos son reales y útiles; los otros 5 no se nombran</td></tr></tbody></table></div>\n<p><strong>Puntos en común:</strong> los tres son reels &quot;haz esto con Claude Code + repos open source&quot;, usan un gancho visual fuerte, listas numeradas y un CTA de comentario para conseguir enlaces. Los tres son contenido promocional: los datos de estrellas y &quot;uso en juegos AAA&quot; deben verificarse en GitHub antes de fiarse.</p>\n<p><strong>Acción práctica:</strong> los repos útiles que se pueden probar hoy: HyperFrames (<code>heygen-com/hyperframes</code>), GSAP skills (<code>greensock/gsap-skills</code>), Blender MCP (<code>ahujasid/mcp-for-blender</code>), Video Shotcraft (<code>Vincentwei1029/video-shotcraft</code>), Jolt Physics, Terrain3D, Effekseer, Voxel Tools y Recast Navigation.</p>\n<h3>Archivos por reel</h3>\n<p>Cada <code>extracts/&lt;id&gt;/</code> contiene: <code>video.mp4</code>, <code>audio.wav</code>, <code>meta.json</code>, <code>transcript.txt/.srt/.json</code>, subtítulos de Facebook (<code>video.*.srt</code>), <code>frames/</code>, <code>contact_01.jpg</code>/<code>contact_02.jpg</code> y <code>report.md</code> con el análisis visual completo.</p>"
+  }
+ ]
+}

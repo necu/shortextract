@@ -1,0 +1,22 @@
+[   0.0s] 3..2..1..
+[   1.0s] Hurr!
+[   2.0s] Ok, ok, ok, ok, go!
+[   4.0s] Yeah!
+[   5.0s] Oh!
+[   6.0s] Bye-bye!
+[   7.0s] Woah!
+[   8.0s] Oh, woah!
+[   9.0s] Look- oh, woah!
+[  10.0s] Woah!
+[  11.0s] No!
+[  12.0s] AHHH!
+[  13.0s] Ah!
+[  14.0s] Kill this wolf!
+[  15.0s] Oh!
+[  16.0s] I'm my shoe!
+[  17.0s] NO!
+[  18.0s] I'm my shoe!
+[  19.0s] NO!
+[  20.0s] AUH!
+[  21.0s] I started slipping on my shoe camera!!
+[  23.0s] Excuses!

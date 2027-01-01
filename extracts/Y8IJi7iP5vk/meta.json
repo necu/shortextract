@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "Y8IJi7iP5vk",
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=Y8IJi7iP5vk",
+  "title": "Last To Fall Wins",
+  "description": "",
+  "uploader": "MrBeast",
+  "duration_s": 24.0,
+  "upload_date": "20261016",
+  "stats": {
+    "views": 233441720,
+    "likes": 1810403,
+    "comments": 16000
+  },
+  "language": "en",
+  "frames": {
+    "count": 16,
+    "interval_s": 1.5,
+    "sheets": [
+      "contact_01.jpg"
+    ]
+  },
+  "analysis": {
+    "file": "analysis.md",
+    "status": "complete"
+  },
+  "files": [
+    "media/audio.wav",
+    "media/video.mp4",
+    "transcript/transcript.json",
+    "transcript/transcript.srt",
+    "transcript/transcript.txt",
+    "captions/video.en-orig.srt",
+    "captions/video.en.srt",
+    "frames/contact_01.jpg",
+    "frames/f_001.jpg",
+    "frames/f_002.jpg",
+    "frames/f_003.jpg",
+    "frames/f_004.jpg",
+    "frames/f_005.jpg",
+    "frames/f_006.jpg",
+    "frames/f_007.jpg",
+    "frames/f_008.jpg",
+    "frames/f_009.jpg",
+    "frames/f_010.jpg",
+    "frames/f_011.jpg",
+    "frames/f_012.jpg",
+    "frames/f_013.jpg",
+    "frames/f_014.jpg",
+    "frames/f_015.jpg",
+    "frames/f_016.jpg",
+    "raw/video.info.json",
+    "analysis.md",
+    "meta.json",
+    "report.md"
+  ]
+}

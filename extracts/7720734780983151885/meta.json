@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "7720734780983151885",
+  "platform": "TikTok",
+  "url": "https://www.tiktok.com/@nasa/video/7720734780983151885",
+  "title": "What does a star being born sound like? ✨ We turned X-ray data from C...",
+  "description": "What does a star being born sound like? ✨ We turned X-ray data from Chandra and infrared data from Webb into sound to bring the Cosmic Cliffs of the Carina Nebula to life. Listen for the short string notes. Those represent individual baby stars. 🥹",
+  "uploader": "nasa",
+  "duration_s": 36.0,
+  "upload_date": "20261221",
+  "stats": {
+    "views": 408100,
+    "likes": 48500,
+    "comments": 1546
+  },
+  "language": "en",
+  "frames": {
+    "count": 24,
+    "interval_s": 1.5,
+    "sheets": [
+      "contact_01.jpg",
+      "contact_02.jpg"
+    ]
+  },
+  "analysis": {
+    "file": "analysis.md",
+    "status": "complete"
+  },
+  "files": [
+    "media/audio.wav",
+    "media/video.mp4",
+    "transcript/transcript.json",
+    "transcript/transcript.srt",
+    "transcript/transcript.txt",
+    "frames/contact_01.jpg",
+    "frames/contact_02.jpg",
+    "frames/f_001.jpg",
+    "frames/f_002.jpg",
+    "frames/f_003.jpg",
+    "frames/f_004.jpg",
+    "frames/f_005.jpg",
+    "frames/f_006.jpg",
+    "frames/f_007.jpg",
+    "frames/f_008.jpg",
+    "frames/f_009.jpg",
+    "frames/f_010.jpg",
+    "frames/f_011.jpg",
+    "frames/f_012.jpg",
+    "frames/f_013.jpg",
+    "frames/f_014.jpg",
+    "frames/f_015.jpg",
+    "frames/f_016.jpg",
+    "frames/f_017.jpg",
+    "frames/f_018.jpg",
+    "frames/f_019.jpg",
+    "frames/f_020.jpg",
+    "frames/f_021.jpg",
+    "frames/f_022.jpg",
+    "frames/f_023.jpg",
+    "frames/f_024.jpg",
+    "raw/video.info.json",
+    "analysis.md",
+    "meta.json",
+    "report.md"
+  ]
+}

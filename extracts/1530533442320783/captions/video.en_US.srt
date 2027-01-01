@@ -1,0 +1,104 @@
+1
+00:00:00,000 --> 00:00:02,605
+Code can now build triple A
+style games if you give it
+
+2
+00:00:02,605 --> 00:00:05,965
+these ten GitHub repost. Number
+one, goat physics. It was built
+
+3
+00:00:05,965 --> 00:00:08,365
+by a developer to major game
+studio and it's already running
+
+4
+00:00:08,365 --> 00:00:11,565
+inside big budget console game.
+Plug it in and every trash,
+
+5
+00:00:11,565 --> 00:00:13,805
+fall, and collision in your
+game reacts the way it would in
+
+6
+00:00:13,805 --> 00:00:17,245
+the real world. Number two,
+terrain 3D for Goodot. Take
+
+7
+00:00:17,245 --> 00:00:20,525
+huge open worlds. You can shape
+hills and valleys, pink grass,
+
+8
+00:00:20,525 --> 00:00:23,245
+rock and snow then scatter
+forests across the whole map.
+
+9
+00:00:23,245 --> 00:00:26,285
+Number three, Epic Sear. It's a
+free effects editor for things
+
+10
+00:00:26,285 --> 00:00:29,325
+like fire, smoke, sparks, and
+spell blast and it drops
+
+11
+00:00:29,325 --> 00:00:32,345
+straight into your game engine.
+Number four, foxwell tools for
+
+12
+00:00:32,345 --> 00:00:34,905
+Gado. Your players can bow
+holes in the ground, carve out
+
+13
+00:00:34,905 --> 00:00:37,545
+caves, and dig tunnels, and the
+world keeps building itself as
+
+14
+00:00:37,545 --> 00:00:40,825
+they explore. Number 5, we cast
+navigation. This is the path
+
+15
+00:00:40,825 --> 00:00:43,145
+finding tech used in some of
+the biggest game engines. Your
+
+16
+00:00:43,145 --> 00:00:46,265
+enemies chase you around walls.
+NPCs walk to the right spot and
+
+17
+00:00:46,265 --> 00:00:48,585
+big crowds move without
+crashing into each other. The
+
+18
+00:00:48,585 --> 00:00:51,465
+last five handle textures,
+character animation, faster 3D
+
+19
+00:00:51,465 --> 00:00:53,625
+models, procedural world and
+even writing your own engine
+
+20
+00:00:53,625 --> 00:00:56,025
+from scratch. So if you want
+all 10 for yourselves, just
+
+21
+00:00:56,025 --> 00:01:00,265
+comment game below and I'll
+send them to you.

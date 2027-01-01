@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Dashboard (Node)
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.wrangler/
+dashboard/.dev.vars
+dashboard/.dev.vars.*
+
+# Extracted data: keep the analysis, transcripts and frames,
+# drop the heavy media (video / audio) and raw yt-dlp metadata.
+extracts/*/media/
+extracts/*/raw/
+
+# Local agent/tool state
+.freebuff/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+*.log
