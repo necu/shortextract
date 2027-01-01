@@ -192,6 +192,8 @@ def load_video(vd):
                 "cues": parse_srt(chosen),
             }
 
+    translations = load_translations(vd, summary)
+
     fdir = vd / "frames"
     frames = [f"{base}/frames/{p.name}" for p in sorted(fdir.glob("f_*.jpg"))] if fdir.exists() else []
     sheets = [f"{base}/frames/{p.name}" for p in sorted(fdir.glob("contact_*.jpg"))] if fdir.exists() else []
@@ -229,8 +231,45 @@ def load_video(vd):
         "sections": sections,
         "transcript": transcript,
         "captions": cap,
+        "translations": translations,
         "files": meta.get("files") or [],
     }
+
+
+def load_translations(vd, fallback_summary):
+    """Read extracts/<id>/translations/<lang>/ written by translate.py."""
+    translations = {}
+    tdir = vd / "translations"
+    if not tdir.exists():
+        return translations
+    for ld in sorted(tdir.iterdir()):
+        if not ld.is_dir():
+            continue
+        lang = ld.name
+        entry = {}
+        a = ld / "analysis.md"
+        if a.exists():
+            tmd = a.read_text(encoding="utf-8", errors="replace")
+            ttitle, tsecs = split_sections(tmd)
+            if tsecs:
+                entry["sections"] = tsecs
+                if ttitle:
+                    entry["title"] = ttitle
+                tres = next((s["raw"] for s in tsecs if s["title"].lower().startswith("resumen")), tsecs[0]["raw"])
+                ts = plain_md(tres)
+                entry["summary"] = ts if ts and not ts.startswith("(pend") else fallback_summary
+        tj = ld / "transcript.json"
+        if tj.exists():
+            try:
+                entry["transcript"] = json.loads(tj.read_text(encoding="utf-8")).get("segments", [])
+            except Exception:
+                pass
+        cs = ld / "captions.srt"
+        if cs.exists():
+            entry["captions"] = {"tag": lang, "cues": parse_srt(cs)}
+        if entry:
+            translations[lang] = entry
+    return translations
 
 
 def load_docs():

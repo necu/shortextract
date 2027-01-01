@@ -1,0 +1,12 @@
+{
+  "language": "fr",
+  "language_probability": 0.677,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "MUSIQUE"
+    }
+  ],
+  "translated_from": "en"
+}

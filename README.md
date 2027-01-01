@@ -25,6 +25,8 @@ and turns it into a folder of structured, reusable knowledge:
 - a curated **`analysis.md`** with seven sections: summary, clean transcript,
   what happens on screen, extracted data, structure and techniques, strengths
   and weaknesses, conclusions and actions;
+- an optional **free translation** of the study, transcript and subtitles into
+  any language supported by Google Translate (no API key);
 - a **dashboard** that shows every video, its full study, its transcript, its
   subtitles and its frames, plus a side-by-side comparison.
 
@@ -46,6 +48,8 @@ editorial dark theme with a light mode, keyboard shortcuts and a guide.
 ```text
 URL ──▶ extract.py ──▶ extracts/<id>/ ──▶ agent reads frames + transcript ──▶ analysis.md
                          │                                                   │
+                         │             translate.py --to en fr pt ──▶ translations/<lang>/
+                         │                                                   │
                          └──────────▶ dashboard/build.py ◀─────────────────┘
                                           │
                                           ├─▶ dashboard/public/data.json
@@ -59,10 +63,14 @@ URL ──▶ extract.py ──▶ extracts/<id>/ ──▶ agent reads frames +
    frames every 1.5 s (up to 24) and builds 4 × 4 timestamped contact sheets.
 2. **Study**: the agent (with the skill in `.agents/skills/shortextract/`)
    reads the contact sheets and the transcript and writes `analysis.md`.
-3. **Build the dashboard data** (`dashboard/build.py`): converts every folder
-   into `dashboard/public/data.json` and regenerates `extracts/INDEX.md`.
-   Re-running does not overwrite a curated `analysis.md`.
-4. **Explore** (`dashboard/serve.py`): serves the built dashboard with deep
+3. **Translate** (`translate.py`, optional): translates the study, the
+   transcript and the captions into other languages for free (Google Translate
+   public endpoint, MyMemory as fallback, no API key) and saves them under
+   `extracts/<id>/translations/<lang>/`.
+4. **Build the dashboard data** (`dashboard/build.py`): converts every folder
+   (including translations) into `dashboard/public/data.json` and regenerates
+   `extracts/INDEX.md`. Re-running does not overwrite a curated `analysis.md`.
+5. **Explore** (`dashboard/serve.py`): serves the built dashboard with deep
    links and mounts `extracts/` so images and videos load.
 
 ## Quick start
@@ -97,6 +105,38 @@ rebuild the dashboard data:
 .venv/Scripts/python.exe dashboard/build.py
 ```
 
+### Translate the content (free, no API key)
+
+```bash
+# study (analysis.md, Spanish by default) + transcript + platform captions
+.venv/Scripts/python.exe translate.py --to en fr pt de
+
+# only some videos, or translate again
+.venv/Scripts/python.exe translate.py --to en --ids Y8IJi7iP5vk
+.venv/Scripts/python.exe translate.py --to en --force
+
+# list common language codes
+.venv/Scripts/python.exe translate.py --list
+
+# make the new languages appear in the dashboard
+.venv/Scripts/python.exe dashboard/build.py
+```
+
+`translate.py` uses only the Python standard library and two free public
+endpoints: the Google Translate web endpoint (fast, good quality, keeps
+Markdown headings, lists, tables, links, code and timestamps) and MyMemory as
+automatic fallback. Output goes to `extracts/<id>/translations/<lang>/`:
+
+- `analysis.md` — the curated study (`--study-from es` by default);
+- `transcript.json` — the Whisper transcript translated from its own language;
+- `captions.srt` — the platform captions translated from their language.
+
+Existing files are skipped unless you pass `--force`. If the content is
+already in the target language it is not translated again. On the video page
+a **language selector** switches study, transcript and subtitles; transcript
+and subtitle lines show the original text underneath. The same selector is in
+**Ajustes**, and the preference is saved in the browser.
+
 ### Run the dashboard
 
 ```bash
@@ -117,7 +157,8 @@ Open <http://127.0.0.1:8000/>.
   column chooser, sorting and CSV export.
 - **Video** (`/videos/<id>`): scrolling study page with player, tabs for the
   study, transcript, subtitles, frames and metadata, click-to-seek, lightbox,
-  notes, checklist, copy summary and links to the original files.
+  notes, checklist, copy summary, links to the original files and a language
+  selector for translated content (study, transcript and subtitles).
 - **Comparar**: two to four videos side by side, shared metrics and the
   comparative `ESTUDIO.md`.
 - **Ajustes**: preferences, local data reset and pipeline info.
@@ -140,12 +181,14 @@ extracts/
     ├── transcript/              transcript.txt / .srt / .json
     ├── captions/                platform subtitles (.srt)
     ├── frames/                  f_###.jpg + contact_##.jpg
+    ├── translations/<lang>/     analysis.md, transcript.json, captions.srt
     └── raw/                     yt-dlp info json              (not committed)
 ```
 
 ## Tech stack
 
-- **Python 3.11+**: `yt-dlp`, `faster-whisper`, `Pillow` and stdlib only.
+- **Python 3.11+**: `yt-dlp`, `faster-whisper`, `Pillow` and stdlib only
+  (`translate.py` needs no extra package).
 - **Dashboard**: React 19, Vite 8, Tailwind CSS 4, Motion, Lucide, TypeScript.
   The visual language comes from the Freebuff **Customer health** dashboard
   template, adapted to a video archive.
@@ -155,10 +198,12 @@ extracts/
 ## Sample data in this repository
 
 `extracts/` ships six real analyses (Facebook, Instagram, TikTok and YouTube)
-with their frames, transcripts, captions and reports so the dashboard works
-right away. Videos and audio are **not** committed to keep the repository
-small: the player shows a notice instead. Run `extract.py` on the same URL to
-download the media again, then `dashboard/build.py` to refresh `data.json`.
+with their frames, transcripts, captions, reports and translations (the study
+in English, French and Portuguese; transcripts in Spanish, French and
+Portuguese) so the dashboard works right away. Videos and audio are **not**
+committed to keep the repository small: the player shows a notice instead. Run
+`extract.py` on the same URL to download the media again, then
+`dashboard/build.py` to refresh `data.json`.
 
 ## Notes and limitations
 
@@ -166,6 +211,9 @@ download the media again, then `dashboard/build.py` to refresh `data.json`.
   platform's terms. Some posts need `--cookies-from-browser`.
 - Whisper runs locally; with little RAM it may be skipped and the platform
   captions are used instead. The rest of the pipeline still works.
+- Translations are automatic machine translation (free public endpoints, no
+  key). They are fast and free, but can make mistakes and may be rate-limited;
+  the original text stays one click away in the language selector.
 - Internal names in the code follow the Freebuff template's style; all
   comments and notes in the dashboard are written for this project.
 - Tested on Windows 11 with Git Bash and Python 3.12; the Python code is

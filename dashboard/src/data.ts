@@ -9,6 +9,15 @@ export type SrtCue = { start: string; end: string; text: string }
 export type Section = { title: string; raw: string; html: string }
 export type VideoStatus = 'complete' | 'pending'
 
+/** Translated content for one language (written by translate.py). */
+export type VideoTranslation = {
+  title?: string
+  summary?: string
+  sections?: Section[]
+  transcript?: TranscriptSegment[]
+  captions?: { tag: string | null; cues: SrtCue[] }
+}
+
 export type Video = {
   id: string
   platform: string
@@ -35,6 +44,7 @@ export type Video = {
   sections: Section[]
   transcript: TranscriptSegment[]
   captions: { tag: string | null; cues: SrtCue[] }
+  translations?: Record<string, VideoTranslation>
   files: string[]
 }
 
@@ -50,6 +60,19 @@ export type Dataset = {
   videos: Video[]
   docs: Doc[]
 }
+
+export const LANG_NAMES: Record<string, string> = {
+  en: 'English', es: 'Español', fr: 'Français', de: 'Deutsch', pt: 'Português', it: 'Italiano',
+  nl: 'Nederlands', ru: 'Русский', uk: 'Українська', pl: 'Polski', cs: 'Čeština', ro: 'Română',
+  sv: 'Svenska', da: 'Dansk', fi: 'Suomi', no: 'Norsk', el: 'Ελληνικά', tr: 'Türkçe',
+  ar: 'العربية', he: 'עברית', fa: 'فارسی', hi: 'हिन्दी', bn: 'বাংলা', ur: 'اردو',
+  id: 'Bahasa Indonesia', ms: 'Bahasa Melayu', vi: 'Tiếng Việt', th: 'ไทย', tl: 'Filipino',
+  zh: '中文', ja: '日本語', ko: '한국어', ca: 'Català', gl: 'Galego', eu: 'Euskara',
+  hu: 'Magyar', bg: 'Български', sr: 'Српски', hr: 'Hrvatski', sk: 'Slovenčina', sl: 'Slovenščina',
+  lt: 'Lietuvių', lv: 'Latviešu', et: 'Eesti', sw: 'Kiswahili', ta: 'தமிழ்', te: 'తెలుగు',
+}
+
+export const langLabel = (code: string): string => LANG_NAMES[code] ?? code.toUpperCase()
 
 export const copy = {
   title: 'Shortextract',

@@ -1,0 +1,97 @@
+{
+  "language": "fr",
+  "language_probability": 0.998,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.52,
+      "text": "23 GitHub Repos transforment Claude en studio de mouvement."
+    },
+    {
+      "start": 3.52,
+      "end": 5.04,
+      "text": "Vous n’en avez besoin que de 4."
+    },
+    {
+      "start": 5.04,
+      "end": 6.48,
+      "text": "1. Hyperframes."
+    },
+    {
+      "start": 6.48,
+      "end": 8.48,
+      "text": "Plus de 100 000 étoiles."
+    },
+    {
+      "start": 8.48,
+      "end": 11.28,
+      "text": "Claude écrit une page Web, et cela la transforme en vidéo."
+    },
+    {
+      "start": 11.28,
+      "end": 12.96,
+      "text": "Toute cette bobine a été rendue avec."
+    },
+    {
+      "start": 12.96,
+      "end": 14.72,
+      "text": "Puis posté via Uplika."
+    },
+    {
+      "start": 14.72,
+      "end": 16.32,
+      "text": "2. Compétences P GSA."
+    },
+    {
+      "start": 16.32,
+      "end": 17.36,
+      "text": "L'ensemble officiel."
+    },
+    {
+      "start": 17.36,
+      "end": 19.04,
+      "text": "Ils enseignent à Claude le timing et l'assouplissement."
+    },
+    {
+      "start": 19.04,
+      "end": 21.2,
+      "text": "Ainsi, les choses glissent au lieu de se briser."
+    },
+    {
+      "start": 21.2,
+      "end": 23.12,
+      "text": "3. MCP pour Blender."
+    },
+    {
+      "start": 23.12,
+      "end": 24.72,
+      "text": "Décrivez une scène 3D."
+    },
+    {
+      "start": 24.72,
+      "end": 27.2,
+      "text": "Et Claude le construit dans votre fichier Blender ouvert."
+    },
+    {
+      "start": 27.2,
+      "end": 28.96,
+      "text": "4. Shotcraft vidéo."
+    },
+    {
+      "start": 28.96,
+      "end": 31.04,
+      "text": "150 clichés promotionnels prêts à l'emploi."
+    },
+    {
+      "start": 31.04,
+      "end": 33.84,
+      "text": "Claude les remplit avec vos écrans et vous pouvez éditer chacun d'eux."
+    },
+    {
+      "start": 33.84,
+      "end": 35.84,
+      "text": "Vérifiez le commentaire épinglé pour les 20."
+    }
+  ],
+  "translated_from": "en"
+}

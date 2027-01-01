@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:03,401
+20 dépôts GitHub gratuits transforment Claude en studio de mouvement.
+
+2
+00:00:03,401 --> 00:00:04,891
+Vous n’en avez besoin que de quatre.
+
+3
+00:00:04,929 --> 00:00:06,381
+Premièrement, les hyperframes.
+
+4
+00:00:06,461 --> 00:00:07,481
+Plus de 100 000
+
+5
+00:00:07,481 --> 00:00:07,826
+étoiles.
+
+6
+00:00:07,883 --> 00:00:11,160
+Claude écrit une page Web et la transforme en vidéo.
+
+7
+00:00:11,161 --> 00:00:12,861
+Toute cette bobine a été jouée avec lui.
+
+8
+00:00:12,906 --> 00:00:13,800
+Puis postez-le via
+
+9
+00:00:13,801 --> 00:00:14,306
+d'Uplika.
+
+10
+00:00:14,366 --> 00:00:16,979
+Deuxièmement, les compétences GSAP, l'ensemble officiel.
+
+11
+00:00:17,052 --> 00:00:18,280
+Ils apprennent à Claude
+
+12
+00:00:18,281 --> 00:00:20,921
+du temps et de la flexibilité pour faire glisser les choses plutôt que de les casser.
+
+13
+00:00:20,921 --> 00:00:22,728
+Troisièmement, MCP pour Blender.
+
+14
+00:00:22,885 --> 00:00:25,320
+Décrire une scène 3D et Claude
+
+15
+00:00:25,321 --> 00:00:27,541
+intégrez votre fichier Blender ouvert.
+
+16
+00:00:27,601 --> 00:00:28,921
+Quatre, vidéo de tournage.
+
+17
+00:00:28,921 --> 00:00:32,521
+150 plans promo réalisés, Claude les remplit avec vos écrans
+
+18
+00:00:32,521 --> 00:00:33,672
+et vous pouvez modifier chacun d'entre eux.
+
+19
+00:00:33,761 --> 00:00:35,001
+Vérifiez le commentaire épinglé pour
+
+20
+00:00:35,001 --> 00:00:37,561
+tous les vingt.

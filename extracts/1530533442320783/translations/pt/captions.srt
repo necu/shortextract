@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:02,605
+O código agora pode criar jogos no estilo AAA se você fornecer
+
+2
+00:00:02,605 --> 00:00:05,965
+estes dez repostagens do GitHub. Número um, física das cabras. Foi construído
+
+3
+00:00:05,965 --> 00:00:08,365
+por um desenvolvedor para um grande estúdio de jogos e já está em execução
+
+4
+00:00:08,365 --> 00:00:11,565
+dentro de um jogo de console de grande orçamento. Conecte-o e todo lixo,
+
+5
+00:00:11,565 --> 00:00:13,805
+cair, e a colisão em seu jogo reage da maneira que reagiria
+
+6
+00:00:13,805 --> 00:00:17,245
+o mundo real. Número dois, terreno 3D para Goodot. Pegue
+
+7
+00:00:17,245 --> 00:00:20,525
+enormes mundos abertos. Você pode moldar colinas e vales, grama rosa,
+
+8
+00:00:20,525 --> 00:00:23,245
+rocha e neve espalham florestas por todo o mapa.
+
+9
+00:00:23,245 --> 00:00:26,285
+Número três, Epic Sear. É um editor de efeitos gratuito para coisas
+
+10
+00:00:26,285 --> 00:00:29,325
+como fogo, fumaça, faíscas e explosão de feitiço e cai
+
+11
+00:00:29,325 --> 00:00:32,345
+diretamente no seu mecanismo de jogo. Número quatro, ferramentas Foxwell para
+
+12
+00:00:32,345 --> 00:00:34,905
+Gado. Seus jogadores podem fazer buracos no chão, cavar
+
+13
+00:00:34,905 --> 00:00:37,545
+cavernas e cavar túneis, e o mundo continua se construindo à medida que
+
+14
+00:00:37,545 --> 00:00:40,825
+eles exploram. Número 5, lançamos navegação. Este é o caminho
+
+15
+00:00:40,825 --> 00:00:43,145
+encontrar tecnologia usada em alguns dos maiores motores de jogo. Seu
+
+16
+00:00:43,145 --> 00:00:46,265
+os inimigos perseguem você pelas paredes. NPCs caminham para o lugar certo e
+
+17
+00:00:46,265 --> 00:00:48,585
+grandes multidões se movem sem colidir umas com as outras. O
+
+18
+00:00:48,585 --> 00:00:51,465
+últimos cinco lidar com texturas, animação de personagens, 3D mais rápido
+
+19
+00:00:51,465 --> 00:00:53,625
+modelos, mundo processual e até mesmo escrever seu próprio mecanismo
+
+20
+00:00:53,625 --> 00:00:56,025
+do zero. Então, se você quiser todos os 10 para você, basta
+
+21
+00:00:56,025 --> 00:01:00,265
+comente o jogo abaixo e eu enviarei para você.

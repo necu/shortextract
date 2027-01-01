@@ -1,0 +1,37 @@
+{
+  "language": "fr",
+  "language_probability": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.4,
+      "text": "Ces quatre dépôts GitHub gratuits transforment Claude en un studio complet, et le numéro quatre fait toute la promo pour vous."
+    },
+    {
+      "start": 6.4,
+      "end": 16.0,
+      "text": "1. Hyper frames, avec 87 000 étoiles. Claude écrit votre animation au format HTML simple et la rend directement en vidéo. Toute cette bobine a été réalisée avec."
+    },
+    {
+      "start": 16.0,
+      "end": 24.0,
+      "text": "2. Compétences Gsap, créées par Greensock eux-mêmes. Ils enseignent à Claude de véritables assouplissements et délais, afin que votre mouvement cesse de paraître robotique."
+    },
+    {
+      "start": 24.0,
+      "end": 30.0,
+      "text": "3. Blender MCP, Claude pilote Blender pour vous. Demandez une scène 3D et il la construit devant vous."
+    },
+    {
+      "start": 30.0,
+      "end": 38.0,
+      "text": "4. Prise de vue vidéo artisanale, pointée sur votre produit, et création d'une promotion cinématographique en code ou codex Claude, plan par plan avec synchronisation du rythme et du son."
+    },
+    {
+      "start": 38.0,
+      "end": 42.0,
+      "text": "Commentez la motion et je vous enverrai les 4 plus 16 autres."
+    }
+  ],
+  "translated_from": "en"
+}

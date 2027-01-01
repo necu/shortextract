@@ -10,9 +10,9 @@ import { usePersistentState } from './storage'
 */
 
 export type Note = { id: string; date: string; text: string }
-export type Prefs = { autoplay: boolean; transcriptScale: number; platform: string }
+export type Prefs = { autoplay: boolean; transcriptScale: number; platform: string; contentLang: string }
 
-const DEFAULT_PREFS: Prefs = { autoplay: true, transcriptScale: 15, platform: 'all' }
+const DEFAULT_PREFS: Prefs = { autoplay: true, transcriptScale: 15, platform: 'all', contentLang: '' }
 const EMPTY_STATS: Stats = { videos: 0, platforms: 0, duration_s: 0, frames: 0, analyzed: 0, views: 0 }
 
 type Store = {
@@ -38,6 +38,7 @@ type Store = {
   toggleWatched: (id: string) => void
   columns: string[] | null
   setColumns: (cols: string[] | null) => void
+  languages: string[]
   clearLocal: () => void
 }
 
@@ -91,6 +92,11 @@ export function StoreProvider({ children }: { children: ReactNode }) {
 
   const videos = useMemo(() => data?.videos ?? [], [data])
   const index = useMemo(() => new Map(videos.map((v) => [v.id, v])), [videos])
+  const languages = useMemo(() => {
+    const set = new Set<string>()
+    for (const v of videos) for (const code of Object.keys(v.translations ?? {})) set.add(code)
+    return [...set].sort()
+  }, [videos])
 
   const addNote = useCallback(
     (id: string, text: string) => {
@@ -132,6 +138,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     toggleWatched: (id) => setWatched((w) => ({ ...w, [id]: !w[id] })),
     columns,
     setColumns,
+    languages,
     clearLocal: () => {
       setNotes({})
       setChecks({})

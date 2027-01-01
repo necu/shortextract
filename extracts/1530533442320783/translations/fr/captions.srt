@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:02,605
+Le code peut désormais créer des jeux de style triple A si vous le lui donnez
+
+2
+00:00:02,605 --> 00:00:05,965
+ces dix republications sur GitHub. Numéro un, la physique des chèvres. Il a été construit
+
+3
+00:00:05,965 --> 00:00:08,365
+par un développeur dans un grand studio de jeux et il fonctionne déjà
+
+4
+00:00:08,365 --> 00:00:11,565
+dans un jeu de console à gros budget. Branchez-le et toutes les poubelles,
+
+5
+00:00:11,565 --> 00:00:13,805
+chute, et la collision dans votre jeu réagit comme elle le ferait dans
+
+6
+00:00:13,805 --> 00:00:17,245
+le monde réel. Numéro deux, terrain 3D pour Goodot. Prendre
+
+7
+00:00:17,245 --> 00:00:20,525
+d'immenses mondes ouverts. Vous pouvez façonner des collines et des vallées, de l'herbe rose,
+
+8
+00:00:20,525 --> 00:00:23,245
+la roche et la neige dispersent ensuite les forêts sur toute la carte.
+
+9
+00:00:23,245 --> 00:00:26,285
+Numéro trois, Epic Sear. C'est un éditeur d'effets gratuit pour les choses
+
+10
+00:00:26,285 --> 00:00:29,325
+comme le feu, la fumée, les étincelles et les sorts et ça tombe
+
+11
+00:00:29,325 --> 00:00:32,345
+directement dans votre moteur de jeu. Numéro quatre, les outils Foxwell pour
+
+12
+00:00:32,345 --> 00:00:34,905
+Gado. Vos joueurs peuvent faire des trous dans le sol, creuser
+
+13
+00:00:34,905 --> 00:00:37,545
+des grottes et creuser des tunnels, et le monde continue de se construire
+
+14
+00:00:37,545 --> 00:00:40,825
+ils explorent. Numéro 5, nous lançons la navigation. C'est le chemin
+
+15
+00:00:40,825 --> 00:00:43,145
+trouver des technologies utilisées dans certains des plus grands moteurs de jeu. Votre
+
+16
+00:00:43,145 --> 00:00:46,265
+les ennemis vous poursuivent autour des murs. Les PNJ se dirigent vers le bon endroit et
+
+17
+00:00:46,265 --> 00:00:48,585
+de grandes foules se déplacent sans se heurter. Le
+
+18
+00:00:48,585 --> 00:00:51,465
+cinq dernières textures de poignée, animation de personnages, 3D plus rapide
+
+19
+00:00:51,465 --> 00:00:53,625
+modèles, monde procédural et même écriture de votre propre moteur
+
+20
+00:00:53,625 --> 00:00:56,025
+à partir de zéro. Donc si vous voulez les 10 pour vous, juste
+
+21
+00:00:56,025 --> 00:01:00,265
+commentez le jeu ci-dessous et je vous les enverrai.

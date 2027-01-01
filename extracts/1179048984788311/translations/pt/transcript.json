@@ -1,0 +1,37 @@
+{
+  "language": "pt",
+  "language_probability": 1.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.4,
+      "text": "Esses quatro repositórios gratuitos do GitHub transformam Claude em um estúdio completo, e o número quatro faz toda a promoção para você."
+    },
+    {
+      "start": 6.4,
+      "end": 16.0,
+      "text": "1. Hiper quadros, com 87 mil estrelas. Claude escreve sua animação como HTML simples e ela é renderizada diretamente em vídeo. Todo esse carretel foi feito com ele."
+    },
+    {
+      "start": 16.0,
+      "end": 24.0,
+      "text": "2. Habilidades Gsap, feitas pelos próprios Greensock. Eles ensinam a Claude flexibilização e cronogramas reais, para que seu movimento pare de parecer robótico."
+    },
+    {
+      "start": 24.0,
+      "end": 30.0,
+      "text": "3. Blender MCP, Claude dirige o Blender para você. Peça uma cena 3D e ela será construída na sua frente."
+    },
+    {
+      "start": 30.0,
+      "end": 38.0,
+      "text": "4. Faça uma filmagem de vídeo, aponte para o seu produto e faça uma promoção cinematográfica em código ou códice Claude, cena por cena com sincronização de batida e som."
+    },
+    {
+      "start": 38.0,
+      "end": 42.0,
+      "text": "Comente a moção e enviarei a todos vocês mais 4 e mais 16."
+    }
+  ],
+  "translated_from": "en"
+}

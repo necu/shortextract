@@ -2,7 +2,7 @@ import { useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react
 
 import { ArrowLeft, Check, Copy, ExternalLink, RotateCcw, Trash2 } from 'lucide-react'
 
-import { Checkbox, TextArea } from '../components/Field'
+import { Checkbox, Select, TextArea } from '../components/Field'
 import { Kpi } from '../components/Kpi'
 import { Link } from '../components/Link'
 import { Overlay } from '../components/Overlay'
@@ -12,7 +12,7 @@ import { Pill, pillClass } from '../components/Pill'
 import { Progress } from '../components/Progress'
 import { TextTabs } from '../components/TextTabs'
 import { useToast, ToastProvider } from '../components/Toast'
-import { CHECKLIST_STEPS, platformColor, type Video } from '../data'
+import { CHECKLIST_STEPS, langLabel, platformColor, type Section, type SrtCue, type TranscriptSegment, type Video } from '../data'
 import { cx } from '../lib/cx'
 import { fmtCompact, fmtDate, fmtNumber, fmtPercent, fmtTime, srtToSeconds } from '../lib/format'
 import { engagement, statusLabel } from '../lib/metrics'
@@ -41,7 +41,7 @@ export function VideoDetail({ id }: { id: string }) {
 }
 
 function Detail({ v }: { v: Video }) {
-  const { prefs, notes, addNote, removeNote, checks, toggleCheck, resetChecks, watched, toggleWatched } = useStore()
+  const { prefs, setPrefs, notes, addNote, removeNote, checks, toggleCheck, resetChecks, watched, toggleWatched } = useStore()
   const toast = useToast()
   const playerRef = useRef<HTMLVideoElement>(null)
   const [tab, setTab] = useState<TabKey>('estudio')
@@ -55,10 +55,19 @@ function Detail({ v }: { v: Video }) {
   const doneSteps = checks[v.id] ?? []
   const isWatched = !!watched[v.id]
 
+  const translations = v.translations ?? {}
+  const trLangs = Object.keys(translations).sort()
+  const lang = prefs.contentLang && translations[prefs.contentLang] ? prefs.contentLang : ''
+  const tr = lang ? translations[lang] : null
+  const sections = tr?.sections ?? v.sections
+  const transcript = tr?.transcript ?? v.transcript
+  const captions = tr?.captions ?? v.captions
+  const shownSummary = tr?.summary ?? v.summary
+
   const tabs = useMemo<TabKey[]>(() => {
     const list: TabKey[] = ['estudio']
-    if (v.transcript.length) list.push('transcripcion')
-    if (v.captions.cues.length) list.push('subtitulos')
+    if (v.transcript.length || v.translations) list.push('transcripcion')
+    if (v.captions.cues.length || v.translations) list.push('subtitulos')
     if (v.frames.length || v.sheets.length) list.push('fotogramas')
     list.push('datos')
     return list
@@ -88,7 +97,7 @@ function Detail({ v }: { v: Video }) {
       `${v.platform} · ${v.uploader} · ${fmtDate(v.upload_date)} · ${v.duration_label}`,
       v.url,
       '',
-      v.summary,
+      shownSummary,
       '',
       `Datos: ${v.stats.views ?? '—'} visitas · ${v.stats.likes ?? '—'} me gusta · ${v.stats.comments ?? '—'} comentarios`,
       `Análisis: http://127.0.0.1:8000${v.analysis}`,
@@ -237,24 +246,56 @@ function Detail({ v }: { v: Video }) {
         </div>
 
         <div className="min-w-0">
+          {trLangs.length > 0 && (
+            <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
+              <Select
+                label="Idioma del contenido"
+                options={[
+                  { value: '', label: 'Original' },
+                  ...trLangs.map((code) => ({ value: code, label: `${langLabel(code)} · traducción` })),
+                ]}
+                value={lang}
+                onChange={(e) => setPrefs({ contentLang: e.target.value })}
+                className="w-[230px]"
+              />
+              <p className="pb-2 text-[12px] leading-snug text-muted">
+                {lang
+                  ? `Traducción automática (${langLabel(lang)}) · el original sigue disponible en cada línea.`
+                  : `Disponible en ${trLangs.map(langLabel).join(', ')}.`}
+              </p>
+            </div>
+          )}
+
           <TextTabs
             label="Contenido del video"
             options={tabs}
             value={currentTab}
             onChange={setTab}
             format={(k) => {
-              if (k === 'transcripcion') return `${TAB_LABEL[k]} (${v.transcript.length})`
+              if (k === 'transcripcion') return `${TAB_LABEL[k]} (${transcript.length})`
               if (k === 'fotogramas') return `${TAB_LABEL[k]} (${v.frames.length})`
-              if (k === 'subtitulos') return `${TAB_LABEL[k]} (${v.captions.cues.length})`
+              if (k === 'subtitulos') return `${TAB_LABEL[k]} (${captions.cues.length})`
               return TAB_LABEL[k]
             }}
             className="flex-wrap gap-x-6 gap-y-2 border-b border-line pb-3"
           />
 
-          <Panel id="tab-panel" title={TAB_LABEL[currentTab]} meta={tabMeta(v, currentTab)} className="mt-5 animate-rise [animation-delay:180ms]">
-            {currentTab === 'estudio' && <Estudio v={v} />}
-            {currentTab === 'transcripcion' && <Transcripcion v={v} activeT={activeT} onSeek={seek} scale={prefs.transcriptScale} />}
-            {currentTab === 'subtitulos' && <Subtitulos v={v} activeT={activeT} onSeek={seek} />}
+          <Panel id="tab-panel" title={TAB_LABEL[currentTab]} meta={tabMeta(v, currentTab, lang)} className="mt-5 animate-rise [animation-delay:180ms]">
+            {currentTab === 'estudio' && <Estudio sections={sections} translated={!!tr?.sections} missing="El análisis todavía no está escrito en analysis.md." />}
+            {currentTab === 'transcripcion' && (
+              <Transcripcion
+                segments={transcript}
+                originals={tr?.transcript ? v.transcript : null}
+                empty={transcript.length === 0}
+                activeT={activeT}
+                onSeek={seek}
+                scale={prefs.transcriptScale}
+                canSeek={!!v.video}
+              />
+            )}
+            {currentTab === 'subtitulos' && (
+              <Subtitulos cues={captions.cues} originals={tr?.captions ? v.captions.cues : null} tag={captions.tag} activeT={activeT} onSeek={seek} canSeek={!!v.video} />
+            )}
             {currentTab === 'fotogramas' && <Fotogramas v={v} onOpen={setLightbox} />}
             {currentTab === 'datos' && <Datos v={v} />}
           </Panel>
@@ -321,14 +362,15 @@ function Detail({ v }: { v: Video }) {
   )
 }
 
-function tabMeta(v: Video, tab: TabKey): string {
+function tabMeta(v: Video, tab: TabKey, lang: string): string {
+  const suffix = lang ? ` · ${langLabel(lang)}` : ''
   switch (tab) {
     case 'estudio':
-      return `${v.sections.length} secciones`
+      return `${v.sections.length} secciones${suffix}`
     case 'transcripcion':
-      return `Whisper · ${v.language ?? 'sin idioma'}`
+      return `Whisper · ${v.language ?? 'sin idioma'}${lang && v.translations?.[lang]?.transcript ? ` → ${langLabel(lang)}` : ''}`
     case 'subtitulos':
-      return v.captions.tag ?? ''
+      return (v.captions.tag ?? '') + (lang && v.translations?.[lang]?.captions ? ` → ${langLabel(lang)}` : '')
     case 'fotogramas':
       return `${v.sheets.length} hojas · ${v.frames.length} fotogramas`
     case 'datos':
@@ -336,13 +378,18 @@ function tabMeta(v: Video, tab: TabKey): string {
   }
 }
 
-function Estudio({ v }: { v: Video }) {
-  if (v.sections.length === 0) {
-    return <p className="mt-5 text-[14px] text-muted">El análisis todavía no está escrito en analysis.md.</p>
+function Estudio({ sections, translated, missing }: { sections: Section[]; translated: boolean; missing: string }) {
+  if (sections.length === 0) {
+    return <p className="mt-5 text-[14px] text-muted">{missing}</p>
   }
   return (
     <div className="study mt-5">
-      {v.sections.map((s) => (
+      {translated && (
+        <p className="mb-4 rounded-[3px] border border-line bg-bg/50 px-3 py-2 text-[12.5px] text-muted">
+          Traducción automática del estudio. Ante cualquier duda, consulta el original con el selector de idioma.
+        </p>
+      )}
+      {sections.map((s) => (
         <section key={s.title} className="study-block">
           <h3>{s.title}</h3>
           <div dangerouslySetInnerHTML={{ __html: s.html }} />
@@ -352,17 +399,18 @@ function Estudio({ v }: { v: Video }) {
   )
 }
 
-function Transcripcion({ v, activeT, onSeek, scale }: { v: Video; activeT: number | null; onSeek: (t: number) => void; scale: number }) {
-  if (v.transcript.length === 0) {
+function Transcripcion({ segments, originals, empty, activeT, onSeek, scale, canSeek }: { segments: TranscriptSegment[]; originals: TranscriptSegment[] | null; empty: boolean; activeT: number | null; onSeek: (t: number) => void; scale: number; canSeek: boolean }) {
+  if (empty) {
     return <p className="mt-5 text-[14px] text-muted">Sin transcripción de voz (Whisper no devolvió texto para este video).</p>
   }
   return (
     <div>
       <p className="mt-4 text-[13px] text-muted">Clic en una línea para saltar a ese momento del video.</p>
       <ol className="mt-4" style={{ fontSize: `${scale}px` }}>
-        {v.transcript.map((s, i) => {
+        {segments.map((s, i) => {
           const active = activeT === s.start
-          const disabled = !v.video
+          const disabled = !canSeek
+          const original = originals?.[i]?.text
           return (
             <li key={`${s.start}-${i}`} className="border-t border-line">
               <button
@@ -378,7 +426,10 @@ function Transcripcion({ v, activeT, onSeek, scale }: { v: Video; activeT: numbe
                 <span className={cx('tnum shrink-0 rounded-[2px] px-1.5 py-0.5 font-mono text-[11.5px]', active ? 'bg-fg text-bg' : 'bg-fg/[0.07] text-muted')}>
                   {fmtTime(s.start)}
                 </span>
-                <span className="leading-relaxed">{s.text}</span>
+                <span className="min-w-0 leading-relaxed">
+                  <span className="block">{s.text}</span>
+                  {original && original !== s.text && <span className="mt-0.5 block text-[12px] text-muted">{original}</span>}
+                </span>
               </button>
             </li>
           )
@@ -388,22 +439,23 @@ function Transcripcion({ v, activeT, onSeek, scale }: { v: Video; activeT: numbe
   )
 }
 
-function Subtitulos({ v, activeT, onSeek }: { v: Video; activeT: number | null; onSeek: (t: number) => void }) {
-  if (v.captions.cues.length === 0) {
-    return <p className="mt-5 text-[14px] text-muted">Sin subtítulos de la plataforma.</p>
+function Subtitulos({ cues, originals, tag, activeT, onSeek, canSeek }: { cues: SrtCue[]; originals: SrtCue[] | null; tag: string | null; activeT: number | null; onSeek: (t: number) => void; canSeek: boolean }) {
+  if (cues.length === 0) {
+    return <p className="mt-5 text-[14px] text-muted">Sin subtítulos para este idioma.</p>
   }
   return (
     <div>
-      <p className="mt-4 text-[13px] text-muted">Subtítulos {v.captions.tag} · clic para saltar.</p>
+      <p className="mt-4 text-[13px] text-muted">Subtítulos {tag} · clic para saltar.</p>
       <ol className="mt-4">
-        {v.captions.cues.map((c, i) => {
+        {cues.map((c, i) => {
           const t = srtToSeconds(c.start)
           const active = activeT === t
+          const original = originals?.[i]?.text
           return (
             <li key={`${c.start}-${i}`} className="border-t border-line">
               <button
                 type="button"
-                disabled={!v.video}
+                disabled={!canSeek}
                 onClick={() => onSeek(t)}
                 aria-label={`Ir a ${fmtTime(t)}: ${c.text}`}
                 className={cx(
@@ -414,7 +466,10 @@ function Subtitulos({ v, activeT, onSeek }: { v: Video; activeT: number | null; 
                 <span className={cx('tnum shrink-0 rounded-[2px] px-1.5 py-0.5 font-mono text-[11.5px]', active ? 'bg-fg text-bg' : 'bg-fg/[0.07] text-muted')}>
                   {fmtTime(t)}
                 </span>
-                <span className="text-[14.5px] leading-relaxed">{c.text}</span>
+                <span className="min-w-0 text-[14.5px] leading-relaxed">
+                  <span className="block">{c.text}</span>
+                  {original && original !== c.text && <span className="mt-0.5 block text-[12px] text-muted">{original}</span>}
+                </span>
               </button>
             </li>
           )
@@ -482,6 +537,7 @@ function Datos({ v }: { v: Video }) {
     ['Engagement', fmtPercent(engagement(v))],
     ['Idioma (Whisper)', v.language ?? '—'],
     ['Fotogramas', `${v.frames.length} cada ${v.frame_interval || '—'} s`],
+    ['Traducciones', Object.keys(v.translations ?? {}).length ? Object.keys(v.translations ?? {}).sort().map(langLabel).join(' · ') : '—'],
     ['Estado', statusLabel(v)],
   ]
   return (

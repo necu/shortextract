@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:03,401
+20 repositórios gratuitos do GitHub transformam Claude em um estúdio de movimento.
+
+2
+00:00:03,401 --> 00:00:04,891
+Você só precisa de quatro.
+
+3
+00:00:04,929 --> 00:00:06,381
+Um, hiperframes.
+
+4
+00:00:06,461 --> 00:00:07,481
+Mais de 100.000
+
+5
+00:00:07,481 --> 00:00:07,826
+estrelas.
+
+6
+00:00:07,883 --> 00:00:11,160
+Claude escreve uma página web e isso a transforma em um vídeo.
+
+7
+00:00:11,161 --> 00:00:12,861
+Essa bobina inteira foi jogada com ele.
+
+8
+00:00:12,906 --> 00:00:13,800
+Então poste via
+
+9
+00:00:13,801 --> 00:00:14,306
+de Uplika.
+
+10
+00:00:14,366 --> 00:00:16,979
+Dois, habilidades GSAP, o conjunto oficial.
+
+11
+00:00:17,052 --> 00:00:18,280
+Eles ensinam a Claude o
+
+12
+00:00:18,281 --> 00:00:20,921
+tempo e flexibilidade para fazer as coisas deslizarem em vez de quebrarem.
+
+13
+00:00:20,921 --> 00:00:22,728
+Três, MCP para Blender.
+
+14
+00:00:22,885 --> 00:00:25,320
+Descreva uma cena 3D e Claude
+
+15
+00:00:25,321 --> 00:00:27,541
+construir em seu arquivo aberto do liquidificador.
+
+16
+00:00:27,601 --> 00:00:28,921
+Quatro, vídeo shotcraft.
+
+17
+00:00:28,921 --> 00:00:32,521
+150 fotos promocionais feitas, Claude as preenche com suas telas
+
+18
+00:00:32,521 --> 00:00:33,672
+e você pode editar cada um.
+
+19
+00:00:33,761 --> 00:00:35,001
+Verifique o comentário fixado para
+
+20
+00:00:35,001 --> 00:00:37,561
+todos os vinte.

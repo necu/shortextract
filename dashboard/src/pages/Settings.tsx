@@ -5,14 +5,14 @@ import { PageHeader } from '../components/PageHeader'
 import { Panel } from '../components/Panel'
 import { Pill } from '../components/Pill'
 import { useToast } from '../components/Toast'
-import { copy } from '../data'
+import { copy, langLabel } from '../data'
 import { fmtNumber } from '../lib/format'
 import { useStore } from '../lib/store'
 
 const CMD = 'scroll-thin overflow-x-auto rounded-[4px] border border-line bg-bg/60 p-3.5 font-mono text-[12px] leading-relaxed text-fg'
 
 export function Settings() {
-  const { prefs, setPrefs, resetPrefs, platforms, notes, checks, watched, videos, stats, generated, clearLocal } = useStore()
+  const { prefs, setPrefs, resetPrefs, platforms, notes, checks, watched, videos, stats, generated, languages, clearLocal } = useStore()
   const toast = useToast()
 
   const noteCount = Object.values(notes).reduce((s, list) => s + list.length, 0)
@@ -44,6 +44,21 @@ export function Settings() {
                 onChange={(e) => setPrefs({ platform: e.target.value })}
                 className="max-w-[280px]"
               />
+              <Select
+                label="Idioma de lectura del contenido"
+                options={[
+                  { value: '', label: 'Original' },
+                  ...languages.map((code) => ({ value: code, label: `${langLabel(code)} · traducción` })),
+                ]}
+                value={languages.includes(prefs.contentLang) ? prefs.contentLang : ''}
+                onChange={(e) => setPrefs({ contentLang: e.target.value })}
+                className="max-w-[280px]"
+              />
+              <p className="text-[12.5px] leading-relaxed text-muted">
+                El idioma se aplica al estudio, la transcripción y los subtítulos de cada video. Para añadir idiomas, ejecuta{' '}
+                <code className="font-mono text-[12px] text-fg">translate.py --to &lt;código&gt;</code> y reconstruye con{' '}
+                <code className="font-mono text-[12px] text-fg">dashboard/build.py</code>.
+              </p>
               <div className="flex items-start justify-between gap-6 border-t border-line pt-5">
                 <div>
                   <p className="text-[14px]">Reproducir al pulsar una línea</p>
@@ -119,7 +134,7 @@ export function Settings() {
                 <dd className="tnum mt-1.5 font-mono text-[22px]">{fmtNumber(stats.views)}</dd>
               </div>
             </dl>
-            <pre className={`${CMD} mt-6`}>{`.venv/Scripts/python.exe extract.py "<url>"\n.venv/Scripts/python.exe extract.py --rebuild <id>\n.venv/Scripts/python.exe dashboard/build.py\n.venv/Scripts/python.exe dashboard/serve.py`}</pre>
+            <pre className={`${CMD} mt-6`}>{`.venv/Scripts/python.exe extract.py "<url>"\n.venv/Scripts/python.exe extract.py --rebuild <id>\n.venv/Scripts/python.exe translate.py --to en fr pt\n.venv/Scripts/python.exe dashboard/build.py\n.venv/Scripts/python.exe dashboard/serve.py`}</pre>
             <p className="mt-3 text-[12.5px] leading-relaxed text-muted">
               {videos.length} videos leídos de <code className="font-mono text-[12px] text-fg">public/data.json</code>. Tras cambiar un análisis,
               ejecuta <code className="font-mono text-[12px] text-fg">--rebuild</code> y <code className="font-mono text-[12px] text-fg">build.py</code>.

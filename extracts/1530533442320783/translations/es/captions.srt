@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:02,605
+El código ahora puede crear juegos estilo triple A si se lo das
+
+2
+00:00:02,605 --> 00:00:05,965
+Estos diez se vuelven a publicar en GitHub. Número uno, física de cabras. fue construido
+
+3
+00:00:05,965 --> 00:00:08,365
+por un desarrollador para un importante estudio de juegos y ya está funcionando
+
+4
+00:00:08,365 --> 00:00:11,565
+Dentro de un juego de consola de gran presupuesto. Conéctelo y cada basura,
+
+5
+00:00:11,565 --> 00:00:13,805
+caída, y la colisión en tu juego reacciona como lo haría en
+
+6
+00:00:13,805 --> 00:00:17,245
+el mundo real. Número dos, terreno 3D para Goodot. tomar
+
+7
+00:00:17,245 --> 00:00:20,525
+enormes mundos abiertos. Puedes dar forma a colinas y valles, hierba rosa,
+
+8
+00:00:20,525 --> 00:00:23,245
+Las rocas y la nieve luego esparcen bosques por todo el mapa.
+
+9
+00:00:23,245 --> 00:00:26,285
+Número tres, Búsqueda épica. Es un editor de efectos gratuito para cosas.
+
+10
+00:00:26,285 --> 00:00:29,325
+como fuego, humo, chispas y hechizos y cae
+
+11
+00:00:29,325 --> 00:00:32,345
+directamente en el motor de tu juego. Número cuatro, herramientas foxwell para
+
+12
+00:00:32,345 --> 00:00:34,905
+Gado. Tus jugadores pueden hacer agujeros en el suelo, excavar
+
+13
+00:00:34,905 --> 00:00:37,545
+cuevas y cavar túneles, y el mundo sigue construyéndose a sí mismo como
+
+14
+00:00:37,545 --> 00:00:40,825
+ellos exploran. Número 5, lanzamos navegación. este es el camino
+
+15
+00:00:40,825 --> 00:00:43,145
+encontrar tecnología utilizada en algunos de los motores de juegos más importantes. tu
+
+16
+00:00:43,145 --> 00:00:46,265
+Los enemigos te persiguen por las paredes. Los NPC caminan hasta el lugar correcto y
+
+17
+00:00:46,265 --> 00:00:48,585
+grandes multitudes se mueven sin chocar entre sí. el
+
+18
+00:00:48,585 --> 00:00:51,465
+Los últimos cinco manejan texturas, animación de personajes, 3D más rápido.
+
+19
+00:00:51,465 --> 00:00:53,625
+Modelos, mundo procedimental e incluso escribir tu propio motor.
+
+20
+00:00:53,625 --> 00:00:56,025
+desde cero. Así que si queréis los 10 para vosotros solos
+
+21
+00:00:56,025 --> 00:01:00,265
+Comenta el juego abajo y te los enviaré.

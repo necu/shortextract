@@ -23,6 +23,7 @@ extracts/<video_id>/
   transcript/          transcript.txt / .srt / .json (Whisper)
   captions/            video.<lang>.srt (platform subtitles, if any)
   frames/              f_*.jpg sampled frames + contact_*.jpg timestamped sheets
+  translations/        <lang>/analysis.md, transcript.json, captions.srt (from translate.py)
   raw/video.info.json  yt-dlp raw info
 ```
 
@@ -95,7 +96,16 @@ Global files:
    cd dashboard && bun install && bun run build && cd ..
    ```
 
-5. Show the dashboard:
+5. Translate the content (optional, free, no API key) into other languages:
+
+   ```bash
+   .venv/Scripts/python.exe translate.py --to en fr pt [--ids <video_id> ...]
+   .venv/Scripts/python.exe dashboard/build.py
+   ```
+
+   `translate.py` uses free public endpoints (Google web endpoint, MyMemory as fallback) and writes `extracts/<id>/translations/<lang>/`: `analysis.md` (study, source language `es` by default; `--study-from` to change), `transcript.json` (Whisper language to target) and `captions.srt` (platform captions to target). Existing files are skipped unless `--force`. `--list` shows common language codes. The dashboard picks them up automatically: a language selector on the video page (and in Ajustes) switches study, transcript and subtitles, showing the original next to each transcript line.
+
+6. Show the dashboard:
 
    ```bash
    .venv/Scripts/python.exe dashboard/serve.py --port 8000
@@ -103,7 +113,7 @@ Global files:
 
    Open `http://127.0.0.1:8000/` in the Preview tab. `serve.py` serves `dashboard/dist` with SPA fallback (deep links work) and mounts the real `extracts/` folder at `/extracts/`. Pages: Resumen (KPIs, platform filter, gallery, bars, latest table), Videos (URL-synced filters, column chooser, CSV export), Comparar (up to 4 videos side by side + ESTUDIO.md) and Ajustes (preferences, local data, pipeline). The video page (`/videos/<id>`) is a full scrolling page with a sticky player, tabs (Estudio, Transcripción, Subtítulos, Fotogramas, Datos), click-to-seek, frame lightbox, notes and a review checklist saved in localStorage. `bun run typecheck` (in `dashboard/`) checks the TypeScript before shipping.
 
-6. Give the user a complete study in the chat, in the user's language:
+7. Give the user a complete study in the chat, in the user's language:
    - Short summary of the video.
    - Full transcript (cleaned) or key points with timestamps.
    - Everything shown on screen and all extracted data (lists, links, names, numbers, steps).
