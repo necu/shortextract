@@ -31,6 +31,8 @@ export type Route =
   | { name: 'overview' }
   | { name: 'videos' }
   | { name: 'video'; id: string }
+  | { name: 'new' }
+  | { name: 'search' }
   | { name: 'compare' }
   | { name: 'settings' }
   | { name: 'not-found' }
@@ -41,6 +43,8 @@ export function match(path: string): Route {
   if (p === '/videos') return { name: 'videos' }
   const m = /^\/videos\/([\w-]+)$/.exec(p)
   if (m) return { name: 'video', id: m[1]! }
+  if (p === '/nuevo') return { name: 'new' }
+  if (p === '/buscar') return { name: 'search' }
   if (p === '/compare') return { name: 'compare' }
   if (p === '/settings') return { name: 'settings' }
   return { name: 'not-found' }

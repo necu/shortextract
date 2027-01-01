@@ -1,8 +1,8 @@
-import { useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react'
+import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react'
 
 import { ArrowLeft, Check, Copy, ExternalLink, Maximize2, RotateCcw, Trash2 } from 'lucide-react'
 
-import { Checkbox, Select, TextArea } from '../components/Field'
+import { Checkbox, Select, TextArea, TextInput } from '../components/Field'
 import { Kpi } from '../components/Kpi'
 import { Link } from '../components/Link'
 import { Overlay } from '../components/Overlay'
@@ -51,6 +51,12 @@ function Detail({ v }: { v: Video }) {
   const [copied, setCopied] = useState(false)
   const [activeT, setActiveT] = useState<number | null>(null)
   const [videoFailed, setVideoFailed] = useState(false)
+  const initialT = useRef<number | null>(null)
+  if (initialT.current === null) {
+    const raw = new URLSearchParams(window.location.search).get('t')
+    const parsed = raw === null || raw.trim() === '' ? NaN : Number(raw)
+    initialT.current = Number.isFinite(parsed) ? parsed : NaN
+  }
   const mine = notes[v.id] ?? []
   const doneSteps = checks[v.id] ?? []
   const isWatched = !!watched[v.id]
@@ -74,9 +80,31 @@ function Detail({ v }: { v: Video }) {
   }, [v])
   const currentTab: TabKey = tabs.includes(tab) ? tab : 'estudio'
 
+  // Deep link /videos/<id>?t=<seconds>: place the playhead there once metadata is ready (no autoplay).
+  useEffect(() => {
+    const t = initialT.current
+    if (!t || !Number.isFinite(t) || t <= 0) return
+    const p = playerRef.current
+    if (!p) return
+    const apply = () => {
+      const dur = Number.isFinite(p.duration) && p.duration > 0 ? Math.max(0, p.duration - 0.05) : t
+      const clamp = Math.min(Math.max(0, t), Math.max(0, dur))
+      p.currentTime = clamp
+      setActiveT(clamp)
+    }
+    if (p.readyState >= 1) apply()
+    else p.addEventListener('loadedmetadata', apply, { once: true })
+    return () => p.removeEventListener('loadedmetadata', apply)
+  }, [v.id])
+
   const seek = (t: number) => {
     const p = playerRef.current
     if (!p) return
+    try {
+      window.history.replaceState(null, '', `/videos/${v.id}?t=${Math.max(0, t).toFixed(1)}`)
+    } catch {
+      /* history unavailable: seek still works */
+    }
     const go = () => {
       const dur = Number.isFinite(p.duration) && p.duration > 0 ? Math.max(0, p.duration - 0.05) : t
       p.currentTime = Math.min(Math.max(0, t), dur)
@@ -284,6 +312,7 @@ function Detail({ v }: { v: Video }) {
             {currentTab === 'estudio' && <Estudio sections={sections} translated={!!tr?.sections} missing="El análisis todavía no está escrito en analysis.md." />}
             {currentTab === 'transcripcion' && (
               <Transcripcion
+                key={`${v.id}:${lang || 'orig'}`}
                 segments={transcript}
                 originals={tr?.transcript ? v.transcript : null}
                 empty={transcript.length === 0}
@@ -399,42 +428,74 @@ function Estudio({ sections, translated, missing }: { sections: Section[]; trans
   )
 }
 
+function foldText(text: string): string {
+  return text
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+}
+
 function Transcripcion({ segments, originals, empty, activeT, onSeek, scale, canSeek }: { segments: TranscriptSegment[]; originals: TranscriptSegment[] | null; empty: boolean; activeT: number | null; onSeek: (t: number) => void; scale: number; canSeek: boolean }) {
+  const [q, setQ] = useState('')
+  const needle = foldText(q.trim())
+  const rows = useMemo(
+    () =>
+      segments
+        .map((s, i) => ({ s, original: originals?.[i]?.text, i }))
+        .filter(({ s, original }) => !needle || foldText(s.text).includes(needle) || (original ? foldText(original).includes(needle) : false)),
+    [segments, originals, needle],
+  )
   if (empty) {
     return <p className="mt-5 text-[14px] text-muted">Sin transcripción de voz (Whisper no devolvió texto para este video).</p>
   }
   return (
     <div>
       <p className="mt-4 text-[13px] text-muted">Clic en una línea para saltar a ese momento del video.</p>
-      <ol className="mt-4" style={{ fontSize: `${scale}px` }}>
-        {segments.map((s, i) => {
-          const active = activeT === s.start
-          const disabled = !canSeek
-          const original = originals?.[i]?.text
-          return (
-            <li key={`${s.start}-${i}`} className="border-t border-line">
-              <button
-                type="button"
-                disabled={disabled}
-                onClick={() => onSeek(s.start)}
-                aria-label={`Ir a ${fmtTime(s.start)}: ${s.text}`}
-                className={cx(
-                  'flex w-full cursor-pointer items-baseline gap-4 px-2 py-2.5 text-left transition-colors hover:bg-fg/[0.05] disabled:cursor-not-allowed disabled:opacity-55',
-                  active && 'bg-fg/[0.07]',
-                )}
-              >
-                <span className={cx('tnum shrink-0 rounded-[2px] px-1.5 py-0.5 font-mono text-[11.5px]', active ? 'bg-fg text-bg' : 'bg-fg/[0.07] text-muted')}>
-                  {fmtTime(s.start)}
-                </span>
-                <span className="min-w-0 leading-relaxed">
-                  <span className="block">{s.text}</span>
-                  {original && original !== s.text && <span className="mt-0.5 block text-[12px] text-muted">{original}</span>}
-                </span>
-              </button>
-            </li>
-          )
-        })}
-      </ol>
+      <TextInput
+        label="Filtrar líneas de la transcripción"
+        hideLabel
+        search
+        type="search"
+        placeholder="Filtrar líneas de la transcripción…"
+        value={q}
+        onChange={(e) => setQ(e.target.value)}
+        className="mt-4 max-w-[340px]"
+      />
+      <p className="mt-2 text-[12.5px] text-muted" aria-live="polite">
+        {rows.length} de {segments.length} líneas{needle ? ` · «${q.trim()}»` : ''}
+      </p>
+      {rows.length === 0 ? (
+        <p className="mt-5 rounded-[3px] border border-line bg-bg/50 px-4 py-5 text-[14px] text-muted">Ninguna línea coincide con «{q.trim()}».</p>
+      ) : (
+        <ol className="mt-4" style={{ fontSize: `${scale}px` }}>
+          {rows.map(({ s, original, i }) => {
+            const active = activeT === s.start
+            const disabled = !canSeek
+            return (
+              <li key={`${s.start}-${i}`} className="border-t border-line">
+                <button
+                  type="button"
+                  disabled={disabled}
+                  onClick={() => onSeek(s.start)}
+                  aria-label={`Ir a ${fmtTime(s.start)}: ${s.text}`}
+                  className={cx(
+                    'flex w-full cursor-pointer items-baseline gap-4 px-2 py-2.5 text-left transition-colors hover:bg-fg/[0.05] disabled:cursor-not-allowed disabled:opacity-55',
+                    active && 'bg-fg/[0.07]',
+                  )}
+                >
+                  <span className={cx('tnum shrink-0 rounded-[2px] px-1.5 py-0.5 font-mono text-[11.5px]', active ? 'bg-fg text-bg' : 'bg-fg/[0.07] text-muted')}>
+                    {fmtTime(s.start)}
+                  </span>
+                  <span className="min-w-0 leading-relaxed">
+                    <span className="block">{s.text}</span>
+                    {original && original !== s.text && <span className="mt-0.5 block text-[12px] text-muted">{original}</span>}
+                  </span>
+                </button>
+              </li>
+            )
+          })}
+        </ol>
+      )}
     </div>
   )
 }
@@ -548,6 +609,22 @@ function Datos({ v }: { v: Video }) {
     ['Idioma (Whisper)', v.language ?? '—'],
     ['Fotogramas', `${v.frames.length} cada ${v.frame_interval || '—'} s`],
     ['Traducciones', Object.keys(v.translations ?? {}).length ? Object.keys(v.translations ?? {}).sort().map(langLabel).join(' · ') : '—'],
+    [
+      'Expediente',
+      <span key="exp">
+        <a href={`/extracts/${v.id}/context.md`} target="_blank" rel="noopener noreferrer" className="underline decoration-line underline-offset-2 hover:decoration-fg">
+          context.md
+        </a>
+        {v.notes ? (
+          <>
+            <span aria-hidden="true" className="text-faint"> · </span>
+            <a href={`/extracts/${v.id}/notes.md`} target="_blank" rel="noopener noreferrer" className="underline decoration-line underline-offset-2 hover:decoration-fg">
+              notes.md
+            </a>
+          </>
+        ) : null}
+      </span>,
+    ],
     ['Estado', statusLabel(v)],
   ]
   return (

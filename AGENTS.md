@@ -101,7 +101,8 @@ in `extracts/ESTUDIO.md`.
 | `extract.py --rebuild <id>` | Regenerate `report.md` and `meta.json` only. |
 | `translate.py --to en fr` | Free translation of study, transcript and captions (`--force`, `--ids`, `--list`). |
 | `dashboard/build.py` | Regenerate `dashboard/public/data.json` and `extracts/INDEX.md`. |
-| `dashboard/serve.py --port 8000` | Serve the built dashboard at http://127.0.0.1:8000/. |
+| `dashboard/serve.py --port 8000` | Serve the built dashboard at http://127.0.0.1:8000/ plus the local API (`/api/state`, `/api/analyze`, `/api/jobs`, `/api/search`, `/api/health`). |
+| `python -m unittest discover -s tests -v` | Run the unit tests (stdlib `unittest`, no extra deps). |
 
 Useful flags for `context.py`: `--study-from es` (language of `analysis.md`),
 `--provider google|mymemory`, `--force-translate`, `--format md|json`, `--out PATH`,
@@ -179,6 +180,35 @@ review), written by `dashboard/serve.py` through `/api/state`. The browser
 prefer the dashboard or a fixed JSON `POST /api/state`.
 
 Screenshots and README are at the repo root. Do not run `template apply` on this folder.
+
+## Local web analysis (page `/nuevo`) and search
+
+`dashboard/serve.py` starts a job manager (`dashboard/jobs.py`). `POST /api/analyze`
+with `{"url": "https://…", "langs": ["en"]}` queues a job (max 3 active, one worker):
+probe → download → captions → transcribe/frames → prompt for the agent → wait for
+`extracts/<id>/analysis.md` → translations → rebuild + dashboard data + `context.md` →
+review. Progress is streamed over SSE at `/api/jobs/<id>/events`; snapshots live in
+`dashboard/data/jobs/<id>.json` (git-ignored). When the job reaches `awaiting_analysis`,
+a human copies the prompt into Freebuff (or any agent) or writes `analysis.md` directly;
+the job detects the file and finishes. **Never launch or automate the Freebuff CLI from
+the server** (interactive + terms require a human present). If a job was interrupted by
+a server restart it is marked `error` on load.
+
+`GET /api/search?q=` searches `dashboard/public/data.json` (titles, summaries, studies,
+transcripts, subtitles; case/accent-insensitive, all terms must appear in the video) and
+`/buscar?q=` renders it. The agent workflow is unchanged: `context.py` remains the
+canonical path (`context.md`, `notes.md`, `review_folder`).
+
+## Unit tests and CI
+
+```bash
+.venv/Scripts/python.exe -m unittest discover -s tests -v
+```
+
+`tests/` uses only the standard library and temporary folders (never touches the real
+`extracts/` or `state.json`; no network, Whisper or FFmpeg). `.github/workflows/ci.yml`
+runs these tests on Ubuntu and `bun install --frozen-lockfile && bun run typecheck &&
+bun run build` in `dashboard/` on every push to `main` and pull request.
 
 ## Troubleshooting
 

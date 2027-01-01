@@ -22,3 +22,6 @@ extracts/*/raw/
 .DS_Store
 Thumbs.db
 *.log
+
+# Local analysis jobs (runtime data)
+dashboard/data/jobs/

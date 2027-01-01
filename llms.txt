@@ -20,7 +20,9 @@
 - `context.py <url|id> --mode pack [--to en] [--lang fr] [--json]` — rebuild, translate, validate and return the reviewed context pack; saves `extracts/<id>/context.md`.
 - `context.py --list` — review state of every video.
 - `dashboard/build.py` — build `dashboard/public/data.json` and `extracts/INDEX.md`.
-- `dashboard/serve.py --port 8000` — serve the dashboard (SPA + `/extracts`).
+- `dashboard/serve.py --port 8000` — serve the dashboard (SPA + `/extracts`) and the local API: `POST /api/analyze` (queue a job, page `/nuevo`), `GET /api/jobs[/<id>]`, SSE `GET /api/jobs/<id>/events`, `GET /api/search?q=` (page `/buscar`), `GET /api/health`, `GET/POST /api/state`.
+- `python -m unittest discover -s tests -v` — unit tests (stdlib unittest; CI workflow in `.github/workflows/ci.yml`).
+- Dashboard deep links: `/videos/<id>?t=<seconds>`; shortcuts `g n` (Nuevo), `g b` (Buscar), `/` (search).
 
 ## Skills
 
@@ -41,4 +43,4 @@
 ## Optional
 
 - [LICENSE](LICENSE): MIT.
-- [docs/superpowers/plans/](docs/superpowers/plans/): build plan of the dashboard upgrade.
+- [docs/superpowers/plans/](docs/superpowers/plans/): build plans of the dashboard upgrade and the 50k improvement plan (fusta 1) + implementation log (fusta 2).

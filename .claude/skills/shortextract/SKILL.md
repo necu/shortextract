@@ -55,7 +55,12 @@ on Windows, `.venv/bin/python <script>.py` on macOS/Linux.
 - `translate.py --to en fr` — translate study, transcript and captions (`--force`, `--list`).
 - `extract.py "<url>"` — raw extractor (`--cookies-from-browser chrome` if login is needed).
 - `dashboard/build.py`, `dashboard/serve.py --port 8000` — rebuild / serve the dashboard
-  at http://127.0.0.1:8000/.
+  at http://127.0.0.1:8000/. `serve.py` also hosts the local API: `/nuevo` (queue a job
+  with `POST /api/analyze`, progress over SSE at `/api/jobs/<id>/events`, copyable prompt
+  for the agent), `/buscar` (`GET /api/search?q=`), `/api/health` and `/api/state`. It
+  never launches the Freebuff CLI: the human pastes the prompt or writes `analysis.md`.
+- `python -m unittest discover -s tests -v` — unit tests (stdlib unittest; CI workflow
+  `.github/workflows/ci.yml`).
 - `cd dashboard && bun run typecheck && bun run build` — after frontend changes.
 
 ## Notes

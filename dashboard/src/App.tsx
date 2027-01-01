@@ -16,8 +16,10 @@ import { match, navigate, usePath, useRouteEffects, type Route } from './lib/rou
 import { StoreProvider, useStore } from './lib/store'
 import { useTheme } from './lib/theme'
 import { Compare } from './pages/Compare'
+import { NewAnalysis } from './pages/NewAnalysis'
 import { NotFound } from './pages/NotFound'
 import { Overview } from './pages/Overview'
+import { Search } from './pages/Search'
 import { Settings } from './pages/Settings'
 import { VideoDetail } from './pages/VideoDetail'
 import { Videos } from './pages/Videos'
@@ -32,9 +34,13 @@ function titleFor(route: Route, name?: string) {
           ? 'No encontrado'
           : route.name === 'videos'
             ? 'Videos'
-            : route.name === 'compare'
-              ? 'Comparar'
-              : 'Ajustes'
+            : route.name === 'new'
+              ? 'Nuevo'
+              : route.name === 'search'
+                ? 'Buscar'
+                : route.name === 'compare'
+                  ? 'Comparar'
+                  : 'Ajustes'
   return page ? `${page} · ${copy.title}` : copy.title
 }
 
@@ -67,6 +73,10 @@ function Page({ route }: { route: Route }) {
       return <Videos />
     case 'video':
       return <VideoDetail id={route.id} />
+    case 'new':
+      return <NewAnalysis />
+    case 'search':
+      return <Search />
     case 'compare':
       return <Compare />
     case 'settings':
@@ -105,11 +115,13 @@ function Shell() {
   useHotkeys({
     'g o': () => navigate('/'),
     'g v': () => navigate('/videos'),
+    'g n': () => navigate('/nuevo'),
+    'g b': () => navigate('/buscar'),
     'g c': () => navigate('/compare'),
     'g s': () => navigate('/settings'),
     '/': () => {
-      if (match(window.location.pathname).name !== 'videos') navigate('/videos')
-      window.setTimeout(() => document.getElementById('video-search')?.focus(), 160)
+      if (match(window.location.pathname).name !== 'search') navigate('/buscar')
+      window.setTimeout(() => document.getElementById('global-search')?.focus(), 160)
     },
     t: toggle,
     '?': () => setHelpOpen((o) => !o),

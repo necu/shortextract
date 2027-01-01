@@ -127,9 +127,35 @@ See section 10.
 
 ```bash
 python dashboard/build.py                 # dashboard/public/data.json (schema 2) + extracts/INDEX.md
-python dashboard/serve.py --port 8000     # serves dashboard/dist, SPA fallback, /extracts mount
+python dashboard/serve.py --port 8000     # serves dashboard/dist, SPA fallback, /extracts mount + /api/*
 cd dashboard && bun install && bun run typecheck && bun run build && bun run dev
+python -m unittest discover -s tests -v   # unit tests (stdlib unittest)
 ```
+
+Local API exposed by `serve.py` (bound to `127.0.0.1`, no dependencies):
+
+| Endpoint | Notes |
+|---|---|
+| `POST /api/analyze` | Body `{url, langs?}`. Validates `http(s)` URL (≤2048 chars) and up to 6 language codes. `202` with the job snapshot, `400` invalid, `429` if 3 jobs are active, `503` if the manager is not running. |
+| `GET /api/jobs`, `GET /api/jobs/<id>` | Last 20 job summaries / one snapshot. |
+| `GET /api/jobs/<id>/events` | SSE (`event: update`, `data: <snapshot>`), `: ping` every 15 s, closes after `done`/`error`. |
+| `GET /api/health` | `{ok, jobs_active, extracts, state_file}`. |
+| `GET /api/search?q=` | Searches `dashboard/public/data.json`; `q` ≥ 2 chars (else 400); results carry fields with snippets and a score. |
+| `GET/POST /api/state` | Dashboard state ↔ `dashboard/data/state.json` + `extracts/<id>/notes.md`. |
+| Other methods on `/api/*` | `405` JSON (`Allow: GET, HEAD, POST`). Unknown `/api/*` → `404` JSON. |
+
+Job lifecycle (`dashboard/jobs.py`): `queued → running → awaiting_analysis → done`
+(or `error`). Steps: probe, download, captions, transcribe_frames, sources, wait_analysis,
+translate, finalize, review. Translations run **after** the study exists so they are not
+stale. If `analysis.md` is already complete (existing video) the wait step is skipped.
+Timeout for the analysis wait: 6 h. Jobs persist as `dashboard/data/jobs/<id>.json` and a
+job left active by a restart becomes `error` (“interrumpido por reinicio del servidor”).
+The worker never calls a shell and never launches the Freebuff CLI: the human/agent
+handoff is the prompt (`job.prompt`) shown on `/nuevo`.
+
+HTTP responses include `X-Content-Type-Options: nosniff`, `Referrer-Policy: no-referrer`
+and a Content-Security-Policy (`'self'` + inline styles + Google Fonts + `data:`/`blob:`
+images/media).
 
 ## 5. Folder anatomy
 
@@ -259,11 +285,16 @@ and transcript.
 
 `dashboard/build.py` converts `extracts/` into `dashboard/public/data.json` (schema 2):
 `stats`, `platforms`, `videos[]` (metadata, summary, HTML `sections`, `transcript`,
-`captions`, `translations`, frames/video URLs), `docs[]` (`ESTUDIO.md`). React 19 + Vite 8
-+ Tailwind 4 app (`dashboard/src/`). Pages: Resumen, Videos (URL filters, columns, CSV),
-Video (`/videos/:id`: player, tabs, click-to-seek, lightbox, notes, checklist, language
-selector), Comparar, Ajustes. `dashboard/serve.py` serves `dist/` with SPA fallback and
-mounts `/extracts`. Commands: `bun run typecheck`, `bun run build`, `bun run dev`.
+`captions`, `translations`, `context`/`notes` links when those files exist,
+frames/video URLs), `docs[]` (`ESTUDIO.md`). React 19 + Vite 8 + Tailwind 4 app
+(`dashboard/src/`). Pages: Resumen, Videos (URL filters, columns, CSV), Nuevo (`/nuevo`:
+local job form + live timeline + copyable agent prompt), Buscar (`/buscar?q=`: global
+search with highlighted snippets), Video (`/videos/:id`: player, tabs, click-to-seek,
+lightbox, notes, checklist, language selector, `?t=<seconds>` deep links, transcript
+filter, links to `context.md`/`notes.md`), Comparar, Ajustes. `dashboard/serve.py`
+serves `dist/` with SPA fallback and mounts `/extracts`; it also hosts the local API
+(section 4). Shortcuts add `g n` (Nuevo), `g b` (Buscar) and `/` now opens `/buscar`.
+Commands: `bun run typecheck`, `bun run build`, `bun run dev` (no API in dev mode).
 Never run `template apply` on this folder.
 
 **Physical persistence:** the dashboard saves notes, checklist, watched, columns and
@@ -361,6 +392,8 @@ extract.py               extractor
 _transcribe_worker.py    Whisper worker (subprocess)
 translate.py             free translator (study, transcript, captions)
 context.py               agent interface: ingest, review, context pack
+tests/                   stdlib unittest suite (context, translate, serve, jobs)
+.github/workflows/ci.yml Python tests + dashboard typecheck/build
 requirements.txt         yt-dlp, faster-whisper, pillow
 AGENTS.md                agent contract (universal)
 GEMINI.md                Gemini CLI pointer
@@ -368,7 +401,7 @@ llms.txt                 LLM documentation index
 docs/AGENT_GUIDE.md      this manual
 .agents/skills/          Freebuff skill
 .claude/skills/          Claude Code skill
-dashboard/               React dashboard (src/, build.py, serve.py, README.md)
+dashboard/               React dashboard (src/, build.py, serve.py, jobs.py, README.md)
 dashboard/data/state.json dashboard UI state (notes, checklist, watched, prefs, columns)
 extracts/                 per-video folders + INDEX.md + ESTUDIO.md
 ```

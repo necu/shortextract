@@ -192,22 +192,69 @@ cd ..
 
 Open <http://127.0.0.1:8000/>.
 
+### Analyze a video from the web (local)
+
+With `dashboard/serve.py` running, open <http://127.0.0.1:8000/nuevo>, paste a URL,
+pick optional translation languages and press **Analizar**. The server queues a local
+job (`dashboard/jobs.py`), runs download → captions → Whisper/frames → prompt building
+in one worker and shows every step live (SSE at `/api/jobs/<id>/events`). When the video
+is ready, the page gives you a **copyable prompt**: paste it into Freebuff (or any
+agent) or write `extracts/<id>/analysis.md` yourself. The job watches that file and,
+when it appears, rebuilds the report, runs translations, refreshes the dashboard data
+and finishes with the review result. The CLI of Freebuff is **not** launched
+automatically (it is interactive and its terms require a human present); the handoff is
+explicit. `bun run dev` has no API: use `serve.py` for this page.
+
+Other local API endpoints (all on `127.0.0.1`, no dependencies):
+
+| Endpoint | Purpose |
+|---|---|
+| `POST /api/analyze` `{url, langs?}` | Queue a job (202). 400 invalid input, 429 when 3 jobs are active. |
+| `GET /api/jobs`, `GET /api/jobs/<id>` | Recent jobs and one job snapshot. |
+| `GET /api/jobs/<id>/events` | Server-Sent Events with progress updates; closes on `done`/`error`. |
+| `GET /api/health` | `{ok, jobs_active, extracts, state_file}`. |
+| `GET /api/search?q=` | Full-text search (titles, summaries, studies, transcripts, subtitles; ignores case and accents). |
+| `GET/POST /api/state` | Dashboard state persisted to `dashboard/data/state.json`. |
+
+Jobs are stored as JSON in `dashboard/data/jobs/` (ignored by git); a job interrupted
+by a server restart is marked as an error instead of staying “running” forever.
+Responses carry `X-Content-Type-Options: nosniff`, `Referrer-Policy: no-referrer` and a
+strict Content-Security-Policy compatible with the app and Google Fonts.
+
+### Tests
+
+```bash
+.venv/Scripts/python.exe -m unittest discover -s tests -v
+```
+
+35 standard-library tests cover the review rules, markdown/translation repairs, the
+`/api/state` persistence, HTTP Range and security headers, search, and the job manager
+(full flow with mocked extractor, interrupted jobs, review errors). GitHub Actions runs
+these tests and the dashboard typecheck/build on every push (`.github/workflows/ci.yml`).
+
 ### Dashboard sections
 
 - **Resumen**: KPIs (videos, total duration, frames, views), platform filter,
   gallery of covers, bars by platform and a table of the latest videos.
 - **Videos**: search, filters by platform, status and language kept in the URL,
   column chooser, sorting and CSV export.
+- **Nuevo** (`/nuevo`): local analysis form with live step timeline, copyable agent
+  prompt and recent jobs (requires `dashboard/serve.py`).
+- **Buscar** (`/buscar?q=`): global search over titles, studies, transcripts and
+  subtitles with highlighted snippets.
 - **Video** (`/videos/<id>`): scrolling study page with player, tabs for the
   study, transcript, subtitles, frames and metadata, click-to-seek, lightbox,
   notes, checklist, copy summary, links to the original files and a language
   selector for translated content (study, transcript and subtitles).
+  Deep links accept `?t=<seconds>` (e.g. `/videos/<id>?t=12`) and the URL follows
+  every seek; the transcript tab has a live filter (ignores case and accents) and
+  the Datos tab links to `context.md` and `notes.md` when they exist.
 - **Comparar**: two to four videos side by side, shared metrics and the
   comparative `ESTUDIO.md`.
 - **Ajustes**: preferences, local data reset and pipeline info.
 
-Shortcuts: `g o` summary, `g v` videos, `g c` compare, `g s` settings, `/`
-search, `t` theme, `?` help. Preferences, notes, review checklist, watched flags
+Shortcuts: `g o` summary, `g v` videos, `g n` nuevo, `g b` buscar, `g c` compare,
+`g s` settings, `/` search, `t` theme, `?` help. Preferences, notes, review checklist, watched flags
 and column choices are saved to **physical files** by `dashboard/serve.py`:
 `dashboard/data/state.json` for the global state and `extracts/<id>/notes.md` for
 each video's notes and review. `localStorage` (`shortextract:*`) stays as a
@@ -242,6 +289,8 @@ extracts/
   template, adapted to a video archive.
 - **Skill**: `.agents/skills/shortextract/SKILL.md` documents the pipeline so
   an agent can run it end to end.
+- **Tests / CI**: `tests/` with stdlib `unittest`; GitHub Actions workflow in
+  `.github/workflows/ci.yml` (Python tests + Bun typecheck/build).
 
 ## Sample data in this repository
 

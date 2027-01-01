@@ -232,6 +232,8 @@ def load_video(vd):
         "transcript": transcript,
         "captions": cap,
         "translations": translations,
+        "context": f"{base}/context.md" if (vd / "context.md").exists() else "",
+        "notes": f"{base}/notes.md" if (vd / "notes.md").exists() else "",
         "files": meta.get("files") or [],
     }
 

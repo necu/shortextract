@@ -45,7 +45,48 @@ export type Video = {
   transcript: TranscriptSegment[]
   captions: { tag: string | null; cues: SrtCue[] }
   translations?: Record<string, VideoTranslation>
+  context?: string
+  notes?: string
   files: string[]
+}
+
+/** Local analysis job (dashboard/jobs.py + /api/jobs). */
+export type JobStep = {
+  key: string
+  label: string
+  status: 'pending' | 'running' | 'done' | 'error'
+  detail: string
+  started_at: string | null
+  ended_at: string | null
+}
+
+export type JobStatus = 'queued' | 'running' | 'awaiting_analysis' | 'done' | 'error'
+
+export type Job = {
+  id: string
+  url: string
+  langs: string[]
+  status: JobStatus
+  created_at: string
+  updated_at: string
+  video_id: string | null
+  steps: JobStep[]
+  log: string
+  prompt: string
+  context: string
+  review: { ok: boolean; errors: string[]; warnings: string[] } | null
+  error: string | null
+}
+
+/** Global search result (/api/search). */
+export type SearchHit = {
+  id: string
+  title: string
+  platform: string
+  uploader: string
+  thumbnail: string
+  score: number
+  fields: Array<{ name: string; match: string }>
 }
 
 export type PlatformInfo = { slug: string; label: string; count: number }
@@ -82,16 +123,23 @@ export const copy = {
 export const NAV = [
   { path: '/', label: 'Resumen' },
   { path: '/videos', label: 'Videos' },
+  { path: '/nuevo', label: 'Nuevo' },
+  { path: '/buscar', label: 'Buscar' },
   { path: '/compare', label: 'Comparar' },
   { path: '/settings', label: 'Ajustes' },
 ] as const
 
+/** Common target languages offered in the new-analysis form. */
+export const ANALYZE_LANGS = ['en', 'fr', 'pt', 'de', 'it', 'es'] as const
+
 export const SHORTCUTS: Array<{ keys: string[]; label: string }> = [
   { keys: ['g', 'o'], label: 'Ir a Resumen' },
   { keys: ['g', 'v'], label: 'Ir a Videos' },
+  { keys: ['g', 'n'], label: 'Ir a Nuevo análisis' },
+  { keys: ['g', 'b'], label: 'Ir a Buscar' },
   { keys: ['g', 'c'], label: 'Ir a Comparar' },
   { keys: ['g', 's'], label: 'Ir a Ajustes' },
-  { keys: ['/'], label: 'Buscar videos' },
+  { keys: ['/'], label: 'Buscar en todo el archivo' },
   { keys: ['t'], label: 'Cambiar tema claro / oscuro' },
   { keys: ['?'], label: 'Mostrar esta ayuda' },
   { keys: ['Esc'], label: 'Cerrar diálogos y menús' },

@@ -30,10 +30,12 @@ export function Guide({ open, onClose }: { open: boolean; onClose: () => void })
         </p>
 
         <ol className="mt-7 space-y-5">
-          <Step n={1} title="Extraer el video">
+          <Step n={1} title="Pedirlo desde la web o desde la terminal">
             <p>
-              Desde la raíz del proyecto:
+              La vía más directa es la página <Code>Nuevo</Code>: pega el enlace, pulsa «Analizar» y verás cada paso en directo. Al
+              terminar te da el prompt listo para copiar en Freebuff y escribir el estudio.
             </p>
+            <p>O desde la raíz del proyecto:</p>
             <pre className="scroll-thin overflow-x-auto rounded-[4px] border border-line bg-bg/60 p-3.5 font-mono text-[12px] leading-relaxed text-fg">
               {`.venv/Scripts/python.exe extract.py "<url>"`}
             </pre>
@@ -67,10 +69,11 @@ export function Guide({ open, onClose }: { open: boolean; onClose: () => void })
               <Code>/extracts/</Code>. Para desarrollar con recarga: <Code>cd dashboard &amp;&amp; bun run dev</Code>.
             </p>
           </Step>
-          <Step n={5} title="Lo que se guarda en este navegador">
+          <Step n={5} title="Dónde se guarda todo">
             <p>
-              Notas por video, checklist de revisión, columnas elegidas y preferencias viven en <Code>localStorage</Code> con el
-              prefijo <Code>shortextract:</Code>. Puedes borrarlos desde <Code>Ajustes</Code>.
+              Las notas, la checklist, los videos revisados, las columnas y las preferencias se guardan en archivos del proyecto:{' '}
+              <Code>dashboard/data/state.json</Code> y, por video, <Code>extracts/&lt;id&gt;/notes.md</Code>. El navegador conserva una
+              copia de respaldo y puedes borrar los datos locales desde <Code>Ajustes</Code>.
             </p>
           </Step>
         </ol>

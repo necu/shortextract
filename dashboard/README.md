@@ -20,4 +20,19 @@ file per video with notes and review; removed when empty). The app loads the
 state from the server on start and saves every change (debounced); `bun run dev`
 has no API, so `localStorage` acts as the fallback while developing.
 
+Local API (only with `serve.py`; never with `bun run dev`):
+
+- `POST /api/analyze` queues a job (`dashboard/jobs.py`); `GET /api/jobs[/<id>]`
+  and the SSE stream `/api/jobs/<id>/events` drive the `/nuevo` page.
+- `GET /api/search?q=` powers the `/buscar` page (titles, summaries, studies,
+  transcripts, subtitles; case/accent-insensitive).
+- `GET /api/health` reports status; all responses send nosniff, no-referrer and
+  a strict Content-Security-Policy.
+
+Other UI details: `/videos/<id>?t=<seconds>` jumps to a moment and the URL
+follows every seek; the transcript tab has a live filter; the Datos tab links
+to `context.md` and `notes.md` when present; shortcuts include `g n`, `g b`
+and `/` (opens `/buscar`). Unit tests live in `../tests/` (`python -m unittest
+discover -s tests -v`).
+
 See the root [README](../README.md) for the full pipeline and screenshots.
